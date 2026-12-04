@@ -1,0 +1,23 @@
+/* Camera navigation independent of construction tools. Classic script shares core state. */
+let v8previousTool='build',v8space=false;
+const v8navModes=new Set(['orbit','pan','focus']);
+const v8cameraModeBase=setInteractionMode;
+setInteractionMode=function(mode){if(!v8navModes.has(mode))v8previousTool=mode;v8cameraModeBase(mode);document.querySelectorAll('[data-navmode]').forEach(b=>{b.classList.toggle('tool-active',b.dataset.navmode===mode);b.setAttribute('aria-pressed',String(b.dataset.navmode===mode))});const h=document.getElementById('v8navHint');if(h)h.textContent=({pan:'Arraste para mover o eixo e a câmera',orbit:'Arraste para girar em torno do foco',focus:'Toque no ponto que será o centro de rotação'})[mode]||'Scroll pressionado: mover câmera';};
+function v8nav(mode){setInteractionMode(mode);v7clearGhost();}
+function v8navBack(){setInteractionMode(v8previousTool||'build');}
+function v8panDelta(dx,dy){const height=renderer.domElement.getBoundingClientRect().height;if(!height)return;const scale=2*camSpherical.radius*Math.tan(camera.fov*Math.PI/360)/height;camera.updateMatrixWorld(true);const right=new THREE.Vector3().setFromMatrixColumn(camera.matrixWorld,0),up=new THREE.Vector3().setFromMatrixColumn(camera.matrixWorld,1);camTarget.addScaledVector(right,-dx*scale).addScaledVector(up,dy*scale);updateCameraPosition();}
+let v8pivotTimer;
+function v8markPivot(){const m=document.getElementById('v8pivot');m.hidden=false;clearTimeout(v8pivotTimer);v8pivotTimer=setTimeout(()=>m.hidden=true,1200)}
+function v8focusPoint(p){camTarget.copy(p);updateCameraPosition();v8markPivot();showToast('Centro de rotação atualizado');}
+function v8focusSelection(){const keys=v6keys(),box=new THREE.Box3();for(const g of meshesGroup.children)if(keys.includes(g.userData.blockKey))box.expandByObject(g);if(box.isEmpty())return showToast('Selecione um objeto ou grupo primeiro');v8focusPoint(box.getCenter(new THREE.Vector3()));}
+function v8focusAt(e){let hit=v6hit(e);if(hit)return v8focusPoint(hit.hit.point);const p=v6ground(e);if(p)v8focusPoint(p);else showToast('Toque em uma peça ou no chão');}
+function v8isInput(e){return e.target.closest?.('input,textarea,select,[contenteditable=true],dialog');}
+window.addEventListener('keydown',e=>{if(v8isInput(e))return;if(e.code==='Space'){v8space=true;e.preventDefault()}if(e.key==='Escape'&&v8navModes.has(interactionMode))v8navBack()});
+window.addEventListener('keyup',e=>{if(e.code==='Space')v8space=false});window.addEventListener('blur',()=>v8space=false);
+const v8bindOriginal=bindViewportEvents;
+bindViewportEvents=function(canvas){let fingers=new Map(),gesture=null;const swallow=e=>{e.preventDefault();e.stopImmediatePropagation()};const measure=()=>{const a=[...fingers.values()];return a.length>1?{x:(a[0].x+a[1].x)/2,y:(a[0].y+a[1].y)/2,d:Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y)}:{...a[0],d:0}};
+ function down(e){let mode=e.button===1||v8space?'pan':e.button===2?'orbit':v8navModes.has(interactionMode)?interactionMode:null;if(!mode&&!gesture)return;swallow(e);if(!gesture){gesture={mode,dist:0};v7clearGhost()}fingers.set(e.pointerId,{x:e.clientX,y:e.clientY});canvas.setPointerCapture(e.pointerId);gesture.last=measure();if(fingers.size>1)gesture.multi=true;canvas.style.cursor=gesture.mode==='focus'?'crosshair':'grabbing';}
+ function move(e){if(!fingers.has(e.pointerId)){if(!gesture&&v8navModes.has(interactionMode))canvas.style.cursor=interactionMode==='focus'?'crosshair':'grab';return;}swallow(e);fingers.set(e.pointerId,{x:e.clientX,y:e.clientY});let n=measure(),p=gesture.last,dx=n.x-p.x,dy=n.y-p.y;gesture.dist+=Math.hypot(dx,dy);if(fingers.size>1){if(p.d>0&&n.d>0){camSpherical.radius*=p.d/n.d;updateCameraPosition();v8panDelta(dx,dy)}}else if(!gesture.multi){if(gesture.mode==='pan')v8panDelta(dx,dy);else if(gesture.mode==='orbit'){camSpherical.theta-=dx*.008;camSpherical.phi-=dy*.008;updateCameraPosition()}}gesture.last=n;}
+ function end(e){if(!fingers.has(e.pointerId))return;swallow(e);if(e.type==='pointerup'&&gesture.mode==='focus'&&!gesture.multi&&gesture.dist<8)v8focusAt(e);fingers.delete(e.pointerId);if(fingers.size)gesture.last=measure();else{gesture=null;canvas.style.cursor=v8navModes.has(interactionMode)?'grab':'';}}
+ canvas.addEventListener('pointerdown',down,true);canvas.addEventListener('pointermove',move,true);for(const t of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(t,end,true);canvas.addEventListener('contextmenu',e=>e.preventDefault());canvas.addEventListener('auxclick',e=>{if(e.button===1)e.preventDefault()});window.addEventListener('blur',()=>{fingers.clear();gesture=null;canvas.style.cursor=''});v8bindOriginal(canvas);
+};

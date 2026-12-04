@@ -1,0 +1,21 @@
+XODÓ STUDIO 3D V8 — pacote modular
+
+1. Extraia todos os arquivos, mantendo as pastas css e js juntas de index.html.
+2. Abra index.html no Chrome ou Edge, com internet (Three.js, Tailwind e fonte externos).
+3. No celular, use um navegador que permita abrir o HTML com seus arquivos vizinhos. Se o visualizador do sistema bloquear scripts locais, hospede a pasta em um servidor HTTP estático.
+   Opcional no computador com Python: execute python -m http.server 8000 nesta pasta e acesse http://localhost:8000.
+4. Construir > Área de trabalho: 2×2 (quarto), 10×10 ou 15×15; largura e profundidade independentes. Cada unidade Xodó corresponde a 3 unidades de construção da versão anterior. Redimensionar não altera as peças. Novo mundo vazio limpa o cenário após confirmação.
+5. Câmera: pressione o botão do meio e arraste para deslocar o foco; botão direito para orbitar; espaço + arraste também desloca. No celular use Girar, Mover, Foco e pinça na ferramenta de navegação.
+6. Pintar > Importar foto: enquadre com roda ou pinça, ou digite a porcentagem; confirme somente o recorte. É possível exportar PNG e recortar novamente as camadas. A resolução original limita a nitidez; o limite numérico interno evita valores inválidos.
+7. Salve o cenário e exporte JSON para preservar o trabalho fora do navegador. O JSON inclui dimensão da área e escala. Projetos anteriores podem ser importados; cenários que ultrapassem 15 unidades não cabem nesta versão.
+
+Estrutura:
+index.html — interface
+css/base.css — estilos anteriores
+css/studio-v8.css — interface nova
+js/core.js — motor e ferramentas herdadas da V7
+js/camera.js — navegação e foco
+js/image-editor.js — zoom, enquadramento e recorte
+js/workspace.js — dimensões e limites da área
+
+Validação: sintaxe JS e testes isolados do editor de imagem e limites da área. A renderização WebGL integrada não foi validada neste ambiente por falta de acesso às dependências externas. Não testado em celular físico. Os mecanismos físicos anteriores continuam aproximações.
