@@ -1,0 +1,50 @@
+[
+  {
+    "device": "PC",
+    "viewport": [
+      1366,
+      768
+    ],
+    "search": true,
+    "filters": true,
+    "pagination": true,
+    "packLoad": true,
+    "download": true,
+    "images": 8,
+    "horizontalOverflow": false,
+    "errors": [],
+    "scope": "Catálogo em Chromium com módulos e arquivos reais incorporados pelo harness; navegação file:// bloqueada; sem WebGL"
+  },
+  {
+    "device": "Celular vertical",
+    "viewport": [
+      390,
+      844
+    ],
+    "search": true,
+    "filters": true,
+    "pagination": true,
+    "packLoad": true,
+    "download": true,
+    "images": 8,
+    "horizontalOverflow": false,
+    "errors": [],
+    "scope": "Catálogo em Chromium com módulos e arquivos reais incorporados pelo harness; navegação file:// bloqueada; sem WebGL"
+  },
+  {
+    "device": "Celular horizontal",
+    "viewport": [
+      844,
+      390
+    ],
+    "search": true,
+    "filters": true,
+    "pagination": true,
+    "packLoad": true,
+    "download": true,
+    "images": 8,
+    "horizontalOverflow": false,
+    "errors": [],
+    "scope": "Catálogo em Chromium com módulos e arquivos reais incorporados pelo harness; navegação file:// bloqueada; sem WebGL"
+  }
+]

@@ -1,0 +1,4 @@
+    function v6flood(source,level,boxes,step=.25,limit=60){const occupied=(x,z)=>boxes.some(a=>a[1]<level-1e-4&&a[4]>=level-1e-4&&a[4]>source.y+.02&&x+step/2>a[0]+1e-5&&x-step/2<a[3]-1e-5&&z+step/2>a[2]+1e-5&&z-step/2<a[5]-1e-5);let ix=Math.floor(source.x/step),iz=Math.floor(source.z/step),q=[[ix,iz]],seen=new Set(),out=[];for(let i=0;i<q.length;i++){let [x,z]=q[i],k=x+','+z;if(seen.has(k))continue;seen.add(k);if(Math.abs(x-ix)>limit||Math.abs(z-iz)>limit)return null;let xx=(x+.5)*step,zz=(z+.5)*step;if(occupied(xx,zz))continue;out.push([xx,zz]);if(out.length>3500)return null;q.push([x+1,z],[x-1,z],[x,z+1],[x,z-1])}return out}
+    const v7round=n=>Math.round(n*1e6)/1e6;
+    function v7anchor(value,origin,step){return v7round(origin+Math.floor((value-origin+1e-7)/step)*step)}
+    function v7snapTangential(value,lo,hi,step,dim){if(dim>=hi-lo-1e-6)return v7round(lo);return v7anchor(Math.max(lo,Math.min(hi-1e-6,value)),lo,step)}

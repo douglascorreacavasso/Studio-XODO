@@ -1,0 +1,70 @@
+{
+  "seed": "0x584f444f",
+  "count": 100000,
+  "passed": 100000,
+  "failed": 0,
+  "results": [
+    {
+      "name": "01 Encaixe tangencial e bordas",
+      "cases": 10000,
+      "passed": 10000,
+      "failed": 0
+    },
+    {
+      "name": "02 Recorte e conservação volumétrica",
+      "cases": 10000,
+      "passed": 10000,
+      "failed": 0
+    },
+    {
+      "name": "03 Dimensões, rotação e AABB",
+      "cases": 10000,
+      "passed": 10000,
+      "failed": 0
+    },
+    {
+      "name": "04 Mapeamento UV após cortes",
+      "cases": 10000,
+      "passed": 10000,
+      "failed": 0
+    },
+    {
+      "name": "05 Zoom e enquadramento de texturas",
+      "cases": 10000,
+      "passed": 10000,
+      "failed": 0
+    },
+    {
+      "name": "06 Recipientes, fugas e paredes suspensas",
+      "cases": 10000,
+      "passed": 10000,
+      "failed": 0
+    },
+    {
+      "name": "07 Importação adversarial de projetos",
+      "cases": 10000,
+      "passed": 10000,
+      "failed": 0
+    },
+    {
+      "name": "08 Área de trabalho e preservação da escala",
+      "cases": 10000,
+      "passed": 10000,
+      "failed": 0
+    },
+    {
+      "name": "09 Sobreposição e contato sem invasão",
+      "cases": 10000,
+      "passed": 10000,
+      "failed": 0
+    },
+    {
+      "name": "10 Persistência, nomes e materiais",
+      "cases": 10000,
+      "passed": 10000,
+      "failed": 0
+    }
+  ],
+  "errors": [],
+  "scope": "Algoritmos compartilhados com o editor; não representa 100 mil execuções completas do WebGL."
+}

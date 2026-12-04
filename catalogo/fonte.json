@@ -1,0 +1,512 @@
+{
+  "RT": [
+    "quarto",
+    "cozinha",
+    "estudo",
+    "oficina",
+    "jardim",
+    "brinquedos",
+    "treino",
+    "biblioteca",
+    "música",
+    "descanso",
+    "aquário",
+    "observatório",
+    "laboratório",
+    "galeria",
+    "circuito",
+    "piscina",
+    "torre",
+    "ponte",
+    "labirinto",
+    "doca"
+  ],
+  "RS": [
+    "pastel",
+    "madeira",
+    "espacial",
+    "mecânico",
+    "florestal",
+    "aquático",
+    "doce",
+    "cristal",
+    "acolhedor",
+    "minimalista",
+    "retrô",
+    "brinquedo",
+    "industrial",
+    "mágico",
+    "solar",
+    "noturno",
+    "nuvem",
+    "subterrâneo",
+    "japonês",
+    "colorido"
+  ],
+  "WT": [
+    "Horta Mecânica",
+    "Cidade de Neon",
+    "Mar de Circuitos",
+    "Doceria Orbital",
+    "Floresta de Cristal",
+    "Deserto Solar",
+    "Nuvens Magnéticas",
+    "Caverna de Dados",
+    "Vila dos Livros",
+    "Oficina Abandonada",
+    "Jardim Lunar",
+    "Pântano de Óleo",
+    "Montanha Sonora",
+    "Ilha dos Brinquedos",
+    "Aquário Cósmico",
+    "Torre do Relógio",
+    "Metrô Fantasma",
+    "Fazenda de Robôs",
+    "Museu Vivo",
+    "Praia Pixel",
+    "Castelo Elétrico",
+    "Planície de Sucata",
+    "Laboratório Gelado",
+    "Mercado Flutuante",
+    "Templo das Cores",
+    "Bosque Noturno",
+    "Estação Submersa",
+    "Circo Mecânico",
+    "Biblioteca Infinita",
+    "Vulcão de Vidro",
+    "Cidade Miniatura",
+    "Ponte dos Ventos",
+    "Vale das Baterias",
+    "Fábrica de Sonhos",
+    "Jardim Japonês",
+    "Cânion Musical",
+    "Observatório Antigo",
+    "Ilha Tropical",
+    "Mina de Cristais",
+    "Porto Espacial",
+    "Labirinto Doce",
+    "Parque Retrô",
+    "Pico Nevado",
+    "Mundo de Papel",
+    "Estufa Alienígena",
+    "Rio de Luz",
+    "Arena de Engrenagens",
+    "Pântano Luminoso",
+    "Cidade Chuvosa",
+    "Planeta dos Peixes",
+    "Vale das Frutas",
+    "Subsolo Industrial",
+    "Nuvem Acolhedora",
+    "Galeria Mágica",
+    "Circuito de Corrida",
+    "Doca dos Autômatos",
+    "Ruínas de Código",
+    "Palácio Solar",
+    "Bosque dos Remédios",
+    "Fronteira Desconhecida"
+  ],
+  "ROOM_SPEC": {
+    "quarto": [
+      "cama, porta com dobradiça, área livre",
+      "base 2×2; duas paredes; cama baixa; porta; depois decoração",
+      "ensinar sono, locomoção e passagem"
+    ],
+    "cozinha": [
+      "bancada, geladeira, pia, recipientes",
+      "piso lavável; bancada lateral; nichos; recipientes sólidos",
+      "preparo e alimentação física"
+    ],
+    "estudo": [
+      "mesa, cadeira, painel, blocos de lógica",
+      "base plana; mesa baixa; painel; área de interação",
+      "classificação e estudo"
+    ],
+    "oficina": [
+      "bancada, gavetas, ferramentas, impressora",
+      "base; estações separadas; braço articulado; área de teste",
+      "reparo e criação de objetos"
+    ],
+    "jardim": [
+      "terra, grama, pedras, lago, pergolado",
+      "terreno recortado; bacia; ponte; vegetação; deck",
+      "cultivo e exploração"
+    ],
+    "brinquedos": [
+      "bola, túnel, blocos, balanço",
+      "piso amortecido; objetos soltos; túnel oco; suporte do balanço",
+      "brincadeira e física"
+    ],
+    "treino": [
+      "escadas, rampas, plataformas, trave",
+      "base; rampas; degraus; apoios e corrimãos",
+      "aprendizado motor"
+    ],
+    "biblioteca": [
+      "estantes, livros, mesa",
+      "estantes ancoradas; prateleiras acessíveis; corredor",
+      "leitura e grafos"
+    ],
+    "música": [
+      "teclado, tambores, caixas sonoras",
+      "base; instrumentos com botões físicos; acústica visual",
+      "ritmo e padrões"
+    ],
+    "descanso": [
+      "cama baixa, almofada, luz",
+      "piso plano; cama com acesso; luz controlável",
+      "sono e recuperação"
+    ],
+    "aquário": [
+      "tanque, vidro, passarela",
+      "bacia estanque; vidro sólido; passarela; volume de fluido",
+      "observação e exploração"
+    ],
+    "observatório": [
+      "telescópio, cúpula, plataforma",
+      "base circular; cúpula segmentada; eixo rotativo",
+      "orientação e observação"
+    ],
+    "laboratório": [
+      "mesa, sensores, recipientes",
+      "estações; bancadas; áreas de ensaio; proteção",
+      "experimentos físicos"
+    ],
+    "galeria": [
+      "pedestais, painéis, objetos",
+      "piso; nichos; pedestais; corredor",
+      "exposição e memória"
+    ],
+    "circuito": [
+      "pistas, molas, túneis, obstáculos",
+      "rota principal; atalhos; obstáculos e pontos de retorno",
+      "coordenação e navegação"
+    ],
+    "piscina": [
+      "bacia, escada, rampa, boias",
+      "cavar bacia; borda; volume de água; acesso; objetos flutuantes",
+      "natação e flutuabilidade"
+    ],
+    "torre": [
+      "colunas, escadas, patamares",
+      "fundação; pilares; patamares; escada e saída",
+      "escalada e equilíbrio"
+    ],
+    "ponte": [
+      "pilares, tabuleiro, guarda-corpo",
+      "apoios; tabuleiro segmentado; acessos e proteção",
+      "travessia e carga"
+    ],
+    "labirinto": [
+      "paredes, interruptores, portas",
+      "piso; paredes; rotas alternativas; saída alcançável",
+      "memória espacial"
+    ],
+    "doca": [
+      "rampa, trilhos, caixas, guincho",
+      "base; atracadouro; rampa; área de carga",
+      "transporte e logística"
+    ]
+  },
+  "WORLD_SPEC": [
+    [
+      "canteiros e esteira de irrigação",
+      "horta, estufa, canal, depósito",
+      "válvulas, sementes e colheita"
+    ],
+    [
+      "avenidas e edifícios escalonados",
+      "praça, rua, terraços, estação",
+      "trânsito de robôs e semáforos"
+    ],
+    [
+      "arquipélago de circuitos",
+      "doca, ilhas, ponte, reator",
+      "correntes e circuitos energizados"
+    ],
+    [
+      "fábrica de confeitos orbital",
+      "entrada, esteiras, forno fictício, estoque",
+      "plataformas de açúcar e seleção de formas"
+    ],
+    [
+      "floresta de árvores prismáticas",
+      "clareira, trilhas, cristais, gruta",
+      "refração e coleta de cristais"
+    ],
+    [
+      "dunas e ruínas solares",
+      "oásis, dunas, templo, painel solar",
+      "calor e sombras"
+    ],
+    [
+      "ilhas suspensas magnéticas",
+      "base, ilhas, trilhos, torre",
+      "plataformas móveis e magnetismo"
+    ],
+    [
+      "caverna com arquivos luminosos",
+      "entrada, túneis, arquivo, núcleo",
+      "reconexão de dados e caminhos"
+    ],
+    [
+      "vila de bibliotecas",
+      "praça, estantes, casas, arquivo",
+      "classificação de livros"
+    ],
+    [
+      "oficina em ruínas",
+      "entrada, bancadas, sucata, saída",
+      "reparo de mecanismos"
+    ],
+    [
+      "jardim lunar",
+      "domo, crateras, estufa, antena",
+      "gravidade baixa e cultivo"
+    ],
+    [
+      "pântano viscoso",
+      "margem, passarelas, ilhotas, bomba",
+      "atrito e rotas secas"
+    ],
+    [
+      "montanha de instrumentos",
+      "base, trilha, cavernas sonoras, pico",
+      "sequências rítmicas e ecos"
+    ],
+    [
+      "ilha de brinquedos",
+      "praia, parque, torre, baú",
+      "rampas, molas e blocos"
+    ],
+    [
+      "observatório aquático cósmico",
+      "domo, tubos, tanque, mirante",
+      "flutuação e percurso submerso"
+    ],
+    [
+      "torre de relógio",
+      "base, engrenagens, patamares, mostrador",
+      "sincronização de plataformas"
+    ],
+    [
+      "metrô de fantasia",
+      "estação, plataformas, túneis, terminal",
+      "horários e rotas alternativas"
+    ],
+    [
+      "fazenda automatizada",
+      "curral robótico, horta, silo, oficina",
+      "separação e logística"
+    ],
+    [
+      "museu interativo",
+      "saguão, galerias, arquivo, pátio",
+      "enigmas com objetos"
+    ],
+    [
+      "praia em mosaico",
+      "areia, mar raso, pedras, píer",
+      "ondas, boias e escavação"
+    ],
+    [
+      "castelo energético",
+      "pátio, torres, pontes, salão",
+      "interruptores e pisos elétricos"
+    ],
+    [
+      "planície de peças",
+      "campo, sucata, oficina, depósito",
+      "seleção, carga e reaproveitamento"
+    ],
+    [
+      "laboratório de gelo",
+      "vestíbulo, gelo, bancadas, freezer",
+      "atrito baixo e equilíbrio"
+    ],
+    [
+      "mercado em balsas",
+      "doca, balsas, tendas, depósito",
+      "trocas e pontes móveis"
+    ],
+    [
+      "templo cromático",
+      "pátio, pilares, salas, altar",
+      "combinação de cores e luz"
+    ],
+    [
+      "bosque noturno",
+      "clareira, trilhas, árvores, refúgio",
+      "visão reduzida e lanternas"
+    ],
+    [
+      "estação submarina",
+      "eclusa, tubos, domos, doca",
+      "pressão simulada e natação"
+    ],
+    [
+      "circo de máquinas",
+      "entrada, arena, bastidores, torre",
+      "equilíbrio e ritmo"
+    ],
+    [
+      "biblioteca vertical",
+      "hall, estantes, passarelas, arquivo",
+      "elevadores e relações semânticas"
+    ],
+    [
+      "vulcão vítreo",
+      "base, lava, pontes, câmara",
+      "calor, ilhas seguras e saltos"
+    ],
+    [
+      "cidade de microblocos",
+      "praça, casas, obra, parque",
+      "montagem detalhada"
+    ],
+    [
+      "ponte em cânion",
+      "base, pilares, vãos, mirante",
+      "vento e travessia"
+    ],
+    [
+      "vale energético",
+      "entrada, baterias, canais, estação",
+      "gestão de carga"
+    ],
+    [
+      "fábrica de sonhos",
+      "hall, câmaras, esteiras, núcleo",
+      "padrões e consolidação simulada"
+    ],
+    [
+      "jardim japonês",
+      "portão, lago, bambu, pavilhão",
+      "pontes e pedras de passo"
+    ],
+    [
+      "cânion acústico",
+      "base, grutas, ponte, pico",
+      "identificar frequências"
+    ],
+    [
+      "observatório em ruínas",
+      "entrada, colunas, escadas, cúpula",
+      "alinhamento e astronomia"
+    ],
+    [
+      "ilha tropical",
+      "praia, bosque, lagoa, montanha",
+      "recursos e caminhos"
+    ],
+    [
+      "mina cristalina",
+      "entrada, trilhos, elevador, veio",
+      "transporte e mineração"
+    ],
+    [
+      "porto orbital",
+      "hangar, docas, passarelas, controle",
+      "carga e gravidade"
+    ],
+    [
+      "labirinto de confeitos",
+      "entrada, paredes doces, cruzamentos, saída",
+      "memória e pistas"
+    ],
+    [
+      "parque retrô",
+      "praça, atrações, circuito, bilheteria",
+      "minijogos e movimento"
+    ],
+    [
+      "pico nevado",
+      "base, gelo, cabana, cume",
+      "frio e tração"
+    ],
+    [
+      "mundo de papel",
+      "dobras, pontes, origamis, oficina",
+      "geometria e estruturas leves"
+    ],
+    [
+      "estufa alienígena",
+      "eclusa, plantas, canais, laboratório",
+      "crescimento e padrões"
+    ],
+    [
+      "rio luminoso",
+      "nascente, margens, ponte, delta",
+      "correntes e transporte"
+    ],
+    [
+      "arena de engrenagens",
+      "entrada, rodas, pistões, pódio",
+      "tempo e movimento"
+    ],
+    [
+      "pântano brilhante",
+      "margem, trilhas, ilhotas, gruta",
+      "percepção noturna"
+    ],
+    [
+      "cidade sob chuva",
+      "rua, telhados, drenagem, abrigo",
+      "superfícies molhadas"
+    ],
+    [
+      "planeta aquático",
+      "costa, recifes, domos, abismo",
+      "natação e observação"
+    ],
+    [
+      "vale frutífero",
+      "pomar, terraços, feira, depósito",
+      "colheita e classificação"
+    ],
+    [
+      "subsolo industrial",
+      "elevador, tubos, esteiras, oficina",
+      "rotas de carga e mecanismos"
+    ],
+    [
+      "nuvens de descanso",
+      "ilhas, pontes, camas, mirante",
+      "vento e repouso"
+    ],
+    [
+      "galeria de ilusões",
+      "hall, espelhos, salas, portal",
+      "reflexão e lógica"
+    ],
+    [
+      "circuito de corrida",
+      "box, reta, curvas, chegada",
+      "velocidade e controle"
+    ],
+    [
+      "doca autômata",
+      "cais, guinchos, trilhos, armazém",
+      "manipulação e carga"
+    ],
+    [
+      "ruínas computacionais",
+      "entrada, pilares, terminais, núcleo",
+      "regras e reconstrução de grafos"
+    ],
+    [
+      "palácio solar",
+      "pátio, escadas, torres, salão",
+      "energia e rotas verticais"
+    ],
+    [
+      "bosque medicinal",
+      "clareira, canteiros, gruta, refúgio",
+      "identificação de plantas e recursos"
+    ],
+    [
+      "fronteira procedural",
+      "base, biomas mistos, ruínas, saída",
+      "descoberta de regras"
+    ]
+  ]
+}

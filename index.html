@@ -2,21 +2,21 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>XODÓ Studio 3D V8 — Construção, pintura e superfícies interativas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>XODÓ Studio 3D V12 Mobile — Construção, pintura e superfícies interativas</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Three.js r128 -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" onerror="document.addEventListener('DOMContentLoaded',()=>{document.body.insertAdjacentHTML('afterbegin','<div style=&quot;position:fixed;inset:0;z-index:9999;background:#17131f;color:white;padding:32px;font:18px system-ui&quot;>Não foi possível carregar o motor Three.js. Abra este HTML com internet ativa e recarregue a página.</div>')})"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" onerror="window.xodoThreeFailed=true"></script>
   <!-- Google Font Inter -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   
-<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/studio-v8.css"></head>
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/studio-v8.css"><link rel="stylesheet" href="css/mobile.css"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#17131f"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="css/catalogo.css"></head>
 <body class="flex flex-col md:flex-row h-screen w-screen overflow-hidden select-none">
 
   <!-- ==================== VIEWPORT 3D AREA ==================== -->
   <div id="viewportContainer" class="relative w-full h-[46vh] md:h-full md:flex-1 bg-[#0e0b15] overflow-hidden">
-    <canvas id="viewport3d"></canvas>
+    <canvas id="viewport3d" aria-label="Área de construção tridimensional"></canvas><div id="m9top"><button onclick="m9expand()" id="m9expand" title="Ampliar área 3D">⛶ Tela 3D</button><button onclick="m9diagnostic()" id="m9status" aria-live="polite">3D: preparando</button><button onclick="m9tools()" id="m9tools" aria-expanded="false">⚙ Visão</button></div><div id="m9error" hidden><strong>Editor 3D indisponível</strong><p id="m9errorText"></p><button onclick="location.reload()">Tentar novamente</button></div>
 <div id="v8cameraTools" role="toolbar" aria-label="Navegação 3D"><button data-navmode="orbit" title="Girar a câmera" onclick="v8nav('orbit')"><span>⟳</span> Girar</button><button data-navmode="pan" title="Deslocar a câmera e seu eixo" onclick="v8nav('pan')"><span>✋</span> Mover</button><button data-navmode="focus" title="Escolher centro de rotação" onclick="v8nav('focus')"><span>⌖</span> Foco</button><button onclick="v8focusSelection()" title="Centralizar na seleção"><span>▣</span> Seleção</button><button onclick="v8navBack()" title="Voltar à ferramenta anterior"><span>↩</span> Editar</button></div><div id="v8pivot" hidden></div><div id="v8navHint" aria-live="polite">Scroll pressionado: mover câmera</div><div id="v7placement" aria-live="polite"></div>
 
     <!-- Top Floating Header / Status -->
@@ -24,7 +24,7 @@
       <div class="pointer-events-auto flex items-center gap-2 bg-[#1d172a]/90 backdrop-blur-md border border-[#3d3154] px-3 py-1.5 rounded-2xl shadow-lg">
         <span class="w-2.5 h-2.5 rounded-full bg-[#ff87c8] animate-pulse"></span>
         <span class="font-extrabold text-sm tracking-tight bg-gradient-to-r from-[#ff87c8] via-[#ffd879] to-[#71f4ed] bg-clip-text text-transparent">
-          XODÓ Studio 3D V8
+          XODÓ Studio 3D V12
         </span>
         <span id="sceneTitleBadge" class="hidden sm:inline-block text-xs text-[#c9bad9] bg-[#282038] px-2 py-0.5 rounded-full border border-[#3d3154]">
           Quarto Inicial do Ovo
@@ -106,7 +106,7 @@
       </button>
     </nav>
 
-    <!-- Scrollable Tab Content -->
+    <div class="v12catbar"><button class="v12launch" onclick="v12openCatalog()">Catálogo 3D · 300 mundos + 400 cômodos</button></div><div id="m9quick"><button onclick="m9expand()">⛶ Ampliar 3D</button><button onclick="m9export()">↓ Salvar arquivo</button><button onclick="m9diagnostic()">Diagnóstico</button></div><!-- Scrollable Tab Content -->
     <div class="flex-1 overflow-y-auto p-3.5 space-y-4">
 
       <!-- ==================== TAB 1: CONSTRUIR ==================== -->
@@ -175,6 +175,7 @@
         </div>
 
 <div class="v6panel"><h3>Precisão · grade e transformação</h3><div class="v6row"><label>Grade<select id="v6grid"><option>1</option><option>0.5</option><option>0.25</option><option>0.1</option><option>0.05</option></select></label><label>Cor atual<input id="v6color" type="color" value="#ff87c8" onchange="selectedQuickColor=this.value;setBrushColor(this.value)"></label></div><div class="v6row3"><label>X<input id="v6x" type="number" step="0.05" value="0"></label><label>Y<input id="v6y" type="number" step="0.05" value="0"></label><label>Z<input id="v6z" type="number" step="0.05" value="0"></label></div><div class="v6row"><button onclick="v6placeExact()">Criar na posição</button><button onclick="v6move()">Mover seleção para X/Y/Z</button><button onclick="v6resize()">Aplicar medidas X/Y/Z da forma</button><button onclick="v6undo()">Desfazer edição</button></div></div>
+<div class="v6panel" id="v11floorplanPanel"><h3>Planta baixa de quartos</h3><p>Veja o mundo por cima, desenhe linhas como se fosse uma planta e transforme cada traço em parede 3D.</p><div class="v6row"><button onclick="v11enterFloorplan()">Modo planta baixa</button><button onclick="v11raiseFloorplan()">Erguer paredes da planta</button><button onclick="v6view('iso')">Voltar ao 3D</button></div><p class="text-[11px] text-[#c9bad9]">Dica: use linha, retângulo, círculo ou mão livre. Cada linha da guia vira uma parede quando você clicar em <strong>Erguer paredes da planta</strong>.</p></div>
 <div class="v6panel"><h3>Traçado de paredes e formas</h3><p>Desenhe no chão; depois gere a parede com a altura e espessura desejadas. O traço fica disponível até ser apagado.</p><div class="v6row"><label>Guia<select id="v6shape"><option value="free">Mão livre</option><option value="line">Linha</option><option value="circle">Círculo / arco</option><option value="rect">Retângulo</option><option value="tri">Triângulo</option></select></label><label>Arco (graus)<input id="v6arc" type="number" min="5" max="360" value="360"></label><label>Espessura<input id="v6thick" type="number" min="0.05" max="2" step="0.05" value="0.18"></label><label>Altura<input id="v6wallh" type="number" min="0.05" max="100" step="0.05" value="3" inputmode="decimal" oninput="document.getElementById('wallHeightSlider').value=this.value;document.getElementById('wallHeightVal').textContent=this.value"></label></div><div class="v6row"><button onclick="setInteractionMode('guide')">Desenhar guia</button><button onclick="v6wall()">Erguer parede no traço</button><button onclick="setInteractionMode('follow')">Seguir trecho da guia</button><button onclick="v6clearGuide()">Apagar guia</button></div></div>
 <div class="v6panel"><h3>Borracha de volume · portas e janelas</h3><p>Defina a caixa de corte, toque na parede para posicioná-la e ajuste o centro. O corte divide blocos retangulares em sólidos menores.</p><div class="v6row3"><label>Largura<input id="v6cw" type="number" step="0.05" min="0.05" value="1"></label><label>Altura<input id="v6ch" type="number" step="0.05" min="0.05" value="1.5"></label><label>Profundidade<input id="v6cd" type="number" step="0.05" min="0.05" value="2"></label><label>Centro X<input id="v6cx" type="number" step="0.05" value="0" onchange="v6cutPreview()"></label><label>Centro Y<input id="v6cy" type="number" step="0.05" value="1" onchange="v6cutPreview()"></label><label>Centro Z<input id="v6cz" type="number" step="0.05" value="0" onchange="v6cutPreview()"></label></div><div class="v6row"><button onclick="setInteractionMode('cut');v6cutPreview()">Posicionar borracha</button><button onclick="v6cut()">Executar recorte</button><button onclick="v6hideCut()">Ocultar borracha</button></div></div>
 <div class="v6panel"><h3>Grupo reutilizável</h3><label>Nome<input id="v6groupname" placeholder="Piscina, cama, ponte..."></label><div class="v6row"><button onclick="v6saveGroup()">Salvar grupo</button><button onclick="v6exportGroup()">Exportar grupo JSON</button><button onclick="v6pickGroup()">Selecionar grupo do item</button><button onclick="v6loadGroup()">Inserir grupo em X/Y/Z</button></div><select id="v6groupList"></select><label>Importar grupo JSON<input type="file" accept=".json,application/json" onchange="v6importGroup(event)"></label></div>
@@ -503,6 +504,32 @@
           <div id="savedTexturesList" class="grid grid-cols-3 gap-2 pt-1"></div>
         </div>
 
+        <div class="bg-[#282038] border border-[#3d3154] p-3 rounded-2xl space-y-2.5" id="v11TextureLabCard">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-[#71f4ed]">Mar de Texturas & Geração Automática</h3>
+          <p class="text-[11px] text-[#c9bad9]">Biblioteca base inspirada em pedra, lava, água, grama, tijolo, cristal, madeira e pisos. Gere novas texturas automaticamente e salve as que você gostar.</p>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="v11GenerateTextureVariant()" class="py-2 px-3 rounded-xl bg-[#1d172a] border border-[#71f4ed]/50 text-[#71f4ed] text-xs font-bold">✨ Gerar textura nova</button>
+            <button onclick="v11SaveGeneratedTexture()" class="py-2 px-3 rounded-xl bg-[#1d172a] border border-[#ffd879]/50 text-[#ffd879] text-xs font-bold">💾 Gostei, salvar</button>
+            <button onclick="v11UseGeneratedTexture()" class="py-2 px-3 rounded-xl bg-[#1d172a] border border-[#ff87c8]/50 text-[#ff87c8] text-xs font-bold">🎨 Usar agora</button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-[180px_1fr] gap-3 items-start">
+            <canvas id="v11GeneratedTexturePreview" width="256" height="256" class="w-full max-w-[180px] aspect-square rounded-xl border border-[#3d3154] bg-[#1d172a]"></canvas>
+            <div class="space-y-2">
+              <div class="text-[11px] text-[#c9bad9]" id="v11GeneratedTextureMeta">Clique em <strong>Gerar textura nova</strong> para criar uma variação automática a partir das texturas base da biblioteca.</div>
+              <div class="flex flex-wrap gap-2">
+                <label class="cursor-pointer py-2 px-3 rounded-xl bg-[#1d172a] border border-[#3d3154] text-xs font-bold text-white">📁 Importar arquivo
+                  <input id="v11ImportTextureFile" type="file" accept="image/*" class="hidden" onchange="v11ImportTextureFile(event)">
+                </label>
+                <input id="v11TextureUrl" type="url" placeholder="https://... (opcional)" class="flex-1 min-w-[160px] bg-[#1d172a] border border-[#3d3154] rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-[#71f4ed]" />
+                <button onclick="v11ImportTextureURL()" class="py-2 px-3 rounded-xl bg-[#1d172a] border border-[#3d3154] text-xs font-bold text-white">Link</button>
+              </div>
+              <div class="text-[10px] text-[#c9bad9]">Se o link bloquear carregamento por segurança do navegador, use a opção de arquivo.</div>
+            </div>
+          </div>
+          <div id="v11BuiltinTextureFilters" class="flex flex-wrap gap-1.5 pt-1"></div>
+          <div id="v11BuiltinTextures" class="grid grid-cols-2 sm:grid-cols-3 gap-2 pt-1"></div>
+        </div>
+
         <!-- Save Full Room / Scenario -->
         <div class="bg-[#282038] border border-[#3d3154] p-3 rounded-2xl space-y-2.5">
           <h3 class="text-xs font-bold uppercase tracking-wider text-[#ffd879]">Salvar Cômodo / Cenário Completo</h3>
@@ -540,10 +567,11 @@
   <div id="toastBox" class="fixed top-16 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-200 bg-[#282038] border border-[#71f4ed] text-white px-4 py-2 rounded-full text-xs font-semibold shadow-2xl">
   </div>
 
-  <script src="js/core.js"></script>
+  <script src="js/qa-engine.js"></script>
+<script src="js/core.js"></script>
 <script src="js/camera.js"></script>
 <script src="js/image-editor.js"></script>
-<script src="js/workspace.js"></script>
+<script src="js/workspace.js"></script><script src="js/hardening.js"></script><script src="js/mobile.js"></script>
 
-<script>if(window.xodoThreeFailed||!window.THREE){const e=document.getElementById("v7placement");if(e){e.textContent="Three.js não carregou. Conecte-se à internet e recarregue o arquivo.";e.style.color="#ff8787"}}</script><dialog id="v8cropDialog"><div class="v8crophead"><div><strong>Enquadrar e recortar imagem</strong><small id="v8cropInfo">Selecione a região que deseja transformar em textura.</small></div><button onclick="v8closeCrop()" aria-label="Fechar">✕</button></div><div class="v8cropstage"><canvas id="v8cropCanvas" width="768" height="768" aria-label="Prévia do recorte; arraste para mover e use pinça para ampliar"></canvas><div class="v8cropcross"></div></div><div class="v8cropcontrols"><button onclick="v8cropZoom(1/1.5)">−</button><label>Zoom (%)<input id="v8cropPercent" type="number" min="0.0001" step="any" value="100" onchange="v8cropExact(this.value)"></label><button onclick="v8cropZoom(1.5)">＋</button><button onclick="v8cropFit(false)">Imagem inteira</button><button onclick="v8cropFit(true)">Preencher</button><label>Saída<select id="v8cropResolution"><option value="512">512 px</option><option value="1024">1024 px</option><option value="2048">2048 px</option></select></label><label>Formato<select id="v8cropFormat" onchange="v8cropAspect()"><option value="face">Face selecionada</option><option value="square">Quadrado</option><option value="original">Original</option><option value="wide">16:9</option><option value="portrait">9:16</option></select></label></div><p class="v8help">Arraste para enquadrar; roda do mouse ou dois dedos para ampliar. A borda define o que será salvo. A resolução original limita a nitidez.</p><div class="v8cropfooter"><button onclick="v8exportCrop()">Salvar PNG</button><button class="v8primary" onclick="v8confirmCrop()">Usar somente este recorte</button></div></dialog></body>
+<dialog id="v8cropDialog"><div class="v8crophead"><div><strong>Enquadrar e recortar imagem</strong><small id="v8cropInfo">Selecione a região que deseja transformar em textura.</small></div><button onclick="v8closeCrop()" aria-label="Fechar">✕</button></div><div class="v8cropstage"><canvas id="v8cropCanvas" width="768" height="768" aria-label="Prévia do recorte; arraste para mover e use pinça para ampliar"></canvas><div class="v8cropcross"></div></div><div class="v8cropcontrols"><button onclick="v8cropZoom(1/1.5)">−</button><label>Zoom (%)<input id="v8cropPercent" type="number" min="0.0001" step="any" value="100" onchange="v8cropExact(this.value)"></label><button onclick="v8cropZoom(1.5)">＋</button><button onclick="v8cropFit(false)">Imagem inteira</button><button onclick="v8cropFit(true)">Preencher</button><label>Saída<select id="v8cropResolution"><option value="512">512 px</option><option value="1024">1024 px</option><option value="2048">2048 px</option></select></label><label>Formato<select id="v8cropFormat" onchange="v8cropAspect()"><option value="face">Face selecionada</option><option value="square">Quadrado</option><option value="original">Original</option><option value="wide">16:9</option><option value="portrait">9:16</option></select></label></div><p class="v8help">Arraste para enquadrar; roda do mouse ou dois dedos para ampliar. A borda define o que será salvo. A resolução original limita a nitidez.</p><div class="v8cropfooter"><button onclick="v8exportCrop()">Salvar PNG</button><button class="v8primary" onclick="v8confirmCrop()">Usar somente este recorte</button></div></dialog><script src="js/texture-lab.js"></script><dialog id="v12cat"><header><div><h2>Catálogo de construções XODÓ</h2><p>Modelos editáveis gerados por módulos · prévias geométricas ilustrativas dos próprios dados.</p></div><button id="v12close">Fechar ×</button></header><div class="v12filters"><button id="v12modeWorld" aria-pressed="true">300 mundos</button><button id="v12modeRoom" aria-pressed="false">400 cômodos</button><input id="v12search" type="search" placeholder="Buscar nome, descrição ou ID" aria-label="Buscar cenário"><select id="v12theme" aria-label="Tema"></select></div><p id="v12catNote" role="status"></p><div id="v12cards"></div><footer><button id="v12prev">Anterior</button><span id="v12count"></span><button id="v12next">Próxima</button></footer></dialog><script src="catalogo/indice.js"></script><script src="js/catalogo.js"></script></body>
 </html>

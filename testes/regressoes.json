@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Encaixe no último trecho da face",
+    "v9": false,
+    "v10": true
+  },
+  {
+    "name": "Parede suspensa não veda o líquido",
+    "v9": false,
+    "v10": true
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "device": "Desktop",
+    "width": 1366,
+    "height": 768,
+    "externalDependencies": "bloqueadas propositalmente para teste de falha",
+    "diagnostic": "3D: falhou",
+    "warningVisible": true,
+    "cropPixel": [
+      0,
+      0,
+      255,
+      255
+    ],
+    "webglContext": false,
+    "viewport": 1366,
+    "scrollWidth": 1366,
+    "qa": true
+  },
+  {
+    "device": "Celular vertical",
+    "width": 390,
+    "height": 844,
+    "externalDependencies": "bloqueadas propositalmente para teste de falha",
+    "diagnostic": "3D: falhou",
+    "warningVisible": true,
+    "cropPixel": [
+      0,
+      0,
+      255,
+      255
+    ],
+    "webglContext": false,
+    "viewport": 390,
+    "scrollWidth": 390,
+    "qa": true
+  },
+  {
+    "device": "Celular horizontal",
+    "width": 844,
+    "height": 390,
+    "externalDependencies": "bloqueadas propositalmente para teste de falha",
+    "diagnostic": "3D: falhou",
+    "warningVisible": true,
+    "cropPixel": [
+      0,
+      0,
+      255,
+      255
+    ],
+    "webglContext": false,
+    "viewport": 844,
+    "scrollWidth": 844,
+    "qa": true
+  }
+]
