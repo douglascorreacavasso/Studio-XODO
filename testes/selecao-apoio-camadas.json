@@ -1,0 +1,257 @@
+[
+  {
+    "device": "pc",
+    "test": "ovo padrão 0.35",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "câmera e névoa desligadas por padrão",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "cubo sozinho: ovo nasce sobre cubo",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "modelo de ovo sem pernas",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "zoom não muda com tamanho do território",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "cobrir chão preserva cubo e apoia no chão",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "gerar 3D preserva cubo",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "mundo 30x30: cubo visível e ovo tamanho fixo",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "menu Área seleciona território inteiro",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "terreno abre território",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "menu peça limpa terreno",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "cubo abre peça e camadas",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "camada bloqueada até nível 10",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "camada liberada no nível 10",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "ajuda contextual",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "sem piso ou peça: não solta no vazio",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "sem erros JS",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "ovo padrão 0.35",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "câmera e névoa desligadas por padrão",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "cubo sozinho: ovo nasce sobre cubo",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "modelo de ovo sem pernas",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "zoom não muda com tamanho do território",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "cobrir chão preserva cubo e apoia no chão",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "gerar 3D preserva cubo",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "mundo 30x30: cubo visível e ovo tamanho fixo",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "menu Área seleciona território inteiro",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "terreno abre território",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "menu peça limpa terreno",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "cubo abre peça e camadas",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "camada bloqueada até nível 10",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "camada liberada no nível 10",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "ajuda contextual",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "sem piso ou peça: não solta no vazio",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "sem erros JS",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "ovo padrão 0.35",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "câmera e névoa desligadas por padrão",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "cubo sozinho: ovo nasce sobre cubo",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "modelo de ovo sem pernas",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "zoom não muda com tamanho do território",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "cobrir chão preserva cubo e apoia no chão",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "gerar 3D preserva cubo",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "mundo 30x30: cubo visível e ovo tamanho fixo",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "menu Área seleciona território inteiro",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "terreno abre território",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "menu peça limpa terreno",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "cubo abre peça e camadas",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "camada bloqueada até nível 10",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "camada liberada no nível 10",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "ajuda contextual",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "sem piso ou peça: não solta no vazio",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "sem erros JS",
+    "ok": true
+  }
+]

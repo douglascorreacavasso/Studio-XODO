@@ -1,0 +1,1 @@
+window.XodoHosted=true;window.XodoLocalPacks={};window.XodoLocalThumbs={};window.Xodo20Worlds={};

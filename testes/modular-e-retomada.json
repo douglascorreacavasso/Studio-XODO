@@ -1,0 +1,25 @@
+{
+  "hosted": {
+    "a": 30,
+    "b": 2,
+    "valid": true,
+    "hosted": true,
+    "desktop": true,
+    "requests": [
+      "mundos/v31island.json",
+      "comodos/sala_0_0.json"
+    ],
+    "errors": [],
+    "method": "scripts reais, fetch substitu\u00eddo por leitura dos arquivos; HTTP real bloqueado pelo navegador gerenciado"
+  },
+  "editedResume": {
+    "x": 3,
+    "z": 4,
+    "y": 0.05
+  },
+  "blockedResumeFallsBack": {
+    "x": 0,
+    "z": -4,
+    "y": 0.05
+  }
+}

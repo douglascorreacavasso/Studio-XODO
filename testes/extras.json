@@ -1,0 +1,32 @@
+{
+  "occlusion": {
+    "hidden": 0,
+    "visible": 340,
+    "backend": "CPU depth"
+  },
+  "generator": {
+    "cases": 300,
+    "pairs": 31422,
+    "pieces": 4483,
+    "bad": [],
+    "failures": 0
+  },
+  "partial": {
+    "pieces": 2,
+    "span": 12,
+    "ramp": true,
+    "overlap": false,
+    "message": "6 pe\u00e7as geradas \u00b7 1 ignoradas (1 conflito(s))."
+  },
+  "light": {
+    "changed": "#334488",
+    "restored": true,
+    "exported": true
+  },
+  "errors": [],
+  "hosted": {
+    "notValidated": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://localhost:8765/index.html\nCall log:\n  - navigating to \"http://localhost:8765/index.html\", waiting until \"load\"\n",
+    "requests": [],
+    "errors": []
+  }
+}

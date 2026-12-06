@@ -1,0 +1,11 @@
+(function(root){'use strict';
+const E=1e-5, rad=a=>(a||0)*Math.PI/180;
+function axes(o){let a=rad(o.rot),c=Math.cos(a),s=Math.sin(a);return [[c,-s],[s,c]]}
+function overlap(a,b){if(a.y+a.h<=b.y+E||b.y+b.h<=a.y+E)return false;let A=axes(a),B=axes(b),d=[b.x-a.x,b.z-a.z];for(let u of [...A,...B]){let dot=v=>u[0]*v[0]+u[1]*v[1],r=Math.abs(dot(A[0]))*a.w/2+Math.abs(dot(A[1]))*a.d/2+Math.abs(dot(B[0]))*b.w/2+Math.abs(dot(B[1]))*b.d/2;if(Math.abs(dot(d))>=r-E)return false}return true}
+function circleBox(x,z,r,o){let a=rad(o.rot),c=Math.cos(a),s=Math.sin(a),dx=x-o.x,dz=z-o.z,u=dx*c-dz*s,v=dx*s+dz*c;return Math.hypot(Math.max(0,Math.abs(u)-o.w/2),Math.max(0,Math.abs(v)-o.d/2))<r-E}
+function depthAt(f,x,y){let p=f.pp;for(let i=1;i<p.length-1;i++){let [a,b,c]=[p[0],p[i],p[i+1]],d=(b[1]-c[1])*(a[0]-c[0])+(c[0]-b[0])*(a[1]-c[1]);if(Math.abs(d)<1e-10)continue;let u=((b[1]-c[1])*(x-c[0])+(c[0]-b[0])*(y-c[1]))/d,v=((c[1]-a[1])*(x-c[0])+(a[0]-c[0])*(y-c[1]))/d,w=1-u-v;if(Math.min(u,v,w)>=-E)return u*a[2]+v*b[2]+w*c[2]}return -Infinity}
+function turn(os,angle){let a=rad(angle),c=Math.cos(a),s=Math.sin(a),x=os.reduce((n,o)=>n+o.x,0)/os.length,z=os.reduce((n,o)=>n+o.z,0)/os.length;return os.map(o=>({...o,x:x+(o.x-x)*c+(o.z-z)*s,z:z-(o.x-x)*s+(o.z-z)*c,rot:((o.rot+angle)%360+360)%360}))}
+function hull(points){let a=points.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]),cross=(o,p,q)=>(p[0]-o[0])*(q[1]-o[1])-(p[1]-o[1])*(q[0]-o[0]);let lo=[],hi=[];for(let p of a){while(lo.length>1&&cross(lo.at(-2),lo.at(-1),p)<=E)lo.pop();lo.push(p)}for(let p of a.reverse()){while(hi.length>1&&cross(hi.at(-2),hi.at(-1),p)<=E)hi.pop();hi.push(p)}return lo.slice(0,-1).concat(hi.slice(0,-1))}
+function shadow(o,floor,az,el,area){let a=rad(o.rot),c=Math.cos(a),s=Math.sin(a),dx=-Math.sin(rad(az))/Math.tan(rad(el)),dz=-Math.cos(rad(az))/Math.tan(rad(el)),n=area/2,cl=v=>Math.max(-n,Math.min(n,v)),pts=[];for(let y of [o.y,o.y+o.h])for(let [u,v] of [[-1,-1],[1,-1],[1,1],[-1,1]]){let h=Math.max(0,y-floor);pts.push([cl(o.x+u*o.w/2*c+v*o.d/2*s+dx*h),cl(o.z-u*o.w/2*s+v*o.d/2*c+dz*h)])}return hull(pts).map(([x,z])=>[x,floor+.006,z])}
+const api={overlap,circleBox,depthAt,turn,hull,shadow};if(typeof module!=='undefined')module.exports=api;else root.Xodo32Geometry=api;
+})(globalThis);

@@ -1,0 +1,212 @@
+[
+  {
+    "device": "pc",
+    "test": "layout",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "webgl",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "rotate90",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "undo",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "redo",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "rotate30",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "rotation_collision",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "fresh",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "continue_enabled",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "checkpoint",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "depth_actor",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "generator",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "no_overlap",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "no_js_errors",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "layout",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "webgl",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "rotate90",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "undo",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "redo",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "rotate30",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "rotation_collision",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "fresh",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "continue_enabled",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "checkpoint",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "depth_actor",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "generator",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "no_overlap",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "no_js_errors",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "layout",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "webgl",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "rotate90",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "undo",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "redo",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "rotate30",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "rotation_collision",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "fresh",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "continue_enabled",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "checkpoint",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "depth_actor",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "generator",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "no_overlap",
+    "ok": true
+  },
+  {
+    "device": "landscape",
+    "test": "no_js_errors",
+    "ok": true
+  }
+]
