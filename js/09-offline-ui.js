@@ -49,7 +49,9 @@ const localPatterns=(()=>{  const PALETTES={
     ['electric_void','Fissura Elétrica','Especial','veins',['#211f4a','#382e6e','#4dd6ff','#96f4ff','#7d4dff']],
     ['candy_gloss','Doce Pastel','Especial','amoeba',['#d08ee1','#e5b2ef','#f2d0f7','#a96bc6','#ffffff']],
     ['cave_ore','Caverna Metálica','Especial','ore',['#2e3443','#4f5b75','#7d8ca8','#d8e4ff','#8b96a9']],
-    ['sand_road','Estrada de Areia','Terra','road',PALETTES.sand]
+    ['sand_road','Estrada de Areia','Terra','road',PALETTES.sand],
+    ['v33_grass','Grama de terraço','Grama','amoeba',['#719949','#83ab51','#96bc64','#587d3a','#a6c976']],
+    ['v33_ice','Gelo dos terraços','Gelo','ice',PALETTES.ice],['v33_moss','Musgo das ruínas','Grama','amoeba',PALETTES.moss],['v33_sand','Areia de dunas','Terra','pits',PALETTES.sand],['v33_stone','Alvenaria monumental','Pedra','brick',['#596577','#748398','#8f9bad','#454f60','#a9b3c2']],['v33_icebrick','Tijolo glacial','Gelo','brick',PALETTES.ice],['v33_ruin','Pedra de ruína','Pedra','cobble',['#595467','#7d7389','#9c91aa','#413e50','#c5b9cf']],['v33_sandstone','Arenito esculpido','Pedra','brick',PALETTES.sand],['v33_metal','Metal modular','Especial','tile',['#526376','#728497','#96a5b2','#3d4956','#b2c3d2']],['v33_wood','Tábuas de passarela','Madeira','wood',PALETTES.wood]
   ];
 
   function mulberry32(a){return function(){let t=a+=0x6D2B79F5;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return ((t^t>>>14)>>>0)/4294967296}}

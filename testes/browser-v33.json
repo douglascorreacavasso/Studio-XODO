@@ -1,0 +1,272 @@
+[
+  {
+    "device": "pc",
+    "test": "layout",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "campo numérico",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "aplicar 100 × 100",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "chão 100 e cubo preservado",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "gerar parede de 80u",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "portal 100",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "validar projeto 100",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "dimensão inválida preserva estado",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "redução com peças fora bloqueada",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "ateliê isolado",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "móvel cadastrado",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "retorno ao mundo preservado",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "catálogo V33 integrado",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "labirinto com 24 muros",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "texturas resolvidas",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "entrada elevada",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "caverna com rampas e passarela",
+    "ok": true
+  },
+  {
+    "device": "pc",
+    "test": "sem exceções JavaScript",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "layout",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "campo numérico",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "aplicar 100 × 100",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "chão 100 e cubo preservado",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "gerar parede de 80u",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "portal 100",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "validar projeto 100",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "dimensão inválida preserva estado",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "redução com peças fora bloqueada",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "ateliê isolado",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "móvel cadastrado",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "retorno ao mundo preservado",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "catálogo V33 integrado",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "labirinto com 24 muros",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "texturas resolvidas",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "entrada elevada",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "caverna com rampas e passarela",
+    "ok": true
+  },
+  {
+    "device": "mobile",
+    "test": "sem exceções JavaScript",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "layout",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "campo numérico",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "aplicar 100 × 100",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "chão 100 e cubo preservado",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "gerar parede de 80u",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "portal 100",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "validar projeto 100",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "dimensão inválida preserva estado",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "redução com peças fora bloqueada",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "ateliê isolado",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "móvel cadastrado",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "retorno ao mundo preservado",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "catálogo V33 integrado",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "labirinto com 24 muros",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "texturas resolvidas",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "entrada elevada",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "caverna com rampas e passarela",
+    "ok": true
+  },
+  {
+    "device": "deitado",
+    "test": "sem exceções JavaScript",
+    "ok": true
+  }
+]

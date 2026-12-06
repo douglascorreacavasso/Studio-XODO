@@ -1,29 +1,22 @@
-# XODÓ Studio V32 — edição PC, celular e publicação
+# XODÓ Studio V33
 
 ## Abrir
-- Para publicar: extraia o ZIP e publique o conteúdo da pasta, mantendo `index.html`, `css/`, `js/`, `mundos/`, `comodos/`, `miniaturas/` e `catalogo.json` na mesma estrutura. O index detecta a interface de desktop ou celular. `?layout=desktop` e `?layout=mobile` permitem forçar o layout.
-- Para uso local Android: abra diretamente o HTML único em `offline/XODO_V32_Offline.html`, sem depender de fetch, internet ou CDN. Extraia antes de abrir. O navegador precisa executar JavaScript. Não abra apenas a prévia de um gerenciador de arquivos.
-- `index-local.html` é uma alternativa modular com dados incorporados, mas requer acesso aos scripts relativos. O `index.html` publicado carrega os JSONs individualmente.
-- Salve seus mundos em JSON antes de trocar de arquivo. O navegador pode restringir o armazenamento local em URLs content:// ou file://; exporte também os pontos de teste para garantir recuperação.
+- Para publicação: envie a estrutura de pastas inteira para a hospedagem estática (por exemplo GitHub Pages), com index.html na raiz. O layout é detectado por largura e tipo de ponteiro. `?layout=desktop` ou `?layout=mobile` força a escolha.
+- Para uso offline, use os HTML autocontidos entregues separadamente. No ZIP, `offline/XODO_V33_Offline.html` contém a versão automática. Não necessita de scripts externos.
+- O limite de proteção do editor para dimensões quadradas é 2–1000 u. 2 × 2 é o quarto padrão; 30 × 30 é o tamanho padrão de referência dos novos mundos, não uma trava. Em territórios muito grandes, a visualização e análise de caminhos usam amostragem adaptativa. O limite anterior de 5000 peças e 500 linhas por projeto continua.
 
-## Correções
-- Renderização com buffer de profundidade por WebGL, com alternativa por CPU. Sombras projetadas no chão e luz ambiente/direcional; seleção com profundidade, não desenho do personagem por cima da parede.
-- Rotação em graus e atalhos Q/E, ±90°; colisão orientada de caixas. Formas irregulares e malhas ainda usam aproximações conservadoras.
-- Histórico: Ctrl+Z, Ctrl+Shift+Z/Ctrl+Y e botões sempre visíveis. Retomada de testes por cenário, forma e nível. Se uma edição bloquear o ponto salvo, volta a apoio válido.
-- Seleção: Área seleciona o território inteiro; clicar no piso seleciona o terreno, clicar em peça abre Peça; seleção múltipla separada. Piso não entra na seleção múltipla de peças.
-- Camadas evolutivas são regras de aparecimento por nível e capacidade, não andares nem camadas de textura. O editor mostra a geometria completa; o simulador filtra conteúdo bloqueado. Nível zero e nenhum requisito = disponível sempre. A revelação por proximidade e a câmera seguindo o personagem são opcionais, inicialmente desligadas.
-- Ovo padrão 0,35 × 0,35 u, independente da área. Sem piso, busca apoio em peça sólida com espaço suficiente; se não houver apoio seguro, não inicia. Pode solicitar início sobre a peça selecionada. Cobrir o chão preserva peças manuais e ajusta as alturas ao criar o piso.
-- Dicas contextuais nas principais ferramentas, ativadas por hover, foco ou seleção, sem alterar a posição dos botões.
-- Gerador recorta trechos de paredes que conflitam com objetos manuais; não descarta toda a planta. Textura composta do chão não é repetida integralmente por célula; renderização CPU inclui filtragem de nível de detalhe.
+## Ferramentas
+- Território: digite um lado e aplique. A ampliação preserva as dimensões dos objetos e redimensiona o piso-base; a redução que cortaria objetos, planta ou portal é rejeitada. Novo mundo vazio é uma operação separada. A área de trabalho continua quadrada.
+- Regras > Trajetória programável: offsets X,Y,Z relativos à origem, um por linha. Ciclo por relógio: período por estado e tempo de transição. Embarque: dois estados, deslocamento quando o personagem está apoiado. A física bloqueia movimentos que conflitam com sólidos. Há aceleração do relógio somente para teste, no painel de simulação. Os checkpoints guardam também a posição dos mecanismos.
+- Território > Visualização dos andares: corte visual acima de uma altura Y; não altera a geometria. Na simulação, a opção de ocultar andares superiores acompanha o personagem.
+- Móveis > Criar móvel do zero: abre uma área isolada; use as ferramentas normais de geometria, cores, texturas e grupos; volte à aba Móveis e salve com nome, categoria, preço, finalidade e durabilidade. Edite modelos existentes e exporte/importa o catálogo JSON. Voltar ao mundo restaura o projeto anterior em memória. Não feche a página com trabalho não exportado. Armazenamento local depende do navegador; se indisponível, use exportação JSON. Há 15 modelos iniciais.
+- 10 novos padrões de textura procedural, com repetição proporcional. Perfis econômicos, de conhecimento, móveis e movimento são preservados na exportação runtime.
 
 ## Catálogo
-310 mundos, 400 cômodos, 710 miniaturas. Cada cenário possui um JSON individual. As construções foram preservadas da base anterior; não foi realizada uma nova reconstrução artística individual nesta rodada.
+310 mundos: 10 introdutórios, 61 labirintos móveis, 75 travessias suspensas, 61 mundos de três estratos e 103 mundos de terraços. 34.390 peças. 400 cômodos V32 preservados, não redesenhados. Três mundos no topo: Labirinto vivo (v23world1), Serpente das alturas (v23world3), Cidadela subterrânea (v31island). São construções procedurais, com gramáticas repetidas e variações de tema; não são reproduções artesanais das referências. As miniaturas dos mundos são geradas a partir da geometria por projeção simplificada, não capturas da renderização em tempo real. Os três exemplos têm capturas reais em testes/.
 
-## Resultados
-- 42 verificações de regressão em três resoluções: 42 aprovadas.
-- 51 verificações adicionais de seleção, camadas, escala e apoio: 51 aprovadas.
-- 300 gerações de plantas e 31.422 comparações de colisão, sem falhas no verificador geométrico.
-- Teste de oclusão CPU: 0 pixels alterados com o personagem oculto atrás da parede e 340 à frente.
-- Teste modular com carregamento de dois JSONs a partir dos arquivos reais, substituindo fetch por leitura local. A navegação HTTP real foi bloqueada pelo ambiente gerenciado. Não foi publicada nenhuma versão no GitHub.
-- Testes de navegador em Chromium, com resoluções de 1366×768, 390×844 e 844×390. Sem teste em aparelho físico; WebGL não homologado neste ambiente (usou alternativa CPU). Não há garantia de colisões exatas para todas as malhas ou física corporal articulada.
-- Scripts de reprodução em `testes/` (Python + Playwright + Chromium em `/usr/bin/chromium`, adapte o executável se necessário).
+## Verificações realizadas
+- 54 verificações no Chromium (18 por resolução: 1366×768, 390×844, 844×390), rede desativada, carregamento do HTML autocontido em memória. A política do ambiente bloqueou file://; abertura direta no Android físico e hospedagem pública não foram homologadas nesta rodada.
+- 310 pontos de nascimento válidos; 1.999.854 pares estáticos e 3.086.880 comparações de estados e envelopes de transição, sem interseções volumétricas encontradas na bancada. 1.220 estados de labirintos avaliados. Teste de movimento, retorno ao estado inicial e transporte da plataforma de retorno passou.
+- Os testes não provam a conclusão de todos os percursos, nem IA autônoma, combate, leitura de pacotes de conhecimento ou física articulada completa. São verificações geométricas, de mecanismos e de interface. O gerador descartou 1.659 tentativas opcionais de posicionamento para prevenir sobreposições/limites; o número não representa objetos perdidos de um mundo já salvo.
+- Para repetir a auditoria: `node testes/motion-bench.js`. Para repetir a interface, instale Playwright Python e Chromium e execute `python testes/teste-interface.py` (ajuste o caminho do Chromium de acordo com seu sistema). O gerador Python usa Pillow e a lista catalogo.json existente; execute em uma cópia do projeto, pois reescreve os mundos e suas miniaturas. Depois de regenerar, os HTML autocontidos também precisam ser recompilados.

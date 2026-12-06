@@ -1,0 +1,2172 @@
+[
+  {
+    "id": "v31island",
+    "family": "cave",
+    "pieces": 121,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m0_0",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m0_1",
+    "family": "cave",
+    "pieces": 136,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m0_2",
+    "family": "maze",
+    "pieces": 80,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m0_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m0_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m1_0",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m1_1",
+    "family": "cave",
+    "pieces": 120,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m1_2",
+    "family": "cave",
+    "pieces": 125,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m1_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m1_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m2_0",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m2_1",
+    "family": "maze",
+    "pieces": 79,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m2_2",
+    "family": "maze",
+    "pieces": 76,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m2_3",
+    "family": "snake",
+    "pieces": 138,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m2_4",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m3_0",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m3_1",
+    "family": "cave",
+    "pieces": 130,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m3_2",
+    "family": "maze",
+    "pieces": 81,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m3_3",
+    "family": "snake",
+    "pieces": 137,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m3_4",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m4_0",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m4_1",
+    "family": "cave",
+    "pieces": 118,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m4_2",
+    "family": "maze",
+    "pieces": 77,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m4_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m4_4",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m5_0",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m5_1",
+    "family": "cave",
+    "pieces": 129,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m5_2",
+    "family": "cave",
+    "pieces": 120,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m5_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m5_4",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m6_0",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m6_1",
+    "family": "maze",
+    "pieces": 81,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m6_2",
+    "family": "maze",
+    "pieces": 79,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m6_3",
+    "family": "snake",
+    "pieces": 134,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m6_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m7_0",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m7_1",
+    "family": "cave",
+    "pieces": 118,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m7_2",
+    "family": "maze",
+    "pieces": 80,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m7_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m7_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m8_0",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m8_1",
+    "family": "cave",
+    "pieces": 121,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m8_2",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m8_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m8_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m9_0",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m9_1",
+    "family": "cave",
+    "pieces": 136,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m9_2",
+    "family": "cave",
+    "pieces": 129,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m9_3",
+    "family": "snake",
+    "pieces": 138,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m9_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m10_0",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m10_1",
+    "family": "maze",
+    "pieces": 80,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m10_2",
+    "family": "maze",
+    "pieces": 81,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m10_3",
+    "family": "snake",
+    "pieces": 137,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m10_4",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m11_0",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m11_1",
+    "family": "cave",
+    "pieces": 109,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m11_2",
+    "family": "maze",
+    "pieces": 77,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m11_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m11_4",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m12_0",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m12_1",
+    "family": "cave",
+    "pieces": 138,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m12_2",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m12_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m12_4",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m13_0",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m13_1",
+    "family": "cave",
+    "pieces": 124,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m13_2",
+    "family": "cave",
+    "pieces": 136,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m13_3",
+    "family": "snake",
+    "pieces": 134,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m13_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m14_0",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m14_1",
+    "family": "maze",
+    "pieces": 77,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m14_2",
+    "family": "maze",
+    "pieces": 80,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m14_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m14_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m15_0",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m15_1",
+    "family": "cave",
+    "pieces": 125,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m15_2",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m15_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m15_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m16_0",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m16_1",
+    "family": "cave",
+    "pieces": 122,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m16_2",
+    "family": "maze",
+    "pieces": 76,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m16_3",
+    "family": "snake",
+    "pieces": 138,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m16_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m17_0",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m17_1",
+    "family": "cave",
+    "pieces": 128,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m17_2",
+    "family": "cave",
+    "pieces": 124,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m17_3",
+    "family": "snake",
+    "pieces": 137,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m17_4",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m18_0",
+    "family": "snake",
+    "pieces": 138,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m18_1",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m18_2",
+    "family": "maze",
+    "pieces": 77,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m18_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m18_4",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m19_0",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m19_1",
+    "family": "cave",
+    "pieces": 123,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m19_2",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m19_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m19_4",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m20_0",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m20_1",
+    "family": "cave",
+    "pieces": 117,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m20_2",
+    "family": "maze",
+    "pieces": 79,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m20_3",
+    "family": "snake",
+    "pieces": 134,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m20_4",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m21_0",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m21_1",
+    "family": "cave",
+    "pieces": 136,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m21_2",
+    "family": "cave",
+    "pieces": 128,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m21_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m21_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m22_0",
+    "family": "snake",
+    "pieces": 134,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m22_1",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m22_2",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m22_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m22_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m23_0",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m23_1",
+    "family": "cave",
+    "pieces": 118,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m23_2",
+    "family": "maze",
+    "pieces": 76,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m23_3",
+    "family": "snake",
+    "pieces": 138,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m23_4",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m24_0",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m24_1",
+    "family": "cave",
+    "pieces": 130,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m24_2",
+    "family": "maze",
+    "pieces": 81,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m24_3",
+    "family": "snake",
+    "pieces": 137,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m24_4",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m25_0",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m25_1",
+    "family": "cave",
+    "pieces": 118,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m25_2",
+    "family": "cave",
+    "pieces": 136,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m25_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m25_4",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m26_0",
+    "family": "snake",
+    "pieces": 137,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m26_1",
+    "family": "maze",
+    "pieces": 76,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m26_2",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m26_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m26_4",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m27_0",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m27_1",
+    "family": "cave",
+    "pieces": 127,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m27_2",
+    "family": "maze",
+    "pieces": 79,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m27_3",
+    "family": "snake",
+    "pieces": 134,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m27_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m28_0",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m28_1",
+    "family": "cave",
+    "pieces": 118,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m28_2",
+    "family": "maze",
+    "pieces": 80,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m28_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m28_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m29_0",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m29_1",
+    "family": "cave",
+    "pieces": 121,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m29_2",
+    "family": "cave",
+    "pieces": 118,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m29_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m29_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m30_0",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m30_1",
+    "family": "maze",
+    "pieces": 79,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m30_2",
+    "family": "maze",
+    "pieces": 76,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m30_3",
+    "family": "snake",
+    "pieces": 138,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m30_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m31_0",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m31_1",
+    "family": "cave",
+    "pieces": 122,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m31_2",
+    "family": "maze",
+    "pieces": 81,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m31_3",
+    "family": "snake",
+    "pieces": 137,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m31_4",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m32_0",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m32_1",
+    "family": "cave",
+    "pieces": 109,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m32_2",
+    "family": "maze",
+    "pieces": 77,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m32_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m32_4",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m33_0",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m33_1",
+    "family": "cave",
+    "pieces": 138,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m33_2",
+    "family": "cave",
+    "pieces": 121,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m33_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m33_4",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m34_0",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m34_1",
+    "family": "maze",
+    "pieces": 81,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m34_2",
+    "family": "maze",
+    "pieces": 79,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m34_3",
+    "family": "snake",
+    "pieces": 134,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m34_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m35_0",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m35_1",
+    "family": "cave",
+    "pieces": 122,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m35_2",
+    "family": "maze",
+    "pieces": 80,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m35_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m35_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m36_0",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m36_1",
+    "family": "cave",
+    "pieces": 125,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m36_2",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m36_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m36_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m37_0",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m37_1",
+    "family": "cave",
+    "pieces": 122,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m37_2",
+    "family": "cave",
+    "pieces": 138,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m37_3",
+    "family": "snake",
+    "pieces": 138,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m37_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m38_0",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m38_1",
+    "family": "maze",
+    "pieces": 80,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m38_2",
+    "family": "maze",
+    "pieces": 81,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m38_3",
+    "family": "snake",
+    "pieces": 137,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m38_4",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m39_0",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m39_1",
+    "family": "cave",
+    "pieces": 125,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m39_2",
+    "family": "maze",
+    "pieces": 77,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m39_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m39_4",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m40_0",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m40_1",
+    "family": "cave",
+    "pieces": 123,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m40_2",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m40_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m40_4",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m41_0",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m41_1",
+    "family": "cave",
+    "pieces": 117,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m41_2",
+    "family": "cave",
+    "pieces": 122,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m41_3",
+    "family": "snake",
+    "pieces": 134,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m41_4",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m42_0",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m42_1",
+    "family": "maze",
+    "pieces": 77,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m42_2",
+    "family": "maze",
+    "pieces": 80,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m42_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m42_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m43_0",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m43_1",
+    "family": "cave",
+    "pieces": 120,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m43_2",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m43_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m43_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m44_0",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m44_1",
+    "family": "cave",
+    "pieces": 118,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m44_2",
+    "family": "maze",
+    "pieces": 76,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m44_3",
+    "family": "snake",
+    "pieces": 138,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m44_4",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m45_0",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m45_1",
+    "family": "cave",
+    "pieces": 130,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m45_2",
+    "family": "cave",
+    "pieces": 117,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m45_3",
+    "family": "snake",
+    "pieces": 137,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m45_4",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m46_0",
+    "family": "snake",
+    "pieces": 138,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m46_1",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m46_2",
+    "family": "maze",
+    "pieces": 77,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m46_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m46_4",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m47_0",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m47_1",
+    "family": "cave",
+    "pieces": 129,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m47_2",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m47_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m47_4",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m48_0",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m48_1",
+    "family": "cave",
+    "pieces": 127,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m48_2",
+    "family": "maze",
+    "pieces": 79,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m48_3",
+    "family": "snake",
+    "pieces": 134,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m48_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m49_0",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m49_1",
+    "family": "cave",
+    "pieces": 118,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m49_2",
+    "family": "cave",
+    "pieces": 130,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m49_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m49_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m50_0",
+    "family": "snake",
+    "pieces": 134,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m50_1",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m50_2",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m50_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m50_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m51_0",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m51_1",
+    "family": "cave",
+    "pieces": 136,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m51_2",
+    "family": "maze",
+    "pieces": 76,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m51_3",
+    "family": "snake",
+    "pieces": 138,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m51_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m52_0",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m52_1",
+    "family": "cave",
+    "pieces": 122,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m52_2",
+    "family": "maze",
+    "pieces": 81,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m52_3",
+    "family": "snake",
+    "pieces": 137,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m52_4",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m53_0",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m53_1",
+    "family": "cave",
+    "pieces": 109,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m53_2",
+    "family": "cave",
+    "pieces": 118,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m53_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m53_4",
+    "family": "terrace",
+    "pieces": 113,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m54_0",
+    "family": "snake",
+    "pieces": 137,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m54_1",
+    "family": "maze",
+    "pieces": 76,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m54_2",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m54_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m54_4",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m55_0",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m55_1",
+    "family": "cave",
+    "pieces": 124,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m55_2",
+    "family": "maze",
+    "pieces": 79,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m55_3",
+    "family": "snake",
+    "pieces": 134,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m55_4",
+    "family": "terrace",
+    "pieces": 115,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m56_0",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m56_1",
+    "family": "cave",
+    "pieces": 122,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m56_2",
+    "family": "maze",
+    "pieces": 80,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m56_3",
+    "family": "snake",
+    "pieces": 135,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m56_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m57_0",
+    "family": "terrace",
+    "pieces": 116,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m57_1",
+    "family": "cave",
+    "pieces": 125,
+    "optionalRejected": 11,
+    "cycles": 0
+  },
+  {
+    "id": "m57_2",
+    "family": "cave",
+    "pieces": 109,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m57_3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m57_4",
+    "family": "simple",
+    "pieces": 15,
+    "optionalRejected": 0,
+    "cycles": 0
+  },
+  {
+    "id": "m58_0",
+    "family": "simple",
+    "pieces": 17,
+    "optionalRejected": 0,
+    "cycles": 0
+  },
+  {
+    "id": "m58_1",
+    "family": "maze",
+    "pieces": 79,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m58_2",
+    "family": "maze",
+    "pieces": 76,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m58_3",
+    "family": "snake",
+    "pieces": 138,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m58_4",
+    "family": "terrace",
+    "pieces": 112,
+    "optionalRejected": 10,
+    "cycles": 0
+  },
+  {
+    "id": "m59_0",
+    "family": "terrace",
+    "pieces": 114,
+    "optionalRejected": 9,
+    "cycles": 0
+  },
+  {
+    "id": "m59_1",
+    "family": "cave",
+    "pieces": 128,
+    "optionalRejected": 12,
+    "cycles": 0
+  },
+  {
+    "id": "m59_2",
+    "family": "maze",
+    "pieces": 81,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "m59_3",
+    "family": "snake",
+    "pieces": 137,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "m59_4",
+    "family": "simple",
+    "pieces": 15,
+    "optionalRejected": 0,
+    "cycles": 0
+  },
+  {
+    "id": "v24lab",
+    "family": "simple",
+    "pieces": 17,
+    "optionalRejected": 0,
+    "cycles": 0
+  },
+  {
+    "id": "v23world1",
+    "family": "maze",
+    "pieces": 75,
+    "optionalRejected": 0,
+    "cycles": 24
+  },
+  {
+    "id": "v23world2",
+    "family": "simple",
+    "pieces": 16,
+    "optionalRejected": 0,
+    "cycles": 0
+  },
+  {
+    "id": "v23world3",
+    "family": "snake",
+    "pieces": 136,
+    "optionalRejected": 0,
+    "cycles": 1
+  },
+  {
+    "id": "v23world4",
+    "family": "simple",
+    "pieces": 19,
+    "optionalRejected": 0,
+    "cycles": 0
+  },
+  {
+    "id": "v23world5",
+    "family": "simple",
+    "pieces": 15,
+    "optionalRejected": 0,
+    "cycles": 0
+  },
+  {
+    "id": "v23world6",
+    "family": "simple",
+    "pieces": 16,
+    "optionalRejected": 0,
+    "cycles": 0
+  },
+  {
+    "id": "v23world7",
+    "family": "simple",
+    "pieces": 17,
+    "optionalRejected": 0,
+    "cycles": 0
+  },
+  {
+    "id": "v23world8",
+    "family": "simple",
+    "pieces": 17,
+    "optionalRejected": 0,
+    "cycles": 0
+  }
+]

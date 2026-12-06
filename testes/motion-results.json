@@ -1,0 +1,20 @@
+{
+  "worlds": 310,
+  "kinds": {
+    "terrace": 103,
+    "cave": 61,
+    "maze": 61,
+    "snake": 75,
+    "simple": 10
+  },
+  "staticPairs": 1999854,
+  "cycleStates": 1220,
+  "sweptComparisons": 3086880,
+  "collisions": [],
+  "collisionCount": 0,
+  "spawnChecks": 310,
+  "badSpawn": [],
+  "clockMoved": true,
+  "clockReset": true,
+  "riderTransport": true
+}
