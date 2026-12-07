@@ -67,6 +67,17 @@ SIMB_NOMES = ['da estrela', 'das engrenagens', 'da folha', 'da chama', 'da gota'
 POCAO_FORMAS = ['redondo', 'alto', 'triangular', 'coração', 'tubo', 'estrela', 'gota', 'quadrado']
 BAU_CORES = [('Madeira clara', '#e0b98a'), ('Madeira escura', '#9a6a4a'), ('Rosa', '#f2a7c9'), ('Azul', '#a9c6f5'), ('Menta', '#9fe0b5'), ('Lilás', '#b9a5ee'), ('Grafite', '#6d7385'), ('Branco', '#eef2fa')]
 
+# Preços de referência do LIVRO MESTRE do XODÓ (PDF de 06/12/2026, §16): o item comum de tamanho normal custa exatamente isto; raridade e tamanho multiplicam.
+PRECO_LIVRO = {'Cama': 35, 'Estante de livros': 45, 'Sofá': 60, 'Estação de carga': 120, 'Piscina': 180, 'Impressora 3D': 850}
+# plataforma -> (preço X$, nível mínimo, origem). As 10 primeiras vêm da tabela do §16; estantes e altar não estão no livro (proposta nossa).
+PLAT_LIVRO = {'plat_cognitiva': (60, 3, 'Livro Mestre'), 'plat_memoria': (120, 8, 'Livro Mestre'), 'plat_logica': (180, 15, 'Livro Mestre'), 'plat_motora': (250, 16, 'Livro Mestre'),
+              'plat_sensorial': (320, 20, 'Livro Mestre'), 'plat_linguistica': (350, 25, 'Livro Mestre'), 'plat_simulador': (500, 35, 'Livro Mestre'), 'plat_invencao': (750, 50, 'Livro Mestre'),
+              'plat_livros': (900, 65, 'Livro Mestre'), 'plat_nucleo': (1500, 80, 'Livro Mestre'),
+              'estante_p': (45, 1, 'proposta'), 'estante_m': (90, 5, 'proposta'), 'estante_g': (160, 12, 'proposta'), 'altar_feitico': (600, 40, 'proposta')}
+# fase (1–9) -> nível mínimo sugerido, ligando ao quadro de estágios do §7 (Eclosão 4, Locomoção 9, Pernas 16, Quadril 31, Cabeça 47, Cotovelos 63, Garras 79, Dedos 95)
+NIVEL_FASE = [0, 0, 4, 9, 16, 31, 47, 63, 79, 95]
+FONTE_RAR = {'comum': 'loja', 'incomum': 'loja', 'raro': 'loja ou baú', 'épico': 'baú ou desafio', 'lendário': 'desafio de mundo raro'}
+
 ITENS = []       # dicionários do catálogo
 MODELOS = []     # (id, Modelo, pal) em paralelo
 _cont = {}
@@ -87,8 +98,16 @@ def registrar(cat, nome, sub, m, pal, rar='comum', preco_base=None, extra=None, 
     pct = 0.45 + 0.30 * (h(nome + sub, 101) / 100.0)                     # revenda nunca passa de 75 % (regra do plano de economia)
     revenda = int(preco * min(0.75, pct))
     durab = None if tipo in ('movel', 'decoracao', 'valioso', 'plataforma') else (1 if tipo == 'consumivel' else 30 + h(nome, 271))
+    ref = None
+    if cat == 'mobilia' and sub in PRECO_LIVRO:
+        preco = max(1, int(round(PRECO_LIVRO[sub] * MULT_RAR[rar] * (1.35 if tam == 'grande' else (0.85 if tam == 'compacto' else 1.0))))); ref = 'Livro Mestre'
+    nivel_plat = None
+    if extra and extra.get('chave_plataforma') in PLAT_LIVRO:
+        preco, nivel_plat, ref = PLAT_LIVRO[extra['chave_plataforma']]
+    revenda = int(preco * min(0.75, pct))
     fase = 1 + min(8, int(math.log2(max(1, preco / 8.0))))
-    reg = dict(id=iid, nome=nome, cat=cat, sub=sub, tipo=tipo, interesse=interesse, raridade=rar, preco=preco, revenda=revenda, durabilidade=durab, fase=fase, pal=list(pal))
+    reg = dict(id=iid, nome=nome, cat=cat, sub=sub, tipo=tipo, interesse=interesse, raridade=rar, preco=preco, revenda=revenda, durabilidade=durab, fase=fase, nivel_min=nivel_plat if nivel_plat is not None else NIVEL_FASE[fase], fonte=FONTE_RAR[rar], pal=list(pal))
+    if ref: reg['preco_ref'] = ref
     if tam: reg['tam'] = tam
     if extra: reg.update(extra)
     ITENS.append(reg); MODELOS.append((iid, m, pal))
@@ -245,7 +264,7 @@ def especificar():
     rar = {}
     for r in ITENS: rar[r['raridade']] = rar.get(r['raridade'], 0) + 1
     cat = dict(versao='1.0', gerado=time.strftime('%Y-%m-%d %H:%M'), total=len(ITENS), categorias=cat_json, raridades=rar,
-               regras=dict(revenda_maxima=0.75, nota='Preços, durabilidade, revenda e raridade são propostas de equilíbrio (editáveis); não foram testados em jogo.'), itens=ITENS)
+               regras=dict(revenda_maxima=0.75, livro_mestre='Itens com preco_ref=Livro Mestre usam o preço de referência do PDF XODO_Livro_Mestre_do_Projeto (06/12/2026, §16). nivel_min liga a fase ao quadro de estágios do §7.', nota='Preços, durabilidade, revenda, raridade, nível e fonte são propostas de equilíbrio (editáveis); não foram testados em jogo.'), itens=ITENS)
     json.dump(cat, open(os.path.join(SAIDA, 'catalogo_itens.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(specs, open(os.path.join(SAIDA, 'itens_specs.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('itens:', len(ITENS)); print(cats); print(rar)

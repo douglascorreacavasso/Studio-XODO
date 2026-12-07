@@ -228,6 +228,39 @@ def aquario(m, fw=1, fd=1, fh=1):
     m.rbox(-0.46 * fw, 0.5, -0.21, 0.92 * fw, 0.06, 0.42, '#e8d49c', r=0.02)
     m.sph(-0.15, 0.78, 0, 0.07, 0.04, 0.03, c=LARANJA); m.sph(0.15, 0.68, 0.05, 0.06, 0.035, 0.03, c=ROSA); m.cap([0.0, 0.56, -0.1], [0.02, 0.82, -0.1], 0.02, '#58d68a')
 
+def estacao_carga(m, fw=1, fd=1, fh=1):
+    """Estação de carga (Livro Mestre §4.2/§16.1): pedestal, coluna com painel e disco de contato onde o bichinho para e recarrega."""
+    m.cyl(0, 0, 0, 0.34 * fw, 0.07, '$2', r=0.03)
+    m.rbox(-0.12, 0.07, -0.1, 0.24, 0.85 * fh, 0.2, '$1', r=0.06)
+    m.rbox(-0.09, 0.62 * fh, 0.09, 0.18, 0.2, 0.03, '#17152a', r=0.015)
+    m.sph(0, 0.72 * fh, 0.115, 0.05, c='#7dffb2', g=1.0)
+    m.cyl(0, 0.07, 0.3 * fd, 0.2 * fw, 0.03, '$3', r=0.012)
+    m.tor(0, 0.1, 0.3 * fd, 0.17 * fw, 0.012, '#7dffb2', g=0.9)
+    m.cap([0, 0.12, 0.12], [0, 0.12, 0.3 * fd], 0.018, '$2')
+    m.rbox(-0.12, 0.92 * fh, -0.1, 0.24, 0.06, 0.2, '$2', r=0.03)
+    m.sph(0, 1.02 * fh, 0, 0.05, c='#fff3a8', g=1.0)
+
+def piscina(m, fw=1, fd=1, fh=1):
+    """Piscina rasa (Livro Mestre §16.1): borda sólida, água translúcida, escada e pato de borracha."""
+    w, d, h = 2.0 * fw, 1.4 * fd, 0.3 * fh
+    m.rbox(-w / 2, 0, -d / 2, w, h, 0.16, '$1', r=0.06); m.rbox(-w / 2, 0, d / 2 - 0.16, w, h, 0.16, '$1', r=0.06)
+    m.rbox(-w / 2, 0, -d / 2 + 0.16, 0.16, h, d - 0.32, '$1', r=0.06); m.rbox(w / 2 - 0.16, 0, -d / 2 + 0.16, 0.16, h, d - 0.32, '$1', r=0.06)
+    m.rbox(-w / 2 + 0.16, 0.02, -d / 2 + 0.16, w - 0.32, h * 0.72, d - 0.32, '#7fdcff', r=0.04, g=0.3)
+    m.rbox(-w / 2 + 0.16, h * 0.72 + 0.01, -d / 2 + 0.16, w - 0.32, 0.012, d - 0.32, '#c6f3ff', r=0.004, g=0.5)
+    for sz in (-1, 1): m.cap([w / 2 - 0.08, h + 0.02, sz * 0.12], [w / 2 - 0.08, h + 0.5, sz * 0.12], 0.018, '#dfe6f2'); m.cap([w / 2 - 0.08, h + 0.5, sz * 0.12], [w / 2 + 0.1, h + 0.5, sz * 0.12], 0.018, '#dfe6f2')
+    m.sph(-0.3 * fw, h * 0.72 + 0.05, 0.1, 0.1, 0.07, 0.08, c='#ffd45e'); m.sph(-0.24 * fw, h * 0.72 + 0.13, 0.1, 0.05, c='#ffd45e'); m.sph(-0.2 * fw, h * 0.72 + 0.12, 0.1, 0.02, 0.012, 0.02, c='#ff9f4a')
+
+def impressora_3d(m, fw=1, fd=1, fh=1):
+    """Impressora 3D de mesa (Livro Mestre §16.1/§32): base, mesa de impressão, pórtico, cabeça, carretel e peça sendo impressa."""
+    w, d = 0.9 * fw, 0.8 * fd
+    m.rbox(-w / 2, 0, -d / 2, w, 0.12, d, '$2', r=0.04); m.rbox(-w / 2 + 0.08, 0.12, -d / 2 + 0.1, w - 0.16, 0.03, d - 0.2, '$3', r=0.01)
+    for sx in (-1, 1): m.rbox(sx * (w / 2 - 0.07) - 0.035, 0.12, -d / 2 + 0.05, 0.07, 0.78 * fh, 0.07, '$1', r=0.02)
+    m.rbox(-w / 2 + 0.03, 0.9 * fh, -d / 2 + 0.03, w - 0.06, 0.09, 0.11, '$1', r=0.03)
+    m.rbox(-0.09, 0.62 * fh, -d / 2 + 0.05, 0.18, 0.12, 0.18, '$2', r=0.03); m.cyl(0, 0.52 * fh, -d / 2 + 0.14, 0.018, 0.1, '#bfc4d6', r=0.006)
+    m.rbox(-0.1, 0.15, -0.02, 0.2, 0.2, 0.2, '$1', r=0.05); m.rbox(-0.06, 0.35, 0.02, 0.12, 0.1, 0.12, '$1', r=0.04)
+    m.cyl(w / 2 - 0.02, 0.5 * fh, 0, 0.14, 0.05, '#fff3a8', r=0.01); m.tor(w / 2 - 0.02, 0.525 * fh, 0, 0.14, 0.012, '$3')
+    m.rbox(w / 2 - 0.06, 0.04, d / 2 - 0.02, 0.12, 0.05, 0.02, '#14121e', r=0.005); m.sph(w / 2 - 0.02, 0.065, d / 2, 0.012, c='#7dffb2', g=1.0)
+
 FAMILIAS = {
  'Cama': (cama, 'Dormitório', 'sleep', 35), 'Beliche': (cama_beliche, 'Dormitório', 'sleep', 60), 'Rede de dormir': (rede_cama, 'Dormitório', 'sleep', 25),
  'Criado-mudo': (criado_mudo, 'Dormitório', 'storage', 14), 'Guarda-roupa': (guarda_roupa, 'Dormitório', 'storage', 55), 'Cômoda': (comoda, 'Dormitório', 'storage', 30),
@@ -240,6 +273,7 @@ FAMILIAS = {
  'Cabideiro': (cabideiro, 'Decoração', 'storage', 8), 'Aquário': (aquario, 'Recreação', 'play', 55),
  'Geladeira': (geladeira, 'Cozinha', 'storage', 90), 'Fogão': (fogao, 'Cozinha', 'clean', 70), 'Pia': (pia, 'Cozinha', 'clean', 40),
  'Banheira': (banheira, 'Higiene', 'clean', 65), 'Vaso sanitário': (vaso_sanitario, 'Higiene', 'clean', 20), 'Chuveiro': (chuveiro, 'Higiene', 'clean', 30),
+ 'Estação de carga': (estacao_carga, 'Energia', 'charge', 120), 'Piscina': (piscina, 'Recreação', 'play', 180), 'Impressora 3D': (impressora_3d, 'Trabalho', 'work', 850),
 }
 
 PALETAS_MOVEIS = [  # nome, $1, $2, $3
@@ -250,9 +284,15 @@ PALETAS_MOVEIS = [  # nome, $1, $2, $3
 ]
 TAMANHOS = [('', (1, 1, 1)), ('grande', (1.25, 1.15, 1.1)), ('compacto', (0.8, 0.85, 0.92))]
 
+class _ModeloCanto(Modelo):
+    """Os móveis desta família foram escritos com rbox(x, y, z, ...) em que x e z são o CANTO da caixa (não o centro, como no Modelo base).
+    Esta subclasse converte para o centro; sem isso as caixas ficavam deslocadas de meia largura e os pés flutuavam fora do móvel."""
+    def rbox(s, x, y, z, w, h, d, *a, **k):
+        return Modelo.rbox(s, x + w / 2, y, z + d / 2, w, h, d, *a, **k)
+
 def construir(nome, pal_i=0, tam_i=0):
     fn, cat, uso, preco = FAMILIAS[nome]
-    m = Modelo(nome, cat); fw, fd, fh = TAMANHOS[tam_i][1]; fn(m, fw, fd, fh)
+    m = _ModeloCanto(nome, cat); fw, fd, fh = TAMANHOS[tam_i][1]; fn(m, fw, fd, fh)
     p = PALETAS_MOVEIS[pal_i % len(PALETAS_MOVEIS)]
     m.meta = dict(familia=nome, uso=uso, preco_base=preco, pal=[p[1], p[2], p[3]], pal_nome=p[0], tam=TAMANHOS[tam_i][0])
     return m
