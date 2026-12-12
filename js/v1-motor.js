@@ -73,6 +73,7 @@ function attempt(s,launch,target,jump,budget){
  return {ok,reason:ok?'ok':reason,ticks:commands.length,maxY,commands:ok?commands:[],end:{...q.actor}};
 }
 function plan(state,id,x,z){
+ validateMemory(state.memory);
  let s=state.runtime,p=s.profile,a=s.actor;
  assert(typeof id==='string'&&[x,z].every(Number.isFinite),'Destino inválido');
  let target=footprint(s,id,x,z),trials=[],spent=0,limit=Math.min(18000,100000-state.attemptTicks);
