@@ -123,5 +123,70 @@
         "reject": 0
       }
     }
+  ],
+  "extra": [
+    {
+      "name": "runtime conveyor carries actor one second",
+      "ok": true
+    },
+    {
+      "name": "runtime export retains all machine roles",
+      "ok": true
+    },
+    {
+      "name": "scene within bounds",
+      "ok": true
+    }
+  ],
+  "currentRun": {
+    "terrain": {
+      "passed": 40,
+      "total": 40,
+      "failures": []
+    },
+    "surface-contact": {
+      "passed": 22,
+      "total": 22,
+      "failures": []
+    },
+    "materials": {
+      "passed": 30,
+      "total": 30,
+      "failures": []
+    },
+    "environment": {
+      "passed": 27,
+      "total": 27,
+      "failures": []
+    },
+    "lake-buoyancy": {
+      "passed": 24,
+      "total": 24,
+      "failures": []
+    },
+    "vegetation": {
+      "passed": 30,
+      "total": 30,
+      "failures": []
+    },
+    "mechanics": {
+      "passed": 26,
+      "total": 26,
+      "failures": []
+    }
+  },
+  "totalPassed": 202,
+  "notRerun": [
+    "foundation",
+    "project-library",
+    "spatial",
+    "group integration",
+    "additional historical tests outside scripts"
+  ],
+  "limitations": [
+    "Logical queue and analytic transmission/planar arm only; no physical gear contact, torque solver or 3D manipulator",
+    "Automatic classifier uses known source color; not learning or independent sensor hardware",
+    "Static scene export separate from bench; no economic settlement or game integration",
+    "Browser UI parsed only; GPU and offline build not tested"
   ]
 }
