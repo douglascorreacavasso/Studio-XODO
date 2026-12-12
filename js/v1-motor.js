@@ -3,11 +3,37 @@
 'use strict';
 const E=1e-5,DT=1/60,assert=(ok,m)=>{if(!ok)throw Error(m)},dist=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z),cp=x=>JSON.parse(JSON.stringify(x));
 function clone(s){let q=cp(s);q.collected=new Set(s.collected);q.visited=new Set(s.visited);return q}
-function create(project,profile){
+const MEMORY_MAX=64,COMMAND_MAX=2000;
+function memory(){return {version:1,entries:[]}}
+function validateMemory(m){
+ assert(m?.version===1&&Array.isArray(m.entries)&&m.entries.length<=MEMORY_MAX,'Memória motora inválida');
+ let keys=new Set();
+ for(let e of m.entries){
+  assert(e&&typeof e.key==='string'&&e.key.length<=3000&&!keys.has(e.key)&&typeof e.family==='string'&&e.family.length<=500&&['walk','jump'].includes(e.mode)&&Array.isArray(e.end)&&e.end.length===3&&e.end.every(Number.isFinite)&&Math.hypot(e.end[0],e.end[2])<=3.01&&Math.abs(e.end[1])<=1000,'Entrada motora inválida');
+  keys.add(e.key);
+  assert(Array.isArray(e.commands)&&e.commands.length<=COMMAND_MAX&&e.commands.every(c=>c&&Number.isFinite(c.x)&&Number.isFinite(c.z)&&Math.hypot(c.x,c.z)<=1+E&&typeof c.jump==='boolean'),'Comandos inválidos');
+  assert(e.strategy===null||e.strategy&&[e.strategy.launch,e.strategy.landing].every(v=>Number.isFinite(v)&&v>=0&&v<=1),'Estratégia inválida');
+ }
+ return m
+}
+function context(s,target){
+ let a=s.actor,p=s.profile,o=s.objects.find(o=>o.id===a.ground),t=s.objects.find(o=>o.id===target.id);
+ let shape=q=>[q.type,q.w,q.h,q.d,q.rot,q.xodoSurface?.kind||null];
+ let family=JSON.stringify([p.id,p.diameter,p.height,p.speed,p.step,p.jump,o.type,t.type]);
+ let key=JSON.stringify([family,shape(o),shape(t),a.x-o.x,a.y-o.y,a.z-o.z,target.x-t.x,target.y-t.y,target.z-t.z,t.x-o.x,t.y-o.y,t.z-o.z,a.vy]);
+ return {family,key}
+}
+function replay(s,commands,target,end,budget){
+ let q=clone(s),ticks=0;
+ for(let input of commands){if(ticks>=budget)return {ok:false,ticks,reason:'orçamento'};R.update(q,DT,input);ticks++;if(!safe(q))return {ok:false,ticks,reason:'trajetória lembrada insegura'}}
+ let a=q.actor,ok=a.ground===target.id&&!!footprint(q,target.id,a.x,a.z)&&Math.hypot(a.x-target.x-end[0],a.z-target.z-end[2])<.0001&&Math.abs(a.y-target.y-end[1])<.0001;
+ return {ok,ticks,reason:ok?'ok':'destino lembrado divergente',end:{...a}}
+}
+function create(project,profile,learned=memory()){validateMemory(learned);
  assert(project&&Number.isFinite(project.area)&&project.area>=2&&project.area<=1000&&Array.isArray(project.objects)&&project.objects.length<=300,'Ensaio motor: até 300 peças');
  assert(profile&&[profile.speed,profile.diameter,profile.height,profile.step,profile.jump].every(Number.isFinite)&&profile.speed>0&&profile.diameter>0&&profile.height>0&&profile.step>=0&&profile.jump>=0,'Anatomia inválida');
  assert(!project.objects.some(o=>R.motion(o)||o.motionCycle||['move','conveyor','push','socket'].includes(o.rule?.action)),'Ensaio motor apenas estático');
- let runtime=R.create(project,profile);assert(runtime.spawnFound,'Nascimento indisponível');return {version:1,runtime,history:[],ticks:0,attemptTicks:0};
+ let runtime=R.create(project,profile);assert(runtime.spawnFound,'Nascimento indisponível');return {version:1,runtime,history:[],ticks:0,attemptTicks:0,memory:cp(learned)};
 }
 function footprint(s,id,x,z){
  let o=s.objects.find(o=>o.id===id);if(!o||R.nonsolid(o)||R.surface(o,x,z,s.profile.diameter/2)===null)return null;
@@ -52,10 +78,12 @@ function plan(state,id,x,z){
  let target=footprint(s,id,x,z),trials=[],spent=0,limit=Math.min(18000,100000-state.attemptTicks);
  if(!target)return {ok:false,reason:'apoio ou inclinação incompatível',trials,spent};
  if(!a.ground||!footprint(s,a.ground,a.x,a.z))return {ok:false,reason:'origem sem apoio integral',trials,spent};
- function tryOne(launch,t,jump){
+ const ctx=context(s,target),remembered=state.memory.entries.find(e=>e.key===ctx.key);
+ if(remembered){let q=replay(s,remembered.commands,target,remembered.end,limit);spent+=q.ticks;trials.push({mode:'memory',ok:q.ok,reason:q.reason,ticks:q.ticks,maxY:null});if(q.ok)return {ok:true,mode:remembered.mode,reused:true,target,commands:cp(remembered.commands),end:q.end,trials,spent,ctx,strategy:remembered.strategy}}
+ function tryOne(launch,t,jump,strategy=null){
   if(spent>=limit||trials.length>=60)return null;
   let q=attempt(s,launch,t,jump,limit-spent);spent+=q.ticks;trials.push({mode:jump?'jump':'walk',launch:launch&&[launch.x,launch.y,launch.z],target:[t.x,t.y,t.z],ok:q.ok,reason:q.reason,ticks:q.ticks,maxY:q.maxY});
-  return q.ok?{ok:true,mode:jump?'jump':'walk',target:t,commands:q.commands,end:q.end,trials,spent}:null
+  return q.ok?{ok:true,mode:jump?'jump':'walk',target:t,commands:q.commands,end:q.end,trials,spent,ctx,strategy}:null
  }
  let w=tryOne(null,target,false);if(w)return w;
  if(p.jump<=0)return {ok:false,reason:'anatomia sem salto',trials,spent};
@@ -65,25 +93,32 @@ function plan(state,id,x,z){
  for(let d=0;d<=Math.min(len,6)+E;d+=.1){let q=footprint(s,a.ground,a.x+dx*d,a.z+dz*d);if(!q)break;launches.push(q)}
  for(let d=0;d<=Math.min(len,3)+E;d+=.1){let q=footprint(s,id,target.x-dx*d,target.z-dz*d);if(!q)break;landings.push(q)}
  let sample=(v,indices)=>[...new Set(indices.map(i=>Math.max(0,Math.min(v.length-1,i))))].map(i=>v[i]).filter(Boolean);
- for(let l of sample(launches,[launches.length-1,launches.length-2,launches.length-4,launches.length-7,0]))for(let t of sample(landings,[landings.length-1,landings.length-2,landings.length-4,0])){
-  let rise=t.y-l.y;if(rise>p.jump+E)continue;
+ const attempted=new Set();
+ function candidate(l,t){
+  if(!l||!t)return null;
+  let k=launches.indexOf(l)+':'+landings.indexOf(t);if(attempted.has(k))return null;attempted.add(k);
+  let rise=t.y-l.y;if(rise>p.jump+E)return null;
   let v=Math.sqrt(2*9.8*p.jump),disc=v*v-2*9.8*rise;
-  if(disc<0||dist(l,t)>p.speed*(v+Math.sqrt(disc))/9.8+.08)continue;
-  let j=tryOne(l,t,true);if(j)return j;
+  if(disc<0||dist(l,t)>p.speed*(v+Math.sqrt(disc))/9.8+.08)return null;
+  return tryOne(l,t,true,{launch:launches.indexOf(l)/Math.max(1,launches.length-1),landing:landings.indexOf(t)/Math.max(1,landings.length-1)});
  }
+ if(!launches.length||!landings.length)return {ok:false,reason:'sem pontos de apoio',trials,spent};
+ for(let e of state.memory.entries.slice().reverse().filter(e=>e.family===ctx.family&&e.strategy).slice(0,4)){let j=candidate(launches[Math.round(e.strategy.launch*(launches.length-1))],landings[Math.round(e.strategy.landing*(landings.length-1))]);if(j)return {...j,adapted:true}}
+ for(let l of sample(launches,[launches.length-1,launches.length-2,launches.length-4,launches.length-7,0]))for(let t of sample(landings,[landings.length-1,landings.length-2,landings.length-4,0])){let j=candidate(l,t);if(j)return j}
+ for(let l of sample(launches,[launches.length-3,launches.length-5,launches.length-6,launches.length-8,launches.length-10]))for(let t of sample(landings,[landings.length-3,landings.length-5,landings.length-6,landings.length-1,0])){let j=candidate(l,t);if(j)return j}
  return {ok:false,reason:'nenhuma trajetória validada no orçamento',trials,spent};
 }
 function move(state,id,x,z){
  assert(state.history.length<100&&state.attemptTicks<100000,'Limite da sessão motora');
  let q=plan(state,id,x,z);state.attemptTicks+=q.spent;
- let entry={target:{id,x,z},ok:q.ok,reason:q.reason||'ok',trials:q.trials,mode:q.mode||null,commands:q.commands||[]};
+ let entry={target:{id,x,z},ok:q.ok,reason:q.reason||'ok',trials:q.trials,mode:q.mode||null,commands:q.commands||[],reused:!!q.reused,adapted:!!q.adapted};
  if(q.ok){
   let next=clone(state.runtime);for(let input of q.commands){R.update(next,DT,input);if(!safe(next)){entry.ok=false;entry.reason='reprodução insegura';break}}
   if(entry.ok&&JSON.stringify(next.actor)!==JSON.stringify(q.end)){entry.ok=false;entry.reason='reprodução divergente'}
-  if(entry.ok){state.runtime=next;state.ticks+=q.commands.length;entry.end={...next.actor}}
+  if(entry.ok){state.runtime=next;state.ticks+=q.commands.length;entry.end={...next.actor};if(q.commands.length<=COMMAND_MAX){let target=footprint(next,id,x,z),a=next.actor;if(target){let e={...q.ctx,mode:q.mode,commands:cp(q.commands),end:[a.x-x,a.y-target.y,a.z-z],strategy:q.strategy??null};if(Math.hypot(e.end[0],e.end[2])<=3.01){state.memory.entries=state.memory.entries.filter(v=>v.key!==e.key);state.memory.entries.push(e);if(state.memory.entries.length>MEMORY_MAX)state.memory.entries.shift()}}}}
  }
  state.history.push(entry);return entry
 }
-function report(s){return {version:1,profile:s.runtime.profile.id,ticks:s.ticks,attemptTicks:s.attemptTicks,position:{...s.runtime.actor},history:cp(s.history)}}
-return Object.freeze({create,plan,move,report,footprint});
+function report(s){return {version:1,profile:s.runtime.profile.id,ticks:s.ticks,attemptTicks:s.attemptTicks,position:{...s.runtime.actor},memoryEntries:s.memory.entries.length,history:cp(s.history)}}
+return Object.freeze({create,plan,move,report,footprint,memory,validateMemory});
 })(typeof module==='object'&&module.exports?require('./20-runtime.js'):root.Xodo30Runtime);if(typeof module==='object'&&module.exports)module.exports=api;else root.XodoMotor=api;})(globalThis);
