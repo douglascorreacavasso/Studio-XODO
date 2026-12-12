@@ -1,3 +1,13 @@
+## Edição 25 — residência, biblioteca e economia doméstica (12/12/2026)
+Documento Mestre: 303 páginas; 301 anteriores preservadas por comparação textual e raster de baixa resolução.
+
+- Protótipo Ed.24 ampliado com residência lógica: quarto original de 2 × 2 preservado, um cômodo adicional de 2 × 2 por 8 moedas, visita por conexão interna lógica, estante (3), mesa (4) e planta (2). Valores experimentais. Inventário com IDs, posicionamento em células exclusivas, duas células originais reservadas à cama e à porta. Sem venda. Porta M001 e sono exigem quarto original.
+- Saldo disponível + gastos calculados pelos bens = ganhos históricos das esteiras. Save schema 2, campo opcional house25, chave Ed.25, fallback Ed.24 corrigido. Livro BOOK-H01-001 pode ser guardado em estante posicionada, retirado ou lido no mesmo cômodo; estante ocupada não pode ser movida. Leitura exige fonte sustentada, custa 2 energia e +1 fome, sem XP ou moedas.
+- 54 novos testes (27 por resolução), 40 regressões de transferência e biblioteca, 42 regressões de vida e trabalho: 136/136 verificações executadas nesta rodada. Fixture de saldo inicial, coleta efetiva após compras testada. Corrigida ausência de atualização do painel no render principal. Chromium Linux, armazenamento simulado. Demais bancadas Ed.24 não reexecutadas nesta rodada; não somar resultados históricos como novos.
+- Limites: grade interativa de dois cômodos, um livro e três tipos de móveis, não física 3D, circulação física, leitura autônoma, 400 cômodos integrados, persistência nativa ou distribuição homologada. Próxima etapa: catálogo, grafo de adjacência, dimensões de móveis, corredores e capacidade de estantes.
+- Entregas locais: HTML SHA-256 aa08bb169a98bb6c625616ad5916b2839d5ea3f601c5e821efbe5c2c07de7707; PDF SHA-256 4c1cdf1b9b6f877e800b3d04ca654c0f7c5fc06ebf0936f8bfaf2bd2d735c325; ZIP SHA-256 d9bb09bd9821f4be7fe8b2982538bb28bbd1e39afe384a9c1e3a23e77fe9cba6. Atualização documental do Studio, sem substituir recursos do editor.
+- EN: experimental two-room house, furniture inventory, conserved wallet and individually shelved scientific book. 136 checks passed in this round, no certified physical house or release.
+
 ## Edição 24 — transferência de conhecimento e biblioteca científica (12/12/2026)
 Documento Mestre: 301 páginas, 299 anteriores preservadas por comparação textual e raster de baixa resolução.
 
