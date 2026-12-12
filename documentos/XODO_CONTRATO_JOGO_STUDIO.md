@@ -1,3 +1,14 @@
+## Edição 09 — biblioteca corporal experimental (12/12/2026)
+Documento Mestre consolidado: 252 páginas. Preservadas 244 páginas da Ed.08, verificadas por texto e renderização. M001 V05 e Studio V33 não modificados.
+
+- Oito GLB experimentais de nós rígidos: B00 ovo, B01 recém-nascido, B02 rodas + garra, B03 esteiras + garra, B04 bípede, B05 quadrúpede, B06 humanoide, B07 híbrido quadrúpede + garra. 187 nós de peças, 92 canais cinemáticos distribuídos nos oito modelos. B06 possui 43 canais; meta anterior de 79+ continua válida.
+- Catálogo local JSON declara pai, pivô, offset visual, dimensões, eixo, amplitude, massa proposta e revisão do colisor. Metadados Z para cima; GLB Y para cima. Não confundir hierarquia e cinemática com simulação dinâmica ou skinning.
+- 48 verificações isoladas aprovadas: estrutura, reimportação, hierarquia, hashes, correções visuais, rejeição de dados/comandos inválidos e cinemática direta. Correções: rosto duplicado no humanoide, eixo motriz independente da carcaça da esteira e enquadramento. Sem homologação física, autocolisão, percepção, animações, treino neural ou plataformas.
+- Próxima etapa: validar encaixes e colisores, controladores de rodas, pernas e braço, ensaios de contato e força; preservar M001 e testar capacidades por percurso.
+- Referências: [Godot BoneAttachment3D](https://docs.godotengine.org/en/stable/classes/class_boneattachment3d.html), [MuJoCo Modeling](https://mujoco.readthedocs.io/en/stable/modeling.html), [glTF 2.0](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html), [Li et al. 2023](https://doi.org/10.1007/s44267-023-00006-x).
+- Arquivos entregues na conversa, não neste repositório do editor: XODO_Biblioteca_Corporal_Ed09.zip (SHA-256 96aa67d7f4b836ea369348b76fd3a2e4246e185cbea056c4901c3999d1173f55) e XODO_Documento_Mestre_Ed09.pdf (SHA-256 1725709dd86f40e866e6eca13eba3703544084f2b62fc76248ef0e1b4d58a098).
+- EN: eight experimental rigid-node models; 48 isolated checks passed. No game runtime, physics certification or installer. Existing editor assets and game design history preserved.
+
 ## Edição 08 — atualização de 12/12/2026
 Documento Mestre consolidado: 244 páginas, preservando as 232 páginas da edição 07. Design do jogo, não release do Studio.
 
