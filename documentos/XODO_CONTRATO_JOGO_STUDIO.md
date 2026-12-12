@@ -1,3 +1,13 @@
+## Edição 24 — transferência de conhecimento e biblioteca científica (12/12/2026)
+Documento Mestre: 301 páginas, 299 anteriores preservadas por comparação textual e raster de baixa resolução.
+
+- Protótipo Ed.23 ampliado: H01 sustentada no caderno habilita a previsão de tempo com coeficiente estimado dos tempos anteriores. C01 (5 m; 25°/35°) e C02 (2 m; 10°/40°) comparados com integração semi-implícita de passo 0,002 s e tolerância relativa de 2%; C03 (4 m; 25°/35°; atrito 0,1) recusado por aderência. Os dois modelos compartilham hipóteses físicas; não são medições independentes ou mundos visitáveis. Custo 2 energia e +1 fome por contexto, sem moedas.
+- Biblioteca lógica: livro único BOOK-H01-001 após dois contextos validados, C03 recusado e fonte sustentada. Proveniência por chaves e cópias dos tempos; save confere fonte e recalcula resultados. Contradição posterior mantém livro e sinaliza revisão. Consulta e exportação TXT; não concede XP, capacidades, renda nem acesso. Schema 2, chave Ed.24 e fallback Ed.23.
+- 40 novos testes aprovados (20 por resolução); 296 regressões registradas (38 ciência Ed.23, 32 ciência Ed.22, 36 espacial, 36 planar, 46 navegação, 42 vida, 38 filas e 28 transporte). Total 336 resultados aprovados. A chamada conjunta de transporte atingiu o limite após ambos os logs registrarem TOTAL 14; encerramento da chamada não confirmado. Chromium Linux, localStorage simulado; sem certificação WebGL, persistência nativa, toque físico, dinâmica ou plataformas.
+- Referências: [How People Learn, cap. 15](https://www.nationalacademies.org/read/9853/chapter/15), [OpenStax — Rolling Motion](https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion). Próximas etapas: estantes e livros físicos, leitura ativa, outras hipóteses, medições da cena e efeitos.
+- Entregas locais: HTML SHA-256 99226abdaae3649b8812f092644087a49e737cb856325a9bc818dfcad65291eb; PDF SHA-256 a8b91c9c96e8150d78afed868812182451128259fbec19aa89e98406e0dd55f6; ZIP SHA-256 dc2c1c537b760eaf94b329f9ca51fb8e262e703b9a2e04ac34127283af62431b. Atualização documental no Studio; modelos, maquete e catálogo preservados.
+- EN: limited analytical transfer, two valid contexts and one out-of-domain refusal, provenance-linked scientific book. 336 passing check results logged; no certified 3D runtime or physical book inventory.
+
 ## Edição 23 — investigação científica e caderno de evidências (12/12/2026)
 Documento Mestre: 299 páginas, 297 anteriores preservadas por comparação textual e raster de baixa resolução.
 
