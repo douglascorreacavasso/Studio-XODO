@@ -1,0 +1,187 @@
+{
+  "version": "1.0.4",
+  "environment": "V8 isolated",
+  "tests": [
+    {
+      "name": "flat height and bounds",
+      "ok": true
+    },
+    {
+      "name": "invalid resolution",
+      "ok": true
+    },
+    {
+      "name": "invalid area",
+      "ok": true
+    },
+    {
+      "name": "invalid heights",
+      "ok": true
+    },
+    {
+      "name": "brush raises center only",
+      "ok": true
+    },
+    {
+      "name": "brush lowering clamps base",
+      "ok": true
+    },
+    {
+      "name": "brush raising clamps maximum",
+      "ok": true
+    },
+    {
+      "name": "smooth reduces spike",
+      "ok": true
+    },
+    {
+      "name": "flatten target",
+      "ok": true
+    },
+    {
+      "name": "invalid brush operation",
+      "ok": true
+    },
+    {
+      "name": "dune against rear edge descends inward",
+      "ok": true
+    },
+    {
+      "name": "irregular basin",
+      "ok": true
+    },
+    {
+      "name": "mountain and plateau",
+      "ok": true
+    },
+    {
+      "name": "no mutation of source",
+      "ok": true
+    },
+    {
+      "name": "closed oriented mesh 16 mountain",
+      "ok": true
+    },
+    {
+      "name": "native JSON roundtrip 16 mountain",
+      "ok": true
+    },
+    {
+      "name": "closed oriented mesh 16 dune",
+      "ok": true
+    },
+    {
+      "name": "native JSON roundtrip 16 dune",
+      "ok": true
+    },
+    {
+      "name": "closed oriented mesh 16 basin",
+      "ok": true
+    },
+    {
+      "name": "native JSON roundtrip 16 basin",
+      "ok": true
+    },
+    {
+      "name": "closed oriented mesh 16 plateau",
+      "ok": true
+    },
+    {
+      "name": "native JSON roundtrip 16 plateau",
+      "ok": true
+    },
+    {
+      "name": "closed oriented mesh 32 mountain",
+      "ok": true
+    },
+    {
+      "name": "native JSON roundtrip 32 mountain",
+      "ok": true
+    },
+    {
+      "name": "closed oriented mesh 32 dune",
+      "ok": true
+    },
+    {
+      "name": "native JSON roundtrip 32 dune",
+      "ok": true
+    },
+    {
+      "name": "closed oriented mesh 32 basin",
+      "ok": true
+    },
+    {
+      "name": "native JSON roundtrip 32 basin",
+      "ok": true
+    },
+    {
+      "name": "closed oriented mesh 32 plateau",
+      "ok": true
+    },
+    {
+      "name": "native JSON roundtrip 32 plateau",
+      "ok": true
+    },
+    {
+      "name": "closed oriented mesh 64 mountain",
+      "ok": true
+    },
+    {
+      "name": "native JSON roundtrip 64 mountain",
+      "ok": true
+    },
+    {
+      "name": "closed oriented mesh 64 dune",
+      "ok": true
+    },
+    {
+      "name": "native JSON roundtrip 64 dune",
+      "ok": true
+    },
+    {
+      "name": "closed oriented mesh 64 basin",
+      "ok": true
+    },
+    {
+      "name": "native JSON roundtrip 64 basin",
+      "ok": true
+    },
+    {
+      "name": "closed oriented mesh 64 plateau",
+      "ok": true
+    },
+    {
+      "name": "native JSON roundtrip 64 plateau",
+      "ok": true
+    },
+    {
+      "name": "triangulated sample matches rendered top",
+      "ok": true
+    },
+    {
+      "name": "analytic slope of flat surface",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "samples": 2048,
+      "maxError": 1.7763568394002505e-15
+    },
+    {
+      "example": "rear dune",
+      "min": 1,
+      "max": 9,
+      "maxSlope": 19.688929564563878,
+      "vertices": 4225,
+      "topTriangles": 8192,
+      "meshVertices": 4482,
+      "meshFaces": 8960
+    }
+  ],
+  "limitations": [
+    "No browser or runtime collision tests",
+    "Visual mesh explicitly nonsolid",
+    "No cave/overhang or physical water simulation"
+  ]
+}
