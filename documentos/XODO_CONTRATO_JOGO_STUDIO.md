@@ -1,3 +1,13 @@
+## Edição 14 — nascimento interativo (12/12/2026)
+Documento Mestre: 279 páginas; 275 anteriores preservadas, verificadas por comparação de texto e renderização de baixa resolução. Studio V33, M001 V05, GLB e catálogos existentes não modificados.
+
+- Protótipo HTML autocontido de vida, com JavaScript/SVG isométrico (não motor 3D). Ovo, carinho, nome, arraste de alimento, ingestão parcial, tempo ativo manual, eclosão única, quarto 2 × 2 com cama e porta, sem carregador; sono, despertar, digestão, limpeza, registro e exportação/importação JSON.
+- Implementação paralela à referência Python/SQLite Ed.13, não sua substituição. A interface não integra hibernação, relógio de ausência, física corporal, IA nem portal M001. Limiares experimentais preservados; apresentação provisória não substitui GLB Ed.09. Persistência automática via localStorage dependente do navegador, exportação comprovada como alternativa.
+- Chromium Linux: 36 verificações aprovadas (18 em 1366 × 768, 18 em 390 × 844); regressão Ed.13 22/22. Navegação file:// e HTTPS bloqueada; conteúdo carregado em memória. Arraste por mouse testado no desktop; perfil móvel testado por controles equivalentes, não toque em aparelho real. Falha de sincronização no teste de importação assíncrona corrigida. Abertura direta, persistência após reload, plataformas, tradução integral e instaladores não homologados.
+- Referências: [MDN Pointer Events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events), [Godot AnimationTree](https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html).
+- Entrega local: XODO_Prototipo_Nascimento_Ed14.html (SHA-256 7dd294993b7870b39f168cb51455837b5c5ec40c771902ad61eec97173686b57), ZIP com código e evidências; Documento Mestre Ed.14 (SHA-256 d9dc051c2147a6300d13db5c53258320fcd72012d5d9d0236449655f7d82a9d6). Publicação neste repositório limitada ao contrato documental, preservando a separação do editor e do jogo.
+- EN: interactive SVG/JS birth prototype, 36 UI checks and 22 reference regression tests passed; no certified 3D runtime or final release.
+
 ## Edição 13 — ciclo de vida e persistência (12/12/2026)
 Documento Mestre: 275 páginas; 269 anteriores preservadas, verificadas por texto e renderização de baixa resolução. Studio V33, M001 V05 e biblioteca corporal Ed.09 não modificados.
 
