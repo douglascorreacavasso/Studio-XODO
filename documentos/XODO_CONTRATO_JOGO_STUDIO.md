@@ -1,3 +1,15 @@
+## Edição 13 — ciclo de vida e persistência (12/12/2026)
+Documento Mestre: 275 páginas; 269 anteriores preservadas, verificadas por texto e renderização de baixa resolução. Studio V33, M001 V05 e biblioteca corporal Ed.09 não modificados.
+
+- Referência lógica Python/SQLite: ovo, carinho válido, identificação do cuidador, reserva/cancelamento de alimento, ingestão parcial por alcance, eclosão única, quarto 2 × 2 com cama e porta (sem carregador), sono, digestão, resíduo, limpeza, vínculo simples e hibernação.
+- Limiar experimental: 3 contatos, 40 porções de 100, 5 minutos ativos, nome válido e quarto livre. Estoque de teste de 3 alimentos; valores não são balanceamento final. Preservar catálogo de 305 alimentos em 14 famílias, sem declarar sua implementação.
+- Relógios distintos: tempo ativo e ausência; 14 dias de ausência simulada ativam hibernação sem perda de perfil ou renda offline. Retorno explícito. Morte por acidente e eventual perda definitiva seguem decisões abertas.
+- Transação única para estado e evento; repetição de ID/comando retorna resultado histórico sem reaplicar; conflito de ID rejeitado; falha injetada antes de commit e reabertura de banco em disco testadas. 22 casos unittest aprovados, incluindo 1.000 passos aleatórios determinísticos.
+- Limites: contato, alcance, apoio e espaço são flags de bancada; nenhum motor físico, animação, jogo ou plataforma homologado. Não há inferência de personalidade, relógio civil seguro, migração ou teste de desligamento real.
+- Referências: [Tamagotchi Paradise](https://tamagotchi-official.com/us/series/paradise/howto/), [Godot AnimationTree](https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html), [SQLite Atomic Commit](https://www.sqlite.org/atomiccommit.html), [Game AI Pro](https://www.gameaipro.com/).
+- Arquivos entregues localmente: Documento Mestre Ed.13 SHA-256 b3b268fadfebd022813b8e82b9df89d4387c468cef72f4eb56fdd85502b3c5ae; bancada Python SHA-256 c9585a0e60e650809bb2b3887463ee608a583e23863f6c68264fb55dfcd70214; log. GitHub: registro documental, não lançamento.
+- EN: experimental life-cycle state machine, partial feeding, room creation, sleep and hibernation; 22 isolated tests passed. No real physics or platform certification.
+
 ## Edição 12 — câmera e autonomia experimental (12/12/2026)
 Documento Mestre: 269 páginas; 263 anteriores verificadas por texto e renderização. Studio V33, M001 V05, GLB e catálogos preservados.
 
