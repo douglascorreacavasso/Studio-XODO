@@ -1,0 +1,278 @@
+{
+  "version": "1.0.20-preview",
+  "environment": "V8 isolated; original GitHub foundation/runtime; repository JSON fixtures; test source executed with an injected CommonJS loader, no Node/browser execution",
+  "base": "ada87cb716dbc5cc5e0de154ea0ad40edb7355f0",
+  "fixtures": [
+    {
+      "path": "mundos/t00.json",
+      "objects": 282
+    },
+    {
+      "path": "mundos/t01.json",
+      "objects": 284
+    },
+    {
+      "path": "mundos/t02.json",
+      "objects": 281
+    },
+    {
+      "path": "mundos/t19.json",
+      "objects": 288
+    },
+    {
+      "path": "mundos/t20.json",
+      "objects": 287
+    },
+    {
+      "path": "mundos/t39.json",
+      "objects": 296
+    },
+    {
+      "path": "mundos/t40.json",
+      "objects": 286
+    },
+    {
+      "path": "mundos/t59.json",
+      "objects": 285
+    },
+    {
+      "path": "mundos/v23world1.json",
+      "objects": 75
+    },
+    {
+      "path": "mundos/v23world3.json",
+      "objects": 136
+    },
+    {
+      "path": "mundos/v31island.json",
+      "objects": 121
+    }
+  ],
+  "total": 54,
+  "passed": 54,
+  "results": [
+    {
+      "name": "audit t00",
+      "ok": true
+    },
+    {
+      "name": "preview t00",
+      "ok": true
+    },
+    {
+      "name": "audit t01",
+      "ok": true
+    },
+    {
+      "name": "preview t01",
+      "ok": true
+    },
+    {
+      "name": "audit t02",
+      "ok": true
+    },
+    {
+      "name": "preview t02",
+      "ok": true
+    },
+    {
+      "name": "audit t19",
+      "ok": true
+    },
+    {
+      "name": "preview t19",
+      "ok": true
+    },
+    {
+      "name": "audit t20",
+      "ok": true
+    },
+    {
+      "name": "preview t20",
+      "ok": true
+    },
+    {
+      "name": "audit t39",
+      "ok": true
+    },
+    {
+      "name": "preview t39",
+      "ok": true
+    },
+    {
+      "name": "audit t40",
+      "ok": true
+    },
+    {
+      "name": "preview t40",
+      "ok": true
+    },
+    {
+      "name": "audit t59",
+      "ok": true
+    },
+    {
+      "name": "preview t59",
+      "ok": true
+    },
+    {
+      "name": "audit v23world1",
+      "ok": true
+    },
+    {
+      "name": "preview v23world1",
+      "ok": true
+    },
+    {
+      "name": "audit v23world3",
+      "ok": true
+    },
+    {
+      "name": "preview v23world3",
+      "ok": true
+    },
+    {
+      "name": "audit v31island",
+      "ok": true
+    },
+    {
+      "name": "preview v31island",
+      "ok": true
+    },
+    {
+      "name": "reject negative mass",
+      "ok": true
+    },
+    {
+      "name": "reject string mass",
+      "ok": true
+    },
+    {
+      "name": "reject outside spawn",
+      "ok": true
+    },
+    {
+      "name": "reject missing spawn z",
+      "ok": true
+    },
+    {
+      "name": "reject negative level",
+      "ok": true
+    },
+    {
+      "name": "reject fractional level",
+      "ok": true
+    },
+    {
+      "name": "reject negative coins",
+      "ok": true
+    },
+    {
+      "name": "reject negative rule reward",
+      "ok": true
+    },
+    {
+      "name": "reject duplicate ID",
+      "ok": true
+    },
+    {
+      "name": "reject negative width",
+      "ok": true
+    },
+    {
+      "name": "reject malformed availability",
+      "ok": true
+    },
+    {
+      "name": "reject malformed economy",
+      "ok": true
+    },
+    {
+      "name": "reject malformed rule",
+      "ok": true
+    },
+    {
+      "name": "reject numeric action",
+      "ok": true
+    },
+    {
+      "name": "reject numeric capability",
+      "ok": true
+    },
+    {
+      "name": "reject nonfinite nested",
+      "ok": true
+    },
+    {
+      "name": "unknown rule retained",
+      "ok": true
+    },
+    {
+      "name": "unknown capability retained",
+      "ok": true
+    },
+    {
+      "name": "unknown metadata retained",
+      "ok": true
+    },
+    {
+      "name": "availability egg",
+      "ok": true
+    },
+    {
+      "name": "availability level only",
+      "ok": true
+    },
+    {
+      "name": "availability capability only",
+      "ok": true
+    },
+    {
+      "name": "availability both",
+      "ok": true
+    },
+    {
+      "name": "availability no gate",
+      "ok": true
+    },
+    {
+      "name": "availability terrain legacy",
+      "ok": true
+    },
+    {
+      "name": "availability unknown capability",
+      "ok": true
+    },
+    {
+      "name": "availability negative minimum",
+      "ok": true
+    },
+    {
+      "name": "availability malformed gate",
+      "ok": true
+    },
+    {
+      "name": "invalid context rejected",
+      "ok": true
+    },
+    {
+      "name": "preserve mesh and resources",
+      "ok": true
+    },
+    {
+      "name": "copy isolated",
+      "ok": true
+    },
+    {
+      "name": "preview never publishable",
+      "ok": true
+    }
+  ],
+  "limitations": [
+    "Additive preview module not loaded by editor",
+    "No game import or public release",
+    "No binary or texture rendering validation",
+    "No cryptographic integrity or full dependency resolution",
+    "No historical full regression suite"
+  ]
+}
