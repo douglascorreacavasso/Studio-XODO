@@ -1,0 +1,65 @@
+{
+  "version": "1.0.17",
+  "environment": "V8 isolated, native runtime and shared spatial index",
+  "tests": [
+    {
+      "name": "ray detects box",
+      "ok": true
+    },
+    {
+      "name": "ray misses box",
+      "ok": true
+    },
+    {
+      "name": "solid occlusion",
+      "ok": true
+    },
+    {
+      "name": "unblocked line",
+      "ok": true
+    },
+    {
+      "name": "field forward and rear",
+      "ok": true
+    },
+    {
+      "name": "sensor excludes occluded object",
+      "ok": true
+    },
+    {
+      "name": "indexed graph exact equivalence",
+      "ok": true
+    },
+    {
+      "name": "advanced memory remembers seen objects",
+      "ok": true
+    },
+    {
+      "name": "occluded nodes remain unknown",
+      "ok": true
+    },
+    {
+      "name": "advanced detour around occlusion",
+      "ok": true
+    },
+    {
+      "name": "narrow field changes discovery on turn",
+      "ok": true
+    },
+    {
+      "name": "5000-piece static scene indexed analysis",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "pieces": 5000,
+      "nodes": 1600,
+      "queries": 70505,
+      "candidates": 112551,
+      "linearEquivalent": 352525000,
+      "ticks": 413,
+      "visited": 6
+    }
+  ]
+}
