@@ -17,7 +17,13 @@ function lake({width=12,length=18,depth=1,density=1,drag=.6,currentX=0,currentZ=
  return {...o,name:'Lago irregular experimental',type:'mesh',mesh:{v,f},xodoWater:{...o.xodoWater,shore:{version:1,ring}}};
 }
 function shoreline(o){const s=o?.xodoWater?.shore;if(!s||s.version!==1||!Array.isArray(s.ring)||![16,24,32].includes(s.ring.length))return null;
- const n=s.ring.length;for(let i=0;i<n;i++){let p=s.ring[i],a=2*Math.PI*i/n;if(!Array.isArray(p)||p.length!==2||!p.every(Number.isFinite))return null;let r=Math.hypot(...p);if(r<.274999||r>.500001||Math.abs(p[0]-r*Math.cos(a))>1e-8||Math.abs(p[1]-r*Math.sin(a))>1e-8)return null}return s.ring;
+ const n=s.ring.length;for(let i=0;i<n;i++){let p=s.ring[i],a=2*Math.PI*i/n;if(!Array.isArray(p)||p.length!==2||!p.every(Number.isFinite))return null;let r=Math.hypot(...p);if(r<.274999||r>.500001||Math.abs(p[0]-r*Math.cos(a))>1e-8||Math.abs(p[1]-r*Math.sin(a))>1e-8)return null}// Ensure the edited mesh still describes the same water volume.
+ const m=o.mesh;if(!m||!Array.isArray(m.v)||!Array.isArray(m.f)||m.v.length!==2*n+2||m.f.length!==4*n)return null;
+ for(let i=0;i<n;i++){let [x,z]=s.ring[i];for(let y of [0,1]){let v=m.v[i+y*n];if(!Array.isArray(v)||v.length!==3||v[0]!==x||v[1]!==y||v[2]!==z)return null}
+ let j=(i+1)%n,expected=[[2*n+1,n+j,n+i],[2*n,i,j],[i,n+i,n+j],[i,n+j,j]];
+ for(let k=0;k<4;k++){let face=m.f[4*i+k];if(!Array.isArray(face)||face.length!==3||face.some((v,j)=>v!==expected[k][j]))return null}}
+ if(JSON.stringify(m.v[2*n])!=='[0,0,0]'||JSON.stringify(m.v[2*n+1])!=='[0,1,0]')return null;
+ return s.ring;
 }
 function inside(o,x,z){
  let a=o.rot*Math.PI/180,c=Math.cos(a),s=Math.sin(a),dx=x-o.x,dz=z-o.z,u=(dx*c-dz*s)/o.w,v=(dx*s+dz*c)/o.d;
