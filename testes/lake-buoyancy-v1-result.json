@@ -111,5 +111,507 @@
     {
       "sinkingY": 0.5
     }
+  ],
+  "extra": [
+    {
+      "name": "edited shoreline mesh refused",
+      "ok": true
+    },
+    {
+      "name": "dry bounding rectangle corner no water damage",
+      "ok": true
+    }
+  ],
+  "regression": {
+    "terrain": [
+      {
+        "name": "flat height and bounds",
+        "ok": true
+      },
+      {
+        "name": "invalid resolution",
+        "ok": true
+      },
+      {
+        "name": "invalid area",
+        "ok": true
+      },
+      {
+        "name": "invalid heights",
+        "ok": true
+      },
+      {
+        "name": "brush raises center only",
+        "ok": true
+      },
+      {
+        "name": "brush lowering clamps base",
+        "ok": true
+      },
+      {
+        "name": "brush raising clamps maximum",
+        "ok": true
+      },
+      {
+        "name": "smooth reduces spike",
+        "ok": true
+      },
+      {
+        "name": "flatten target",
+        "ok": true
+      },
+      {
+        "name": "invalid brush operation",
+        "ok": true
+      },
+      {
+        "name": "dune against rear edge descends inward",
+        "ok": true
+      },
+      {
+        "name": "irregular basin",
+        "ok": true
+      },
+      {
+        "name": "mountain and plateau",
+        "ok": true
+      },
+      {
+        "name": "no mutation of source",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 16 mountain",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 16 mountain",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 16 dune",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 16 dune",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 16 basin",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 16 basin",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 16 plateau",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 16 plateau",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 32 mountain",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 32 mountain",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 32 dune",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 32 dune",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 32 basin",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 32 basin",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 32 plateau",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 32 plateau",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 64 mountain",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 64 mountain",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 64 dune",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 64 dune",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 64 basin",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 64 basin",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 64 plateau",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 64 plateau",
+        "ok": true
+      },
+      {
+        "name": "triangulated sample matches rendered top",
+        "ok": true
+      },
+      {
+        "name": "analytic slope of flat surface",
+        "ok": true
+      }
+    ],
+    "surface": [
+      {
+        "name": "old visual terrain stays nonsolid",
+        "ok": true
+      },
+      {
+        "name": "explicit contact opt-in",
+        "ok": true
+      },
+      {
+        "name": "terrain mesh mismatch refused",
+        "ok": true
+      },
+      {
+        "name": "unknown contact version refused",
+        "ok": true
+      },
+      {
+        "name": "terrain point matches triangle interpolation",
+        "ok": true
+      },
+      {
+        "name": "translated rotated scaled terrain",
+        "ok": true
+      },
+      {
+        "name": "edge rejects partial footprint support",
+        "ok": true
+      },
+      {
+        "name": "terrain collision under surface",
+        "ok": true
+      },
+      {
+        "name": "terrain contact at support not blocked",
+        "ok": true
+      },
+      {
+        "name": "bridge ends and crown",
+        "ok": true
+      },
+      {
+        "name": "bridge underside clearance",
+        "ok": true
+      },
+      {
+        "name": "bridge deck blocks intrusion",
+        "ok": true
+      },
+      {
+        "name": "bridge closed oriented edges",
+        "ok": true
+      },
+      {
+        "name": "bridge native serialization",
+        "ok": true
+      },
+      {
+        "name": "slope thresholds differ by profile",
+        "ok": true
+      },
+      {
+        "name": "runtime export preserves mesh and metadata",
+        "ok": true
+      },
+      {
+        "name": "runtime spawn on terrain",
+        "ok": true
+      },
+      {
+        "name": "runtime crosses bridge in both directions",
+        "ok": true
+      },
+      {
+        "name": "legacy slab support unchanged",
+        "ok": true
+      },
+      {
+        "name": "exploration has reachable terrain nodes",
+        "ok": true
+      },
+      {
+        "name": "invalid bridge dimensions refused",
+        "ok": true
+      },
+      {
+        "name": "invalid draft metadata refused",
+        "ok": true
+      }
+    ],
+    "materials": [
+      {
+        "name": "box volume",
+        "ok": true
+      },
+      {
+        "name": "sphere volume",
+        "ok": true
+      },
+      {
+        "name": "cylinder volume",
+        "ok": true
+      },
+      {
+        "name": "cone volume",
+        "ok": true
+      },
+      {
+        "name": "ramp volume",
+        "ok": true
+      },
+      {
+        "name": "unknown mesh rejected",
+        "ok": true
+      },
+      {
+        "name": "negative dimension rejected",
+        "ok": true
+      },
+      {
+        "name": "invalid density rejected",
+        "ok": true
+      },
+      {
+        "name": "invalid friction rejected",
+        "ok": true
+      },
+      {
+        "name": "mass cubic scale",
+        "ok": true
+      },
+      {
+        "name": "weight not mass",
+        "ok": true
+      },
+      {
+        "name": "apply preserves metadata and does not mutate",
+        "ok": true
+      },
+      {
+        "name": "rolling resistance smaller than sliding",
+        "ok": true
+      },
+      {
+        "name": "incline requires more effort",
+        "ok": true
+      },
+      {
+        "name": "heavy sphere exceeds egg force",
+        "ok": true
+      },
+      {
+        "name": "advanced can move intermediate sphere",
+        "ok": true
+      },
+      {
+        "name": "old object push behavior unchanged",
+        "ok": true
+      },
+      {
+        "name": "invalid marked material fails closed",
+        "ok": true
+      },
+      {
+        "name": "half submerged sphere",
+        "ok": true
+      },
+      {
+        "name": "steel sinks",
+        "ok": true
+      },
+      {
+        "name": "neutral buoyancy",
+        "ok": true
+      },
+      {
+        "name": "buoyancy rejects ellipsoid",
+        "ok": true
+      },
+      {
+        "name": "impulse inverse mass",
+        "ok": true
+      },
+      {
+        "name": "pressure",
+        "ok": true
+      },
+      {
+        "name": "invalid pressure",
+        "ok": true
+      },
+      {
+        "name": "float cap inversion across 99 densities",
+        "ok": true
+      },
+      {
+        "name": "force monotonic across 1000 sizes",
+        "ok": true
+      },
+      {
+        "name": "runtime export marked metadata only",
+        "ok": true
+      },
+      {
+        "name": "actual runtime heavy push blocked",
+        "ok": true
+      },
+      {
+        "name": "actual runtime light push allowed",
+        "ok": true
+      }
+    ],
+    "environment": [
+      {
+        "name": "valid water draft",
+        "ok": true
+      },
+      {
+        "name": "negative depth rejected",
+        "ok": true
+      },
+      {
+        "name": "invalid current rejected",
+        "ok": true
+      },
+      {
+        "name": "half immersion",
+        "ok": true
+      },
+      {
+        "name": "above water no drag",
+        "ok": true
+      },
+      {
+        "name": "below water no immersion",
+        "ok": true
+      },
+      {
+        "name": "outside water no immersion",
+        "ok": true
+      },
+      {
+        "name": "rotated water current",
+        "ok": true
+      },
+      {
+        "name": "legacy water untouched",
+        "ok": true
+      },
+      {
+        "name": "drag and current",
+        "ok": true
+      },
+      {
+        "name": "overlap does not double flow",
+        "ok": true
+      },
+      {
+        "name": "water project native persistence",
+        "ok": true
+      },
+      {
+        "name": "water test project has support and actor spawn",
+        "ok": true
+      },
+      {
+        "name": "water metadata exported",
+        "ok": true
+      },
+      {
+        "name": "actual runtime current moves actor",
+        "ok": true
+      },
+      {
+        "name": "initial layer volume",
+        "ok": true
+      },
+      {
+        "name": "footprint removes depth locally",
+        "ok": true
+      },
+      {
+        "name": "footprint conserves volume",
+        "ok": true
+      },
+      {
+        "name": "source layer immutable",
+        "ok": true
+      },
+      {
+        "name": "saturated layer no volume lost",
+        "ok": true
+      },
+      {
+        "name": "out of bounds footprint unchanged",
+        "ok": true
+      },
+      {
+        "name": "invalid layer rejected",
+        "ok": true
+      },
+      {
+        "name": "relaxation conserves volume",
+        "ok": true
+      },
+      {
+        "name": "relaxation lowers peak",
+        "ok": true
+      },
+      {
+        "name": "sand mesh native serialization",
+        "ok": true
+      },
+      {
+        "name": "sand export keeps grid and mesh",
+        "ok": true
+      },
+      {
+        "name": "1000 surface operations conserve volume",
+        "ok": true
+      }
+    ]
+  },
+  "totalPassed": 145,
+  "limitations": [
+    "Sphere vertical dynamics in isolated bench only; no swimming, wave, flow solver, dynamic object buoyancy in world",
+    "Shoreline is radial, no holes or connected river network; current constant",
+    "Browser UI syntax checked only, no packaging or game import certification"
   ]
 }
