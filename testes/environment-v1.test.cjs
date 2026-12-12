@@ -14,6 +14,7 @@ const test=function test(A,T,F,R){
  check('drag and current',()=>{let f=A.flow([w],a,p,1,0,1);return near(f.dx,.75)&&near(f.dz,.5)});
  check('overlap does not double flow',()=>near(A.flow([w,{...w,id:'other'}],a,p,0,0,1).dz,.5));
  check('water project native persistence',()=>F.encode(A.project(w))===JSON.stringify(A.project(w)));
+ check('water test project has support and actor spawn',()=>{let p=A.project(w),s=R.create(p,R.profiles[1]);return p.objects.length===2&&s.spawnFound&&s.actor.ground===w.id+'_floor'});
  check('water metadata exported',()=>R.exportWorld(A.project(w)).entities[0].experimentalWater.currentZ===1);
  function drift(marked){let floor={id:'floor',type:'slab',name:'floor',x:0,y:0,z:0,w:10,h:.1,d:10,rot:0,color:'#123456',textures:{}},o={...A.water({width:8,length:8,currentZ:1,depth:2}),y:.1};if(!marked)delete o.xodoWater;let s=R.create({name:'drift',area:10,objects:[floor,o]},R.profiles[1]);Object.assign(s.actor,{x:0,y:.1,z:0,ground:'floor',vy:0});for(let i=0;i<60;i++)R.update(s,1/60,{});return s.actor.z}
  check('actual runtime current moves actor',()=>{let z=drift(true),legacy=drift(false);metrics.push({currentDisplacement:z,legacyDisplacement:legacy});return near(z,1)&&near(legacy,0)});
