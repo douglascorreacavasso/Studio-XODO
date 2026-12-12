@@ -55,6 +55,10 @@
       "ok": true
     },
     {
+      "name": "new controller motor off",
+      "ok": true
+    },
+    {
       "name": "no automatic start",
       "ok": true
     },
