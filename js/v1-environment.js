@@ -6,11 +6,34 @@ function water({width=6,length=12,depth=1,density=1,drag=.6,currentX=0,currentZ=
  assert([width,length].every(v=>finite(v,.2,1000))&&finite(depth,.05,100)&&finite(density,.01,100)&&finite(drag,0,1)&&finite(currentX,-5,5)&&finite(currentZ,-5,5),'Água inválida');
  return {id,name:'Água experimental',type:'box',x:0,y:0,z:0,w:width,h:depth,d:length,rot:0,color:'#408db5',textures:{},body:'static',rule:{action:'water',solid:false,damage:0},xodoWater:{version:1,density,drag,currentX,currentZ}};
 }
-function validWater(o){let m=o?.xodoWater;return !!(m&&m.version===1&&o.type==='box'&&o.rule?.action==='water'&&o.rule.solid===false&&[o.x,o.y,o.z,o.rot].every(Number.isFinite)&&finite(o.w,.2,1000)&&finite(o.d,.2,1000)&&finite(o.h,.05,100)&&finite(m.density,.01,100)&&finite(m.drag,0,1)&&finite(m.currentX,-5,5)&&finite(m.currentZ,-5,5))}
+// Normalized radial shoreline: deterministic, simple star-shaped polygon, no holes.
+function lake({width=12,length=18,depth=1,density=1,drag=.6,currentX=0,currentZ=0,irregularity=.22,seed=42,n=24}={},id='lake_draft'){
+ assert(finite(irregularity,0,.45)&&Number.isSafeInteger(seed)&&[16,24,32].includes(n),'Margem inválida');
+ let o=water({width,length,depth,density,drag,currentX,currentZ},id),v=[],f=[],ring=[],state=seed>>>0;
+ for(let i=0;i<n;i++){state=(Math.imul(state,1664525)+1013904223)>>>0;let a=2*Math.PI*i/n,r=.5*(1-irregularity*(state/4294967296));ring.push([r*Math.cos(a),r*Math.sin(a)])}
+ for(let [x,z] of ring)v.push([x,0,z]);for(let [x,z] of ring)v.push([x,1,z]);
+ let bot=v.push([0,0,0])-1,top=v.push([0,1,0])-1;
+ for(let i=0;i<n;i++){let j=(i+1)%n;f.push([top,n+j,n+i],[bot,i,j],[i,n+i,n+j],[i,n+j,j])}
+ return {...o,name:'Lago irregular experimental',type:'mesh',mesh:{v,f},xodoWater:{...o.xodoWater,shore:{version:1,ring}}};
+}
+function shoreline(o){const s=o?.xodoWater?.shore;if(!s||s.version!==1||!Array.isArray(s.ring)||![16,24,32].includes(s.ring.length))return null;
+ const n=s.ring.length;for(let i=0;i<n;i++){let p=s.ring[i],a=2*Math.PI*i/n;if(!Array.isArray(p)||p.length!==2||!p.every(Number.isFinite))return null;let r=Math.hypot(...p);if(r<.274999||r>.500001||Math.abs(p[0]-r*Math.cos(a))>1e-8||Math.abs(p[1]-r*Math.sin(a))>1e-8)return null}return s.ring;
+}
+function inside(o,x,z){
+ let a=o.rot*Math.PI/180,c=Math.cos(a),s=Math.sin(a),dx=x-o.x,dz=z-o.z,u=(dx*c-dz*s)/o.w,v=(dx*s+dz*c)/o.d;
+ if(Math.abs(u)>.5+E||Math.abs(v)>.5+E)return false;
+ if(o.type==='box')return true;
+ let ring=shoreline(o);if(!ring)return false;
+ for(let i=0;i<ring.length;i++){let a=ring[i],b=ring[(i+1)%ring.length]; // radial fan triangles
+ let d=a[0]*b[1]-a[1]*b[0],p=(u*b[1]-v*b[0])/d,q=(a[0]*v-a[1]*u)/d;
+ if(p>=-E&&q>=-E&&p+q<=1+E)return true}
+ return false;
+}
+function waterVolume(o){assert(validWater(o),'Água inválida');if(o.type==='box')return o.w*o.d*o.h;let ring=shoreline(o),area=0;for(let i=0;i<ring.length;i++){let a=ring[i],b=ring[(i+1)%ring.length];area+=a[0]*b[1]-a[1]*b[0]}return area/2*o.w*o.d*o.h}
+function validWater(o){let m=o?.xodoWater;return !!(m&&m.version===1&&(o.type==='box'&&!m.shore||o.type==='mesh'&&!!shoreline(o))&&o.rule?.action==='water'&&o.rule.solid===false&&[o.x,o.y,o.z,o.rot].every(Number.isFinite)&&finite(o.w,.2,1000)&&finite(o.d,.2,1000)&&finite(o.h,.05,100)&&finite(m.density,.01,100)&&finite(m.drag,0,1)&&finite(m.currentX,-5,5)&&finite(m.currentZ,-5,5))}
 function immersion(o,a,p){
  if(!validWater(o)||![a.x,a.y,a.z,p.height].every(Number.isFinite)||p.height<=0)return 0;
- let rad=o.rot*Math.PI/180,c=Math.cos(rad),s=Math.sin(rad),dx=a.x-o.x,dz=a.z-o.z;
- if(Math.abs(dx*c-dz*s)>o.w/2||Math.abs(dx*s+dz*c)>o.d/2)return 0;
+ if(!inside(o,a.x,a.z))return 0;
  return clamp((Math.min(a.y+p.height,o.y+o.h)-Math.max(a.y,o.y))/p.height,0,1);
 }
 function flow(objects,a,p,dx,dz,dt){
@@ -50,5 +73,5 @@ function project(o){
  if(validWater(o)){objects=[{...o,y:.1},{id:o.id+'_floor',name:'Piso de ensaio',type:'slab',x:0,y:0,z:0,w:area,h:.1,d:area,rot:0,color:'#b6ab94',textures:{},body:'static',terrainBase:true}]}
  return {version:1,name:o.name,area,objects,textures:[],assets:[],plan:[],portal:null,terrain:null}
 }
-return Object.freeze({water,validWater,immersion,flow,sand,validSand,volume,footprint,relax,sandMesh,project});
+return Object.freeze({water,lake,shoreline,inside,waterVolume,validWater,immersion,flow,sand,validSand,volume,footprint,relax,sandMesh,project});
 })();if(typeof module==='object'&&module.exports)module.exports=api;else root.XodoEnvironment=api;})(globalThis);
