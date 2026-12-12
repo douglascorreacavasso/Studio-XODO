@@ -1,7 +1,7 @@
 {
   "version": "1.0.16",
   "environment": "V8 isolated, actual native runtime",
-  "initialIssue": "Budget test used only two objects; capped grid was within budget. Corrected fixture to nine objects.",
+  "initialIssue": "Budget test corrected: capped grid with two objects was within budget; fixture now exceeds explicit budget.",
   "tests": [
     {
       "name": "native scene snapshot unmodified",
@@ -48,6 +48,10 @@
       "ok": true
     },
     {
+      "name": "export retains known node positions only",
+      "ok": true
+    },
+    {
       "name": "known graph routes adjacent",
       "ok": true
     }
@@ -57,16 +61,16 @@
       "nodes": 456,
       "known": 456,
       "visited": 456,
-      "distance": 235.50000000002487,
-      "ticks": 8949,
+      "distance": 251.5000000000276,
+      "ticks": 9557,
       "health": 100,
       "final": {
         "x": 3.75,
         "y": 0.1,
         "z": 0.25
       },
-      "lastRouteDistance": 8.000000000001364,
-      "routeNodes": 17
+      "lastRouteDistance": 14.500000000002473,
+      "routeNodes": 30
     }
   ]
 }
