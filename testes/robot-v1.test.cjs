@@ -1,0 +1,23 @@
+const M=require('../js/v1-mechanics.js'),C=require('../js/v1-control.js'),A=require('../js/v1-robot.js');
+const tests=function tests(A,M,C){
+let tests=[],metrics=[],check=(name,fn)=>{try{if(!fn())throw Error('assertion');tests.push({name,ok:true})}catch(e){tests.push({name,ok:false,error:String(e)})}},run={power:true,run:true},near=(a,b)=>Math.abs(a-b)<1e-8;
+check('3D inverse kinematics',()=>{let t=[.7,.4,-.6],p=A.pose(A.profiles.avancado,t);return p&&p.tip.every((x,i)=>near(x,t[i]))});
+check('unreachable target',()=>A.pose(A.profiles.base,[9,0,0])===null);
+check('joint limits',()=>A.pose(A.profiles.avancado,[.2,0,0])===null);
+check('all three collectors reachable',()=>M.colors.every(c=>A.plan({},c).ok));
+check('egg has no gripper',()=>A.plan({profile:'ovo'},'red').reason==='abertura');
+check('oversize cube blocked',()=>A.plan({profile:'base',size:.5},'red').reason==='abertura');
+check('zero friction blocked',()=>A.plan({friction:0},'red').reason==='preensão');
+check('heavy cube blocked',()=>!A.plan({density:1000,size:.7},'red').ok);
+check('torque limit tested',()=>A.plan({profile:'base',size:.35,density:28,friction:2},'red').reason==='torque');
+check('mass from shared material volume',()=>near(A.plan({size:.25,density:2.6},'blue').mass,.25**3*2.6));
+check('path sampled all phases',()=>A.plan({},'red').poses.length===33);
+check('does not move without start',()=>{let s=A.create();A.scan(s,run);return s.controller.machine.tick===0});
+check('pending grip not immediately sorted',()=>{let s=A.create({ticks:30},M.defaults({stock:1,length:3,speed:5}));A.scan(s,{...run,start:true});while(!s.arms[0]&&s.controller.scans<100)A.scan(s,run);return s.arms[0]?.progress===1&&s.completed.length===0&&A.audit(s)});
+check('emergency freezes grip progress and position',()=>{let s=A.create({},M.defaults({stock:1,length:3,speed:5}));A.scan(s,{...run,start:true});while(!s.arms[0]&&s.controller.scans<100)A.scan(s,run);if(!s.arms[0])return false;let raw=JSON.stringify([s.arms,s.controller.machine.lanes]);A.scan(s,{...run,emergency:true});for(let i=0;i<30;i++)A.scan(s,run);return JSON.stringify([s.arms,s.controller.machine.lanes])===raw&&s.completed.length===0});
+check('ungraspable object waits and does not vanish',()=>{let s=A.create({profile:'ovo'},M.defaults({stock:4,length:3,speed:5}));A.scan(s,{...run,start:true});for(let i=0;i<200;i++)A.scan(s,run);return s.blocked.length===2&&s.completed.length===0&&A.audit(s)});
+check('batch transfer through existing control',()=>{let s=A.create({},M.defaults({stock:400,length:3,speed:5}));A.scan(s,{...run,start:true});let stops=0;while(s.completed.length<400&&s.controller.scans<30000){if(s.controller.scans%500===0){A.scan(s,{...run,emergency:true});for(let i=0;i<10;i++)A.scan(s,run);A.scan(s,{power:true,run:false,reset:true});A.scan(s,{...run,start:true});stops++}else A.scan(s,run);if(!A.audit(s))return false}metrics.push({pieces:s.completed.length,scans:s.controller.scans,stops,counts:s.controller.machine.counts});return s.completed.length===400&&s.blocked.length===0});
+check('original controller still sorts without robot',()=>{let s=C.create(C.preset(),M.defaults({stock:2,length:3,speed:5}));C.scan(s,{...run,start:true});for(let i=0;i<120;i++)C.scan(s,run);return s.machine.finished.length===2&&M.audit(s.machine)});
+return {tests,metrics};
+};
+const r=tests(A,M,C);console.log(JSON.stringify(r,null,2));process.exitCode=r.tests.some(t=>!t.ok)?1:0;
