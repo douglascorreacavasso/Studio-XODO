@@ -1,0 +1,94 @@
+{
+  "version": "1.0.19",
+  "environment": "V8 isolated native runtime",
+  "tests": [
+    {
+      "name": "successful movement recorded",
+      "ok": true
+    },
+    {
+      "name": "exact context reuses validated commands",
+      "ok": true
+    },
+    {
+      "name": "import copy isolated",
+      "ok": true
+    },
+    {
+      "name": "anatomy prevents exact reuse",
+      "ok": true
+    },
+    {
+      "name": "changed hazard invalidates remembered commands",
+      "ok": true
+    },
+    {
+      "name": "malformed commands refused",
+      "ok": true
+    },
+    {
+      "name": "duplicate keys refused",
+      "ok": true
+    },
+    {
+      "name": "memory roundtrip",
+      "ok": true
+    },
+    {
+      "name": "similar task strategy is considered and validated",
+      "ok": true
+    },
+    {
+      "name": "full route relearned and replayed",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "cold": {
+        "attempts": 18,
+        "ticks": 1242,
+        "executed": 71
+      },
+      "warm": {
+        "attempts": 1,
+        "ticks": 71,
+        "executed": 71
+      },
+      "reuse": true
+    },
+    {
+      "similar": [
+        {
+          "ok": true,
+          "reused": true,
+          "adapted": false,
+          "attempts": 1
+        },
+        {
+          "ok": true,
+          "reused": false,
+          "adapted": false,
+          "attempts": 2
+        },
+        {
+          "ok": true,
+          "reused": false,
+          "adapted": true,
+          "attempts": 2
+        }
+      ]
+    },
+    {
+      "route": {
+        "coldAttempts": 29,
+        "warmAttempts": 7,
+        "coldTicks": 2251,
+        "warmTicks": 525,
+        "coldExecuted": 525,
+        "warmExecuted": 525,
+        "score": 1
+      }
+    }
+  ]
+}
