@@ -90,5 +90,46 @@
         "score": 1
       }
     }
+  ],
+  "currentRun": {
+    "surface-contact": {
+      "passed": 22,
+      "total": 22,
+      "failures": []
+    },
+    "vegetation": {
+      "passed": 30,
+      "total": 30,
+      "failures": []
+    },
+    "navigation": {
+      "passed": 13,
+      "total": 13,
+      "failures": []
+    },
+    "perception": {
+      "passed": 12,
+      "total": 12,
+      "failures": []
+    },
+    "motor": {
+      "passed": 12,
+      "total": 12,
+      "failures": []
+    },
+    "motor-memory": {
+      "passed": 10,
+      "total": 10,
+      "failures": []
+    }
+  },
+  "totalPassed": 99,
+  "limitations": [
+    "Heuristic transfer only between compatible profile and support types; no general motor learning",
+    "Exact context key does not certify scene equivalence; all replay commands must pass current runtime",
+    "Imported memory untrusted; no game progress or wallet authentication",
+    "No measured physical energy reduction: accepted movement ticks unchanged",
+    "Refined .05-unit sample trial did not recover fifth trunk for legs and increased attempt cost; not adopted",
+    "No integration with cognitive notebook or automatic vertical graph, browser or installers not certified"
   ]
 }
