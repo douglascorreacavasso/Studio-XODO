@@ -1,0 +1,120 @@
+{
+  "version": "1.0.11",
+  "environment": "V8 isolated, virtual controller + actual mechanics module",
+  "tests": [
+    {
+      "name": "all boolean truth tables",
+      "ok": true
+    },
+    {
+      "name": "topological sort independent of array order",
+      "ok": true
+    },
+    {
+      "name": "reject duplicate ID",
+      "ok": true
+    },
+    {
+      "name": "reject missing connection",
+      "ok": true
+    },
+    {
+      "name": "reject self cycle",
+      "ok": true
+    },
+    {
+      "name": "reject two node cycle",
+      "ok": true
+    },
+    {
+      "name": "reject wrong arity",
+      "ok": true
+    },
+    {
+      "name": "reject invalid timer",
+      "ok": true
+    },
+    {
+      "name": "reject invalid type",
+      "ok": true
+    },
+    {
+      "name": "missing motor output rejected",
+      "ok": true
+    },
+    {
+      "name": "constant and missing input default",
+      "ok": true
+    },
+    {
+      "name": "timer exact delay and reset",
+      "ok": true
+    },
+    {
+      "name": "counter rising edges not level and reset",
+      "ok": true
+    },
+    {
+      "name": "no automatic start",
+      "ok": true
+    },
+    {
+      "name": "explicit start enables machine",
+      "ok": true
+    },
+    {
+      "name": "emergency freezes positions and settlement",
+      "ok": true
+    },
+    {
+      "name": "emergency reset with run on refused",
+      "ok": true
+    },
+    {
+      "name": "reset requires new start",
+      "ok": true
+    },
+    {
+      "name": "loss of power disarms, no restart",
+      "ok": true
+    },
+    {
+      "name": "held start cannot restart after power loss",
+      "ok": true
+    },
+    {
+      "name": "constant motor cannot bypass safety",
+      "ok": true
+    },
+    {
+      "name": "disabled feed stops new supply",
+      "ok": true
+    },
+    {
+      "name": "sensor timer gates classification",
+      "ok": true
+    },
+    {
+      "name": "corrupt stock halts and cannot reset",
+      "ok": true
+    },
+    {
+      "name": "large run with repeated emergency stops",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "pieces": 1500,
+      "scans": 9998,
+      "machineTicks": 9770,
+      "stops": 19,
+      "counts": {
+        "red": 484,
+        "green": 534,
+        "blue": 482,
+        "reject": 0
+      }
+    }
+  ]
+}
