@@ -145,5 +145,54 @@
         "stone_0.75"
       ]
     }
+  ],
+  "currentRun": {
+    "mechanics": {
+      "passed": 26,
+      "total": 26,
+      "failures": []
+    },
+    "control": {
+      "passed": 26,
+      "total": 26,
+      "failures": []
+    },
+    "robot": {
+      "passed": 17,
+      "total": 17,
+      "failures": []
+    },
+    "learning": {
+      "passed": 23,
+      "total": 23,
+      "failures": []
+    },
+    "cognition": {
+      "passed": 19,
+      "total": 19,
+      "failures": []
+    }
+  },
+  "totalPassed": 111,
+  "notRerun": [
+    "foundation",
+    "project-library",
+    "spatial",
+    "group integration",
+    "terrain",
+    "surface-contact",
+    "materials",
+    "environment",
+    "lake-buoyancy",
+    "vegetation",
+    "historical extras"
+  ],
+  "limitations": [
+    "Finite predefined hypothesis family and nine experiments, not general-purpose cognition",
+    "All model results share material equations; not independent physical measurements",
+    "Manual observations unverified, import not authenticated",
+    "Procedural rules are symbolic templates, not recorded motor trajectories",
+    "No automatic integration into game wallet or autonomous exploration",
+    "UI syntax only; browser and offline distribution not certified"
   ]
 }
