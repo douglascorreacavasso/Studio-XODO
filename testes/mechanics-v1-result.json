@@ -1,0 +1,127 @@
+{
+  "version": "1.0.10",
+  "environment": "V8 isolated, fixed 1/60 s logical ticks",
+  "tests": [
+    {
+      "name": "gear reversal and ratio",
+      "ok": true
+    },
+    {
+      "name": "open belt same direction",
+      "ok": true
+    },
+    {
+      "name": "cross belt reverses",
+      "ok": true
+    },
+    {
+      "name": "shaft preserves RPM",
+      "ok": true
+    },
+    {
+      "name": "compound transmission",
+      "ok": true
+    },
+    {
+      "name": "zero ratio rejected",
+      "ok": true
+    },
+    {
+      "name": "fractional gear teeth rejected",
+      "ok": true
+    },
+    {
+      "name": "arm target reached",
+      "ok": true
+    },
+    {
+      "name": "unreachable outer target",
+      "ok": true
+    },
+    {
+      "name": "unreachable inner target",
+      "ok": true
+    },
+    {
+      "name": "arm endpoints over 1000 configurations",
+      "ok": true
+    },
+    {
+      "name": "invalid stock rejected",
+      "ok": true
+    },
+    {
+      "name": "invalid speed rejected",
+      "ok": true
+    },
+    {
+      "name": "no early detection or classification",
+      "ok": true
+    },
+    {
+      "name": "entry spacing prevents duplicate insertion",
+      "ok": true
+    },
+    {
+      "name": "pause prevents movement and new insertion",
+      "ok": true
+    },
+    {
+      "name": "zero stock prevents feed",
+      "ok": true
+    },
+    {
+      "name": "sensor and one-time correct settlement",
+      "ok": true
+    },
+    {
+      "name": "incorrect classification recorded as reject",
+      "ok": true
+    },
+    {
+      "name": "wrong item ID rejected",
+      "ok": true
+    },
+    {
+      "name": "stalled queue keeps separation",
+      "ok": true
+    },
+    {
+      "name": "large two-lane deterministic run",
+      "ok": true
+    },
+    {
+      "name": "identical seeds reproduce result",
+      "ok": true
+    },
+    {
+      "name": "native scene roundtrip",
+      "ok": true
+    },
+    {
+      "name": "two conveyors and six collectors",
+      "ok": true
+    },
+    {
+      "name": "unique scene IDs",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "armCases": 1000,
+      "maxTipError": 1.2560739669470201e-15
+    },
+    {
+      "items": 2000,
+      "ticks": 12358,
+      "maxConcurrent": 6,
+      "counts": {
+        "red": 640,
+        "green": 692,
+        "blue": 668,
+        "reject": 0
+      }
+    }
+  ]
+}
