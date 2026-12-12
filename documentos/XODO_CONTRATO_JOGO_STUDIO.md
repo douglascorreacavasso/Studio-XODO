@@ -1,3 +1,15 @@
+## Edição 16 — exploração e auditoria geométrica do M001 (12/12/2026)
+Documento Mestre: 285 páginas; as 282 anteriores são idênticas em texto e raster de baixa resolução. Studio V33, GLB M001 V05, biblioteca corporal e catálogos anteriores preservados.
+
+- Protótipo HTML Ed.15 ampliado com malha V05 (276.570 vértices de triângulos) e B01 (3.840 vértices de triângulos), renderizador WebGL programado e alternativa funcional de mapa 2D. WebGL não ficou disponível no Chromium do ambiente; câmera e visualização 3D não homologadas.
+- Grade 262 × 234, passo 0,25 u, cotas derivadas dos triângulos de terreno e tábuas do GLB, obstáculos selecionados por AABB com margem 0,23 u. Desnível máximo experimental de 0,35 u entre células. 61.308 células, 26.165 bloqueadas e 34.037 alcançáveis a partir da porta. Rota à estação: 131 passos; retorno testado. Baú bloqueado no perfil inicial. Não é colisão dinâmica nem marcha física.
+- Auditoria REPROVADA da ponte: 0 das 1.300 células do tabuleiro alcançáveis no modelo atual. Investigar continuidade de apoio e aproximação, cotas e falsos positivos da discretização; preservar a curvatura aprovada. Não criar teleporte para mascarar falha.
+- Posição opcional no save schema 2, movimento direcional, busca em largura, revalidação de cada passo e proximidade de 2 u para classificação no modo exploração. Modo legado e retorno gratuito de emergência preservados. As esteiras ainda usam classificação lógica.
+- 38 verificações novas e 42 regressões Ed.15 aprovadas em Chromium Linux, 1366 × 768 e 390 × 844, armazenamento simulado; rotas percorridas pela transição de passo sem espera do temporizador. Separadamente, auditoria da ponte reprovada. Sem certificação WebGL, física, persistência nativa, dispositivos físicos ou instaladores.
+- Referências: [Godot Navigation Meshes](https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationmeshes.html), [Godot Actor Types](https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_different_actor_types.html), [MDN Canvas getContext](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/getContext).
+- Entregas locais: XODO_Documento_Mestre_Ed16.pdf SHA-256 bdb85af64c5fe266be7ce3426843eba71d6e14895531d19c52b5fb56d4a030b4; XODO_Prototipo_Integrado_Ed16.html SHA-256 ed71b1acc62b83242ae7bf97c1b16ca3d29aef53bbe4409680a77f07c15beea9; ZIP SHA-256 6130d3b011ce380aea7b6a6dec2d434d021ec0cb48a360c03c5de73e9e4ecc55. Atualização neste repositório do editor limitada à documentação.
+- EN: incremental ground-grid exploration, 80 passing interface/regression checks; bridge connectivity audit failed. WebGL not verified, no dynamic physics certification.
+
 ## Edição 15 — integração do quarto, M001 e trabalho (12/12/2026)
 Documento Mestre consolidado: 282 páginas. As 279 páginas anteriores foram preservadas por comparação de texto e renderização em baixa resolução. Studio V33, biblioteca corporal e maquete M001 V05 não modificados.
 
