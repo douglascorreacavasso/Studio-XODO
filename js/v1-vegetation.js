@@ -18,6 +18,7 @@ function tree({id='tree',x=0,z=0,y=.1,height=6,diameter=.8,crown=3,seed=1}={}){
 function shrub(id,x,z,y=.1,size=.65){return piece(id,'Arbusto','sphere',x,y,z,size,size*.65,size,'#629146',id,'arbusto',false)}
 function grass(id,x,z,y=.1,size=.25){return piece(id,'Touceira','cone',x,y,z,size,size*.7,size,'#79a34b',id,'grama',false)}
 function floor(area){return {id:'veg_floor',name:'Piso de ensaio',type:'slab',x:0,y:0,z:0,w:area,h:.1,d:area,rot:0,color:'#8d7759',textures:{},body:'static',terrainBase:true}}
+function single({area=24,height=6,diameter=.8,crown=3,seed=42}={}){assert(finite(area,8,100)&&crown*1.2<=area,'Árvore excede a área');return project('Árvore parametrizada',area,[floor(area),...tree({height,diameter,crown,seed})],'tree')}
 function forest({area=24,rows=4,cols=4,seed=42}={}){
  assert(finite(area,8,100)&&Number.isInteger(rows)&&rows>=1&&rows<=16&&Number.isInteger(cols)&&cols>=1&&cols<=16,'Grade inválida');
  const rand=rng(seed),gap=area/Math.max(rows,cols);assert(gap>=2,'Espaçamento insuficiente');
@@ -47,7 +48,7 @@ function route({area=24,seed=42}={}){
  let p=project('Percurso de troncos progressivos',area,objects,'route');p.vegetationStudy.steps=steps;return p;
 }
 function assess(p,profile){
- let steps=p.vegetationStudy?.steps||[],legs=[],previous={z:steps[0]?.z-2,top:.1,diameter:0};
+ let steps=p.vegetationStudy?.steps||[],legs=[],previous={z:steps[0]?.z-1.8,top:.1,diameter:0};
  for(let s of steps){let rise=s.top-previous.top,gap=Math.max(0,Math.abs(s.z-previous.z)-(previous.diameter+s.diameter)/2),r=profile.diameter/2;
  // Analytic upper bound: horizontal range until descending to the target height. Not a path solver.
  let speedY=Math.sqrt(2*9.8*profile.jump),disc=speedY*speedY-2*9.8*rise,range=disc>=0?profile.speed*(speedY+Math.sqrt(disc))/9.8:0;
@@ -58,5 +59,5 @@ function assess(p,profile){
 }
 function project(name,area,objects,kind){assert(objects.length<=5000,'Limite de peças');return {version:1,name,area,objects,textures:[],assets:[],plan:[],portal:null,terrain:null,vegetationStudy:{version:1,kind}}}
 function groups(p){let m=new Map();for(let o of p.objects)if(o.xodoVegetation){let k=o.type+'|'+o.color+'|'+o.rule.solid;m.set(k,(m.get(k)||0)+1)}return {pieces:p.objects.length,classes:m.size,groups:new Set(p.objects.filter(o=>o.groupId).map(o=>o.groupId)).size}}
-return Object.freeze({tree,shrub,grass,forest,barrier,route,assess,groups,profiles});
+return Object.freeze({single,tree,shrub,grass,forest,barrier,route,assess,groups,profiles});
 })();if(typeof module==='object'&&module.exports)module.exports=api;else root.XodoVegetation=api;})(globalThis);
