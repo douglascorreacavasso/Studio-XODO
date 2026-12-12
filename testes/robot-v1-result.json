@@ -84,5 +84,66 @@
         "reject": 0
       }
     }
+  ],
+  "currentRun": {
+    "terrain": {
+      "passed": 40,
+      "total": 40,
+      "failures": []
+    },
+    "surface-contact": {
+      "passed": 22,
+      "total": 22,
+      "failures": []
+    },
+    "materials": {
+      "passed": 30,
+      "total": 30,
+      "failures": []
+    },
+    "environment": {
+      "passed": 27,
+      "total": 27,
+      "failures": []
+    },
+    "lake-buoyancy": {
+      "passed": 24,
+      "total": 24,
+      "failures": []
+    },
+    "vegetation": {
+      "passed": 30,
+      "total": 30,
+      "failures": []
+    },
+    "mechanics": {
+      "passed": 26,
+      "total": 26,
+      "failures": []
+    },
+    "control": {
+      "passed": 26,
+      "total": 26,
+      "failures": []
+    },
+    "robot": {
+      "passed": 17,
+      "total": 17,
+      "failures": []
+    }
+  },
+  "totalPassed": 242,
+  "notRerun": [
+    "foundation",
+    "project-library",
+    "spatial",
+    "group integration",
+    "historical extras"
+  ],
+  "limitations": [
+    "Sampled analytic path, not continuous collision certification",
+    "Payload torque only, no arm weight/inertia or actuator dynamics",
+    "Logical transfer at arrival, not physical grasp or independent sensor",
+    "UI syntax only; browser, GPU, offline bundle and game not certified"
   ]
 }
