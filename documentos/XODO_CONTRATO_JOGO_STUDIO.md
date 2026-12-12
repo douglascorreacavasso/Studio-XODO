@@ -1,3 +1,15 @@
+## Edição 11 — percepção e contato experimental (12/12/2026)
+Documento Mestre: 263 páginas, com 258 anteriores preservadas por comparação textual e renderização. M001 V05, oito GLB Ed.09, 310 mundos do Studio e 400 cômodos não modificados.
+
+- Barramento proposto de sensores: instante físico, ID, versão corporal, coordenadas locais, unidade, valor, validade e confiança. Separar observação do agente do estado privilegiado do validador.
+- Bancada Python padrão: raio contra caixas 3D com oclusão e alcance; integração semi-implícita de esfera contra um plano estático, restituição, atrito e força; classificador supervisionado de RGB sintético normalizado com recusa de baixa luz e ambiguidade.
+- 20 testes aprovados (9 geometria e sensores, 7 dinâmica simplificada, 4 aprendizagem), incluindo 1.000 raios e 300 observações de avaliação após 9 exemplos. 300/300 corretas nesse conjunto sintético. Cores amostrais vermelho/verde/azul não substituem paleta M001. Erro vertical em queda livre de 0,5 s: 0,024525 m a passo 0,01 s; 0,00613125 m a 0,0025 s.
+- MuJoCo ausente; tentativa de instalação não encontrou distribuição. Não há simulação de corpos rígidos articulados, câmera real, rotação da esfera, colisões entre corpos, treino neural, integração do jogo ou homologação de plataformas.
+- Próxima prioridade: câmera renderizada, solver disponível, colisores e contato, suporte B02 e validação física de percursos M001. Nenhuma moeda por mera previsão do classificador.
+- Referências: [MuJoCo Computation](https://mujoco.readthedocs.io/en/stable/computation/), [Godot RayCast3D](https://docs.godotengine.org/en/stable/classes/class_raycast3d.html), [ShapeCast3D](https://docs.godotengine.org/en/stable/classes/class_shapecast3d.html).
+- Arquivos locais: XODO_Documento_Mestre_Ed11.pdf (SHA-256 fd394a37fd966c21dc28623e1070a31a54019c9029d6d9824c5b7ad02a761f9d), XODO_Bancada_Sensorial_Ed11.py (SHA-256 cea3ea364771da0e57c26cee0416749a36234d961678026b48edc0f308bc9739), log de testes. Atualização documental apenas.
+- EN: simplified 3D ray/plane and synthetic color reference, 20 passing tests, no certified rigid-body simulation or camera vision.
+
 ## Edição 10 — engenharia motora (12/12/2026)
 Documento Mestre: 258 páginas, 252 anteriores preservadas (texto e comparação de renderização em baixa resolução). Sem alterações nos assets do Studio, nos GLB Ed.09 ou na maquete M001 V05.
 
