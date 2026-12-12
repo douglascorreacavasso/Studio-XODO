@@ -1,0 +1,110 @@
+{
+  "version": "1.0.15",
+  "environment": "V8 isolated; actual cognitive and sorting modules",
+  "tests": [
+    {
+      "name": "initial paused no mutation",
+      "ok": true
+    },
+    {
+      "name": "safe route via adjacency",
+      "ok": true
+    },
+    {
+      "name": "hazard excluded",
+      "ok": true
+    },
+    {
+      "name": "urgent hunger takes precedence",
+      "ok": true
+    },
+    {
+      "name": "integrity urgent takes precedence",
+      "ok": true
+    },
+    {
+      "name": "healing consumes one resource and restores health",
+      "ok": true
+    },
+    {
+      "name": "food consumed exactly once",
+      "ok": true
+    },
+    {
+      "name": "rest stays until recovery target",
+      "ok": true
+    },
+    {
+      "name": "no food safe halt",
+      "ok": true
+    },
+    {
+      "name": "no medicine safe halt",
+      "ok": true
+    },
+    {
+      "name": "dead actor cannot act",
+      "ok": true
+    },
+    {
+      "name": "study uses cognitive planner and stops after criterion",
+      "ok": true
+    },
+    {
+      "name": "untrained actor cannot earn",
+      "ok": true
+    },
+    {
+      "name": "egg cannot work or explore trail",
+      "ok": true
+    },
+    {
+      "name": "trained actor earns via prior engine",
+      "ok": true
+    },
+    {
+      "name": "pause freezes action history and stock",
+      "ok": true
+    },
+    {
+      "name": "contradiction not treated as experimental goal",
+      "ok": true
+    },
+    {
+      "name": "memory input not mutated",
+      "ok": true
+    },
+    {
+      "name": "long integrated run with needs and work",
+      "ok": true
+    },
+    {
+      "name": "tampered resource audit rejected",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "ticks": 126,
+      "actions": {
+        "move": 54,
+        "study": 2,
+        "work": 44,
+        "eat": 11,
+        "rest": 15
+      },
+      "credits": 200,
+      "food": 89,
+      "health": 100,
+      "halt": "sem tarefa viável; aguardar orientação",
+      "visited": [
+        "home",
+        "lab",
+        "trail",
+        "work",
+        "kitchen"
+      ],
+      "experiments": 2
+    }
+  ]
+}
