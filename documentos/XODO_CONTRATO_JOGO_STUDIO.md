@@ -1,3 +1,13 @@
+## Edição 12 — câmera e autonomia experimental (12/12/2026)
+Documento Mestre: 269 páginas; 263 anteriores verificadas por texto e renderização. Studio V33, M001 V05, GLB e catálogos preservados.
+
+- Bancada CPU de câmera perspectiva 64 × 64, raios contra caixas orientadas, oclusão por profundidade, exposição, ruído e dominante cromática; classificação a partir de pixels, sem ID do objeto. Paleta aproximada do estoque V05 (vermelho/amarelo/azul).
+- 9 imagens de ensino, 450 quadros de avaliação. Primeira rodada: 49 erros sob dominante forte. Após calibração por referência cinza conhecida, repetição dos mesmos casos: 178 acertos, 272 recusas, zero erros. Não é generalização independente; fundo neutro conhecido é pressuposto da bancada.
+- Controlador de necessidades: fome, fadiga, higiene, curiosidade, confiança; utilidades e vetos, prioridade para fome crítica fora do sono, ações disponíveis, serialização JSON. 16 testes finais aprovados, incluindo 10.000 passos de estado. Confiança ainda não aprende; consumo, repouso e higiene são transições abstratas, não interações físicas.
+- Propostas: câmera do corpo via render target, expressões vinculadas a eventos, áudio e texto opcionais, investigação e hipóteses, acessibilidade. Sem integração com física, jogo, fala, animações ou treino neural. Pagamento continua dependente de coleta real validada.
+- Referências: [Godot Viewports](https://docs.godotengine.org/en/stable/tutorials/rendering/viewports.html), [OpenCV Color spaces](https://opencv.org/color-spaces-in-opencv/), [Colour and illumination](https://pmc.ncbi.nlm.nih.gov/articles/PMC6015817/), [Game AI Pro](https://www.gameaipro.com/).
+- Entregues localmente: Documento Mestre Ed.12 (SHA-256 bc96ad5785e566cb70084fb8fc61afb6f584983129414b8254e70cc78a61b039), bancada Python e logs. EN: synthetic camera and needs controller; 16 isolated tests passed, no runtime certification.
+
 ## Edição 11 — percepção e contato experimental (12/12/2026)
 Documento Mestre: 263 páginas, com 258 anteriores preservadas por comparação textual e renderização. M001 V05, oito GLB Ed.09, 310 mundos do Studio e 400 cômodos não modificados.
 
