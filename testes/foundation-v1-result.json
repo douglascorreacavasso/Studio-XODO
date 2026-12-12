@@ -1,0 +1,131 @@
+{
+  "version": "1.0.1",
+  "environment": "JavaScript V8 isolated; in-memory Storage test double",
+  "fixtures": [
+    {
+      "path": "mundos/v23world2.json",
+      "objects": 16
+    },
+    {
+      "path": "mundos/t00.json",
+      "objects": 282
+    },
+    {
+      "path": "mundos/v31island.json",
+      "objects": 121
+    }
+  ],
+  "results": [
+    {
+      "name": "native round trip + metadata",
+      "ok": true
+    },
+    {
+      "name": "reject duplicate",
+      "ok": true
+    },
+    {
+      "name": "reject version",
+      "ok": true
+    },
+    {
+      "name": "reject area",
+      "ok": true
+    },
+    {
+      "name": "reject negative dimension",
+      "ok": true
+    },
+    {
+      "name": "reject nonfinite",
+      "ok": true
+    },
+    {
+      "name": "reject unknown type",
+      "ok": true
+    },
+    {
+      "name": "reject invalid color",
+      "ok": true
+    },
+    {
+      "name": "reject missing arrays",
+      "ok": true
+    },
+    {
+      "name": "reject nonserializable metadata",
+      "ok": true
+    },
+    {
+      "name": "reject nested infinity",
+      "ok": true
+    },
+    {
+      "name": "empty journal",
+      "ok": true
+    },
+    {
+      "name": "save and recover revision",
+      "ok": true
+    },
+    {
+      "name": "second revision",
+      "ok": true
+    },
+    {
+      "name": "slot quota preserves old",
+      "ok": true
+    },
+    {
+      "name": "head interruption preserves committed revision",
+      "ok": true
+    },
+    {
+      "name": "uncommitted first slot not recovered",
+      "ok": true
+    },
+    {
+      "name": "corrupt active fallback",
+      "ok": true
+    },
+    {
+      "name": "save after fallback preserves good slot",
+      "ok": true
+    },
+    {
+      "name": "both slots corrupt reject",
+      "ok": true
+    },
+    {
+      "name": "corrupt head rejects without overwrite",
+      "ok": true
+    },
+    {
+      "name": "invalid candidate does not replace checkpoint",
+      "ok": true
+    },
+    {
+      "name": "100 sequential snapshots",
+      "ok": true
+    },
+    {
+      "name": "real fixture mundos/v23world2.json",
+      "ok": true
+    },
+    {
+      "name": "real fixture mundos/t00.json",
+      "ok": true
+    },
+    {
+      "name": "real fixture mundos/v31island.json",
+      "ok": true
+    }
+  ],
+  "limitations": [
+    "No real browser/localStorage test",
+    "No whole editor regression",
+    "No V12 migration or game integration",
+    "Manual checkpoint, not automatic saving",
+    "Single writer; no cross-tab atomicity guarantee"
+  ]
+}
