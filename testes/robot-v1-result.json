@@ -1,0 +1,88 @@
+{
+  "version": "1.0.12",
+  "environment": "V8 isolated, existing controller and mechanical queue",
+  "initialIssue": "Pick point at .65 u exceeded elbow flexion, corrected to 1 u; four initial checks failed, not published.",
+  "tests": [
+    {
+      "name": "3D inverse kinematics",
+      "ok": true
+    },
+    {
+      "name": "unreachable target",
+      "ok": true
+    },
+    {
+      "name": "joint limits",
+      "ok": true
+    },
+    {
+      "name": "all three collectors reachable",
+      "ok": true
+    },
+    {
+      "name": "egg has no gripper",
+      "ok": true
+    },
+    {
+      "name": "oversize cube blocked",
+      "ok": true
+    },
+    {
+      "name": "zero friction blocked",
+      "ok": true
+    },
+    {
+      "name": "heavy cube blocked",
+      "ok": true
+    },
+    {
+      "name": "torque limit tested",
+      "ok": true
+    },
+    {
+      "name": "mass from shared material volume",
+      "ok": true
+    },
+    {
+      "name": "path sampled all phases",
+      "ok": true
+    },
+    {
+      "name": "does not move without start",
+      "ok": true
+    },
+    {
+      "name": "pending grip not immediately sorted",
+      "ok": true
+    },
+    {
+      "name": "emergency freezes grip progress and position",
+      "ok": true
+    },
+    {
+      "name": "ungraspable object waits and does not vanish",
+      "ok": true
+    },
+    {
+      "name": "batch transfer through existing control",
+      "ok": true
+    },
+    {
+      "name": "original controller still sorts without robot",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "pieces": 400,
+      "scans": 8019,
+      "stops": 16,
+      "counts": {
+        "red": 121,
+        "green": 145,
+        "blue": 134,
+        "reject": 0
+      }
+    }
+  ]
+}
