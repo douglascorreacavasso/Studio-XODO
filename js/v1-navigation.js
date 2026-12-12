@@ -8,11 +8,11 @@ function create(project,profile,spacing=.5,radius=2,options={}){
  assert(Number.isFinite(spacing)&&spacing>=.25&&spacing<=10&&Number.isFinite(radius)&&radius>=spacing&&radius<=20,'Grade ou raio inválido');
  if(options.advanced)assert(Number.isFinite(options.fov??360)&&(options.fov??360)>=30&&(options.fov??360)<=360,'Campo visual inválido');
  const n=Math.min(160,Math.ceil(project.area/spacing));assert(options.advanced||n*n*Math.max(1,project.objects.length)<=180000,'Grade excede orçamento; aumente espaçamento');
- assert(!project.objects.some(o=>R.motion(o)||o.motionCycle||['conveyor','push','socket'].includes(o.rule?.action)),'Máquinas e objetos móveis ainda não homologados');
- let runtime=R.create(project,profile),p=runtime.profile,objects=runtime.objects;
+ let runtime=R.create(project,profile,null,options.context??{}),p=runtime.profile,objects=runtime.objects;
+ assert(!objects.some(o=>R.motion(o)||o.motionCycle||['conveyor','push','socket'].includes(o.rule?.action)),'Máquinas e objetos móveis ainda não homologados');
  assert(runtime.spawnFound,'Sem nascimento válido');
  let ix=options.advanced?V.index(objects):null,query=ix?((x,z)=>ix.column(x,z,p.diameter/2)):null;
- let graph=R.explore({...project,objects},p,spacing,query),hazards=objects.filter(o=>['water','damage','creature'].includes(o.rule?.action)||o.xodoWater);
+ let graph=R.explore({...project,objects},p,spacing,query,runtime.context),hazards=objects.filter(o=>['water','damage','creature'].includes(o.rule?.action)||o.xodoWater);
  function safe(a){
   if(Math.abs(a.x)+p.diameter/2>project.area/2+eps||Math.abs(a.z)+p.diameter/2>project.area/2+eps)return false;
   let near=query?query(a.x,a.z):objects,sup=R.support(near,a.x,a.z,a.y+eps,p.diameter/2);

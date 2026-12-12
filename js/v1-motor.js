@@ -29,11 +29,11 @@ function replay(s,commands,target,end,budget){
  let a=q.actor,ok=a.ground===target.id&&!!footprint(q,target.id,a.x,a.z)&&Math.hypot(a.x-target.x-end[0],a.z-target.z-end[2])<.0001&&Math.abs(a.y-target.y-end[1])<.0001;
  return {ok,ticks,reason:ok?'ok':'destino lembrado divergente',end:{...a}}
 }
-function create(project,profile,learned=memory()){validateMemory(learned);
+function create(project,profile,learned=memory(),context={}){validateMemory(learned);
  assert(project&&Number.isFinite(project.area)&&project.area>=2&&project.area<=1000&&Array.isArray(project.objects)&&project.objects.length<=300,'Ensaio motor: até 300 peças');
  assert(profile&&[profile.speed,profile.diameter,profile.height,profile.step,profile.jump].every(Number.isFinite)&&profile.speed>0&&profile.diameter>0&&profile.height>0&&profile.step>=0&&profile.jump>=0,'Anatomia inválida');
- assert(!project.objects.some(o=>R.motion(o)||o.motionCycle||['move','conveyor','push','socket'].includes(o.rule?.action)),'Ensaio motor apenas estático');
- let runtime=R.create(project,profile);assert(runtime.spawnFound,'Nascimento indisponível');return {version:1,runtime,history:[],ticks:0,attemptTicks:0,memory:cp(learned)};
+ let runtime=R.create(project,profile,null,context);
+ assert(!runtime.objects.some(o=>R.motion(o)||o.motionCycle||['move','conveyor','push','socket'].includes(o.rule?.action)),'Ensaio motor apenas estático');assert(runtime.spawnFound,'Nascimento indisponível');return {version:1,runtime,history:[],ticks:0,attemptTicks:0,memory:cp(learned)};
 }
 function footprint(s,id,x,z){
  let o=s.objects.find(o=>o.id===id);if(!o||R.nonsolid(o)||R.surface(o,x,z,s.profile.diameter/2)===null)return null;

@@ -41,16 +41,7 @@ function audit(project){
  }
  return {errors,warnings};
 }
-function available(o,context={}){
- if(!obj(o)||!obj(context))throw Error('Invalid availability arguments');
- const level=context.level??0,capabilities=context.capabilities??[];
- if(!nat(level)||!Array.isArray(capabilities)||!capabilities.every(c=>typeof c==='string'))throw Error('Invalid availability context');
- if(o.terrainBase===true)return true;
- if(o.availability!=null&&!obj(o.availability))return false;
- const a=o.availability||{};
- return (!has(a,'minLevel')||nat(a.minLevel)&&level>=a.minLevel)&&
- (!has(a,'capability')||a.capability===''||a.capability===null||caps.has(a.capability)&&capabilities.includes(a.capability));
-}
+function available(o,context={}){return R.available(o,context)}
 function preview(project){
  const diagnostics=audit(project);
  if(diagnostics.errors.length)throw Error('Invalid project: '+diagnostics.errors.map(e=>e.path+': '+e.code).join('; '));

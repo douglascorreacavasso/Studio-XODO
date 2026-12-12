@@ -1,0 +1,272 @@
+{
+  "version": "1.0.23",
+  "base": "59cc1633a2ec4b45a45bffd10358634f69c16dcd",
+  "environment": "isolated V8, actual modified runtime/navigation/motor and existing perception/spatial/geometry; UI syntax only",
+  "total": 54,
+  "passed": 54,
+  "results": [
+    {
+      "name": "default headless gates blocked",
+      "ok": true
+    },
+    {
+      "name": "both requirements unlock",
+      "ok": true
+    },
+    {
+      "name": "only level blocked",
+      "ok": true
+    },
+    {
+      "name": "only anatomy blocked",
+      "ok": true
+    },
+    {
+      "name": "unknown capability blocked",
+      "ok": true
+    },
+    {
+      "name": "invalid context rejected",
+      "ok": true
+    },
+    {
+      "name": "fractional gate blocked",
+      "ok": true
+    },
+    {
+      "name": "malformed gate blocked",
+      "ok": true
+    },
+    {
+      "name": "terrain exception preserved",
+      "ok": true
+    },
+    {
+      "name": "legacy legs inferred",
+      "ok": true
+    },
+    {
+      "name": "snapshot context independent",
+      "ok": true
+    },
+    {
+      "name": "source untouched and author sees all",
+      "ok": true
+    },
+    {
+      "name": "hidden hazard and coin do nothing",
+      "ok": true
+    },
+    {
+      "name": "unlocked hazard and coin work",
+      "ok": true
+    },
+    {
+      "name": "hidden wall no collider",
+      "ok": true
+    },
+    {
+      "name": "visible wall collides",
+      "ok": true
+    },
+    {
+      "name": "hidden moving machinery absent",
+      "ok": true
+    },
+    {
+      "name": "hidden support unavailable",
+      "ok": true
+    },
+    {
+      "name": "hidden lamp absent from render input",
+      "ok": true
+    },
+    {
+      "name": "direct graph filters hidden wall",
+      "ok": true
+    },
+    {
+      "name": "query cannot reinsert hidden wall",
+      "ok": true
+    },
+    {
+      "name": "unlocked graph differs",
+      "ok": true
+    },
+    {
+      "name": "navigation ignores hidden moving machinery",
+      "ok": true
+    },
+    {
+      "name": "navigation rejects visible moving machinery",
+      "ok": true
+    },
+    {
+      "name": "motor ignores hidden machinery",
+      "ok": true
+    },
+    {
+      "name": "motor rejects visible machinery",
+      "ok": true
+    },
+    {
+      "name": "advanced perception memory excludes locked",
+      "ok": true
+    },
+    {
+      "name": "advanced perception sees unlocked",
+      "ok": true
+    },
+    {
+      "name": "perception occlusion excludes hidden wall in scene snapshot",
+      "ok": true
+    }
+  ],
+  "regressions": [
+    {
+      "suite": "testes/navigation-v1.test.cjs",
+      "tests": [
+        {
+          "name": "native scene snapshot unmodified",
+          "ok": true
+        },
+        {
+          "name": "unknown destinations refused",
+          "ok": true
+        },
+        {
+          "name": "initial knowledge local",
+          "ok": true
+        },
+        {
+          "name": "exploration grows memory",
+          "ok": true
+        },
+        {
+          "name": "actual runtime detour around wall",
+          "ok": true
+        },
+        {
+          "name": "complete separating wall unreachable",
+          "ok": true
+        },
+        {
+          "name": "hazard strip excluded",
+          "ok": true
+        },
+        {
+          "name": "anatomy affects narrow corridor",
+          "ok": true
+        },
+        {
+          "name": "moving scene rejected",
+          "ok": true
+        },
+        {
+          "name": "budget rejected",
+          "ok": true
+        },
+        {
+          "name": "report serializable without live maps",
+          "ok": true
+        },
+        {
+          "name": "export retains known node positions only",
+          "ok": true
+        },
+        {
+          "name": "known graph routes adjacent",
+          "ok": true
+        }
+      ],
+      "metrics": [
+        {
+          "nodes": 456,
+          "known": 456,
+          "visited": 456,
+          "distance": 251.5000000000276,
+          "ticks": 9557,
+          "health": 100,
+          "final": {
+            "x": 3.75,
+            "y": 0.1,
+            "z": 0.25
+          },
+          "lastRouteDistance": 14.500000000002473,
+          "routeNodes": 30
+        }
+      ]
+    },
+    {
+      "suite": "testes/perception-v1.test.cjs",
+      "tests": [
+        {
+          "name": "ray detects box",
+          "ok": true
+        },
+        {
+          "name": "ray misses box",
+          "ok": true
+        },
+        {
+          "name": "solid occlusion",
+          "ok": true
+        },
+        {
+          "name": "unblocked line",
+          "ok": true
+        },
+        {
+          "name": "field forward and rear",
+          "ok": true
+        },
+        {
+          "name": "sensor excludes occluded object",
+          "ok": true
+        },
+        {
+          "name": "indexed graph exact equivalence",
+          "ok": true
+        },
+        {
+          "name": "advanced memory remembers seen objects",
+          "ok": true
+        },
+        {
+          "name": "occluded nodes remain unknown",
+          "ok": true
+        },
+        {
+          "name": "advanced detour around occlusion",
+          "ok": true
+        },
+        {
+          "name": "narrow field changes discovery on turn",
+          "ok": true
+        },
+        {
+          "name": "5000-piece static scene indexed analysis",
+          "ok": true
+        }
+      ],
+      "metrics": [
+        {
+          "pieces": 5000,
+          "nodes": 1600,
+          "queries": 70505,
+          "candidates": 112551,
+          "linearEquivalent": 352525000,
+          "ticks": 413,
+          "visited": 6
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Availability fixed at scene creation; no dynamic unlock in active simulation",
+    "Rendering/shadows only verified via shared input, not browser pixels",
+    "No audio engine or standalone game integration tested",
+    "Checkpoint hidden-ID rejection only syntax checked",
+    "No full historical suite or installer certification"
+  ]
+}
