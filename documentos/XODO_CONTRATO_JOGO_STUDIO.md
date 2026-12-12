@@ -1,3 +1,13 @@
+## Edição 20 — braços e coleta assistida (12/12/2026)
+Documento Mestre: 293 páginas; as 291 anteriores preservadas por comparação textual e raster de baixa resolução.
+
+- Modo opcional integrado ao protótipo Ed.19: dois segmentos rígidos em plano normalizado, cinemática inversa analítica, aproximação, fechamento da garra, transporte da peça pela ponta, soltura e retorno. Rodada de 2,3 s. Modo clássico, fila, cooperação, estoque e saves preservados; chave Ed.20 com fallback Ed.19.
+- Confirmação geométrica de centro dentro da zona do coletor ou rejeito, antes da liquidação. O sensor e a peça são calculados pelo mesmo modelo ideal, não sensores independentes nem física de contato. Nenhuma aprendizagem motora nova; a segunda esteira continua usando votos anteriores.
+- 36 novos testes aprovados (18 por resolução, 4.040 amostras determinísticas por resolução). Regressões: 46 navegação, 42 vida/trabalho, 38 filas e 25 transporte clássico. Total de 187 verificações aprovadas; três verificações móveis de transporte não concluídas devido ao limite de execução. Chromium Linux, armazenamento simulado; WebGL indisponível. Sem homologação integral.
+- Referências: [Modern Robotics — IK](https://modernrobotics.northwestern.edu/nu-gm-book-resource/inverse-kinematics-of-open-chains/), [Godot Area3D](https://docs.godotengine.org/en/stable/classes/class_area3d.html). Próxima etapa: manipulador espacial e sensores de contato independentes.
+- Arquivos locais: HTML SHA-256 e7b5341887c8afe86f79382ae4838bdcca1124af19d65b4fa1e7e09c36ba6254; PDF SHA-256 40866db71bfffe3fe9bc2890d73e6e6a07e745498a3929a12616e40736a2e795; ZIP SHA-256 06987827494b1047cad94ad38fab43fcd4f0713834eeb47daf2391831deacd79. Atualização documental apenas, sem alteração de assets do Studio.
+- EN: optional planar articulated arms and geometric delivery check, 187 passing checks and three unfinished mobile regression checks. No independent physical sensor or certified 3D runtime.
+
 ## Edição 19 — abastecimento e filas cadenciadas (12/12/2026)
 Documento Mestre: 291 páginas; 289 anteriores preservadas por comparação textual e raster de baixa resolução. Studio V33, maquete Ed.17 e biblioteca corporal preservados.
 
