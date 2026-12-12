@@ -1,3 +1,13 @@
+## Edição 29 — oficina e fabricação (12/12/2026)
+Documento Mestre: 311 páginas; 309 anteriores preservadas por atualização incremental, prefixo original e comparação textual.
+
+- Catálogo fonte: 120 materiais de construção, 168 ferramentas e 72 minérios; 24, 14 e zero registros respectivamente elegíveis no nível zero com fonte loja. Cinco IDs reais integrados com preços originais: construcao_0061 (14), construcao_0071 (12), construcao_0091 (8), ferramentas_0013 (15, durabilidade 233), ferramentas_0097 (14, durabilidade 77). Durabilidade interpretada experimentalmente como usos restantes.
+- Duas receitas novas do jogo: suporte de oficina (1 cano + 1 viga, 4 energia), suporte pintado (mesmos insumos + 1 tinta, 6 energia). Exigem oficina visitada e bancada funcional, consomem um uso da chave inglesa e aumentam a fome em 2. Produtos entram no inventário da ala com IDs próprios e base 1 × 0,5 u; posicionamento, rotação e armazenamento usam mecanismos existentes. Bloqueada compra direta gratuita.
+- Inspeção única por produto usando lupa e 1 energia. Qualidade teórica min(100, 60 + 5 × produções anteriores da mesma receita), sem aprendizado neural ou medição física. Registro de eventos workshop29 reconstrói estoque, gastos, ferramentas e produtos; valida correspondência dos IDs ao inventário e conservação do saldo. Schema 2, fallback Ed.28, limite de importação 1 MB.
+- 78 novos testes (39 por resolução), 108 regressões domésticas (54 por resolução): 186/186 aprovados em Chromium Linux. Armazenamento simulado e saldo inicial preparado por fixture. Demais bancadas não repetidas. Sem venda, fabricação geométrica, desgaste da bancada causado pela fabricação, física de contato, persistência nativa ou certificação de plataformas.
+- Entregas locais: HTML SHA-256 6b52f7b3d11dfc52a0618bb836692bafeb2d055b6b13e2fb5d0e9919b163a3d1; PDF SHA-256 2387d1105c3e75a364510916567f2108004de2f82e049ce7530568d44c6d966a; ZIP SHA-256 342d63c1f042724a97856473d4cf9afdf5f295bb1c67e0954930e6ce9f70beab. Atualização do Studio apenas documental; código do jogo permanece separado.
+- EN: experimental workshop with five source catalog items, two crafting recipes, tool wear, inspection, conserved inventory and wallet, 186 passing checks. No certified 3D runtime or final release.
+
 ## Edição 28 — alimentação, cozinha e higiene (12/12/2026)
 Documento Mestre: 309 páginas; 307 anteriores preservadas por atualização incremental, prefixo original e texto idênticos.
 
