@@ -17,6 +17,7 @@ check('missing motor output rejected',()=>throws(()=>A.create(graph)));
 check('constant and missing input default',()=>{let v=A.evaluate(A.compile(g([{id:'p',type:'constant',in:[],value:true},n('a','input')]))).values;return v.p&&!v.a});
 check('timer exact delay and reset',()=>{let o=A.compile(g([n('a','input'),n('t','timer',['a'],3)])),m={},r;for(let i=0;i<3;i++){r=A.evaluate(o,{a:true},m);m=r.memory;if(r.values.t!==(i===2))return false}return !A.evaluate(o,{a:false},m).values.t});
 check('counter rising edges not level and reset',()=>{let o=A.compile(g([n('a','input'),n('r','input'),n('c','counter',['a','r'],2)])),m={},r;for(let [a,reset,want] of [[true,false,false],[true,false,false],[false,false,false],[true,false,true],[true,true,false],[true,false,false]]){r=A.evaluate(o,{a,r:reset},m);m=r.memory;if(r.values.c!==want)return false}return true});
+check('new controller motor off',()=>A.create().machine.paused===true);
 check('no automatic start',()=>{let s=A.create();A.scan(s,run);return s.machine.tick===0&&!s.armed});
 check('explicit start enables machine',()=>{let s=A.create();A.scan(s,{...run,start:true});return s.machine.tick===1&&s.armed});
 check('emergency freezes positions and settlement',()=>{let s=A.create();A.scan(s,{...run,start:true});let t=s.machine.tick,raw=JSON.stringify(s.machine.lanes);for(let i=0;i<120;i++)A.scan(s,{...run,emergency:i===0});return s.emergency&&s.machine.tick===t&&raw===JSON.stringify(s.machine.lanes)});
