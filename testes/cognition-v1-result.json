@@ -1,0 +1,149 @@
+{
+  "version": "1.0.14",
+  "environment": "V8 isolated, actual learning and materials modules",
+  "tests": [
+    {
+      "name": "empty study has no conclusion",
+      "ok": true
+    },
+    {
+      "name": "planner selects most discriminative scale",
+      "ok": true
+    },
+    {
+      "name": "single experiment only provisional",
+      "ok": true
+    },
+    {
+      "name": "planner chooses novel material",
+      "ok": true
+    },
+    {
+      "name": "cross context supports cubic model",
+      "ok": true
+    },
+    {
+      "name": "stop once evidence criterion met",
+      "ok": true
+    },
+    {
+      "name": "transfer to unobserved material",
+      "ok": true
+    },
+    {
+      "name": "transfer out of domain rejected",
+      "ok": true
+    },
+    {
+      "name": "repeat evidence idempotent",
+      "ok": true
+    },
+    {
+      "name": "conflicting duplicate not overwritten",
+      "ok": true
+    },
+    {
+      "name": "model provenance verified",
+      "ok": true
+    },
+    {
+      "name": "contradiction suspends transfer",
+      "ok": true
+    },
+    {
+      "name": "manual evidence separated from model",
+      "ok": true
+    },
+    {
+      "name": "attention bounded and long-term intact",
+      "ok": true
+    },
+    {
+      "name": "serialized memory roundtrip",
+      "ok": true
+    },
+    {
+      "name": "knowledge import does not mutate original",
+      "ok": true
+    },
+    {
+      "name": "semantic abstention until demonstrated",
+      "ok": true
+    },
+    {
+      "name": "semantic and procedural provenance",
+      "ok": true
+    },
+    {
+      "name": "all nine model ratios follow cubic",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "modelCases": 9,
+      "maxError": 7.105427357601002e-15
+    },
+    {
+      "chosen": [
+        {
+          "version": 1,
+          "id": "steel_1.5",
+          "material": "steel",
+          "diameter": 1.5,
+          "source": "model",
+          "ratio": 27
+        },
+        {
+          "version": 1,
+          "id": "stone_0.75",
+          "material": "stone",
+          "diameter": 0.75,
+          "source": "model",
+          "ratio": 3.375000000000001
+        }
+      ],
+      "conclusion": {
+        "status": "supported",
+        "candidates": [
+          {
+            "exponent": 1,
+            "supports": [],
+            "failures": [
+              "steel_1.5",
+              "stone_0.75"
+            ]
+          },
+          {
+            "exponent": 2,
+            "supports": [],
+            "failures": [
+              "steel_1.5",
+              "stone_0.75"
+            ]
+          },
+          {
+            "exponent": 3,
+            "supports": [
+              "steel_1.5",
+              "stone_0.75"
+            ],
+            "failures": []
+          }
+        ],
+        "exponent": 3,
+        "contexts": [
+          "steel",
+          "stone"
+        ],
+        "sourceKinds": [
+          "model"
+        ]
+      },
+      "attention": [
+        "steel_1.5",
+        "stone_0.75"
+      ]
+    }
+  ]
+}
