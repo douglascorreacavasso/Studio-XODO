@@ -1,0 +1,72 @@
+{
+  "version": "1.0.16",
+  "environment": "V8 isolated, actual native runtime",
+  "initialIssue": "Budget test used only two objects; capped grid was within budget. Corrected fixture to nine objects.",
+  "tests": [
+    {
+      "name": "native scene snapshot unmodified",
+      "ok": true
+    },
+    {
+      "name": "unknown destinations refused",
+      "ok": true
+    },
+    {
+      "name": "initial knowledge local",
+      "ok": true
+    },
+    {
+      "name": "exploration grows memory",
+      "ok": true
+    },
+    {
+      "name": "actual runtime detour around wall",
+      "ok": true
+    },
+    {
+      "name": "complete separating wall unreachable",
+      "ok": true
+    },
+    {
+      "name": "hazard strip excluded",
+      "ok": true
+    },
+    {
+      "name": "anatomy affects narrow corridor",
+      "ok": true
+    },
+    {
+      "name": "moving scene rejected",
+      "ok": true
+    },
+    {
+      "name": "budget rejected",
+      "ok": true
+    },
+    {
+      "name": "report serializable without live maps",
+      "ok": true
+    },
+    {
+      "name": "known graph routes adjacent",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "nodes": 456,
+      "known": 456,
+      "visited": 456,
+      "distance": 235.50000000002487,
+      "ticks": 8949,
+      "health": 100,
+      "final": {
+        "x": 3.75,
+        "y": 0.1,
+        "z": 0.25
+      },
+      "lastRouteDistance": 8.000000000001364,
+      "routeNodes": 17
+    }
+  ]
+}
