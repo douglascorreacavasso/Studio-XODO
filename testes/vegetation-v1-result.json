@@ -1,0 +1,157 @@
+{
+  "version": "1.0.9",
+  "environment": "V8 isolated, actual Studio runtime",
+  "tests": [
+    {
+      "name": "deterministic forest",
+      "ok": true
+    },
+    {
+      "name": "seed changes forest",
+      "ok": true
+    },
+    {
+      "name": "invalid seed rejected",
+      "ok": true
+    },
+    {
+      "name": "overdense grid rejected",
+      "ok": true
+    },
+    {
+      "name": "tree anatomy roles",
+      "ok": true
+    },
+    {
+      "name": "tree trunk solid only",
+      "ok": true
+    },
+    {
+      "name": "shrub and grass decorative",
+      "ok": true
+    },
+    {
+      "name": "unique IDs Floresta procedural",
+      "ok": true
+    },
+    {
+      "name": "native serialization Floresta procedural",
+      "ok": true
+    },
+    {
+      "name": "within scene horizontal bounds Floresta procedural",
+      "ok": true
+    },
+    {
+      "name": "unique IDs Barreira de troncos",
+      "ok": true
+    },
+    {
+      "name": "native serialization Barreira de troncos",
+      "ok": true
+    },
+    {
+      "name": "within scene horizontal bounds Barreira de troncos",
+      "ok": true
+    },
+    {
+      "name": "unique IDs Percurso de troncos progressivos",
+      "ok": true
+    },
+    {
+      "name": "native serialization Percurso de troncos progressivos",
+      "ok": true
+    },
+    {
+      "name": "within scene horizontal bounds Percurso de troncos progressivos",
+      "ok": true
+    },
+    {
+      "name": "barrier tangent trunks",
+      "ok": true
+    },
+    {
+      "name": "barrier blocks sampled corridor for all profiles",
+      "ok": true
+    },
+    {
+      "name": "runtime movement cannot cross center of barrier",
+      "ok": true
+    },
+    {
+      "name": "progressive top heights",
+      "ok": true
+    },
+    {
+      "name": "treasure on broad final trunk",
+      "ok": true
+    },
+    {
+      "name": "actual top support for every profile",
+      "ok": true
+    },
+    {
+      "name": "early and advanced analytic progression differs",
+      "ok": true
+    },
+    {
+      "name": "export vegetation metadata",
+      "ok": true
+    },
+    {
+      "name": "large forest stays within object cap",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "barrierSamples": 1855
+    },
+    {
+      "routeAssessment": [
+        {
+          "profile": "ovo",
+          "firstBlocked": "step_0",
+          "allPossible": false
+        },
+        {
+          "profile": "base",
+          "firstBlocked": "step_0",
+          "allPossible": false
+        },
+        {
+          "profile": "pernas",
+          "firstBlocked": "step_5",
+          "allPossible": false
+        },
+        {
+          "profile": "avancado",
+          "firstBlocked": null,
+          "allPossible": true
+        }
+      ]
+    },
+    {
+      "forest": {
+        "pieces": 225,
+        "classes": 9,
+        "groups": 48
+      },
+      "large": {
+        "pieces": 3585,
+        "classes": 9,
+        "groups": 768
+      },
+      "barrier": {
+        "pieces": 25,
+        "classes": 2,
+        "groups": 12
+      },
+      "route": {
+        "pieces": 8,
+        "classes": 2,
+        "groups": 6
+      }
+    }
+  ]
+}
