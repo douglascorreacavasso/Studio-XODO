@@ -1,3 +1,13 @@
+## Edição 17 — conectividade da ponte M001 (12/12/2026)
+Documento Mestre: 287 páginas; 285 anteriores preservadas por comparação textual e raster de baixa resolução.
+
+- Falha Ed.16: lacunas de aproximação e cotas alternadas das tábuas. Ensaio com duas rampas apenas ainda excedeu o limite de 0,35 u no eixo central (0,49 → 1,00 u). Correção experimental: duas rampas de 2 × 4,5 u e uma faixa curva de madeira de 0,15 u de espessura e coroa de 2,82 u. Mantidos 1.925 nós originais, erro máximo de vértices transformados zero após reimportação. V05 original intacta. Aprovação artística da faixa nova pendente.
+- Grade: 35.185 células alcançáveis (antes 34.037); 1.100 de 1.300 células originais do tabuleiro alcançáveis (antes zero). Travessia direta de 65 passos em cada sentido, maior desnível central 0,15 u; rota de 131 passos à estação preservada. Água sem apoio e baú B01 bloqueados. Não é simulação de contato contínuo.
+- Protótipo incremental Ed.17: destinos margem sul, margem norte e topo; vistas estáticas V05 identificadas como anteriores. Chave de save distinta com fallback Ed.16. Chromium Linux: 46 verificações de exploração e 42 de regressão aprovadas (88 no total); execução de cada transição de rota sem temporizador. WebGL indisponível; armazenamento simulado. As 200 células restantes do tabuleiro não são alcançáveis nesta grade. Não há homologação de marcha física, braços, coleta física ou plataformas.
+- Próxima prioridade: deslocamento das peças e confirmação de chegada ao coletor, antes da integração do braço. Não remover funções anteriores.
+- Entregas locais: Documento Mestre Ed.17 SHA-256 dea3a4710d3651130f269b60c8abab8bbf60c994f992f18d5d4cb263119b871a; GLB Ed.17 SHA-256 5a6fc744bef1dea42f3c915013e9590604d1640dcaec3fc98604ad814e271a43; HTML SHA-256 7c19909b5fc777a6277e3c29577d651fe0a52315b8049345a2e38e41520000a5; ZIP SHA-256 77ff833fc5adf10826b009fa3da2226b1acd66436173f1caf4e4dc6c6541f74a. Publicação no Studio limitada ao contrato documental.
+- EN: bridge approach ramps and continuous curved tread; all original mesh nodes retained, 65 grid steps each way, 88 passing checks. No WebGL or physical locomotion certification.
+
 ## Edição 16 — exploração e auditoria geométrica do M001 (12/12/2026)
 Documento Mestre: 285 páginas; as 282 anteriores são idênticas em texto e raster de baixa resolução. Studio V33, GLB M001 V05, biblioteca corporal e catálogos anteriores preservados.
 
