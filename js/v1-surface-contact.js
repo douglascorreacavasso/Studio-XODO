@@ -12,9 +12,9 @@ function bridge({width=2,length=12,rise=1.2,end=.3,thickness=.18,n=32}={},id='br
  return {id,name:'Ponte arqueada experimental',type:'mesh',x:0,y:0,z:0,w:width,h,d:length,rot:0,color,textures:{},body:'static',mass:1,friction:.5,durability:100,mesh:{v,f},rule:{solid:true},xodoSurface:{version:1,kind:'bridge',params:{width,length,rise,end,thickness,n}}};
 }
 function enable(o){T.validate(o?.xodoTerrainDraft?.heightfield);let q={...o,rule:{...o.rule,solid:true},xodoSurface:{version:1,kind:'terrain'},xodoTerrainDraft:{...o.xodoTerrainDraft,collision:'experimental-heightfield'}};assert(!!compiled(q),'Malha diverge do mapa de alturas');return q}
-function compiled(o){
+function compiled(o,fresh=false){
  if(!o||o.type!=='mesh'||o.xodoSurface?.version!==1||o.rule?.solid!==true)return null;
- let k=cache.get(o);if(k&&k.mesh===o.mesh&&k.meta===o.xodoSurface&&k.draft===o.xodoTerrainDraft)return k.value;
+ let k=cache.get(o);if(!fresh&&k&&k.mesh===o.mesh&&k.meta===o.xodoSurface&&k.draft===o.xodoTerrainDraft)return k.value;
  let value=null;
  try{let kind=o.xodoSurface.kind,expected,n;
  if(kind==='terrain'){let t=T.validate(o.xodoTerrainDraft.heightfield);expected=T.mesh(t);n=t.n}
