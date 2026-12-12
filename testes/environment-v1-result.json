@@ -1,0 +1,123 @@
+{
+  "version": "1.0.7",
+  "environment": "V8 isolated with actual runtime update",
+  "tests": [
+    {
+      "name": "valid water draft",
+      "ok": true
+    },
+    {
+      "name": "negative depth rejected",
+      "ok": true
+    },
+    {
+      "name": "invalid current rejected",
+      "ok": true
+    },
+    {
+      "name": "half immersion",
+      "ok": true
+    },
+    {
+      "name": "above water no drag",
+      "ok": true
+    },
+    {
+      "name": "below water no immersion",
+      "ok": true
+    },
+    {
+      "name": "outside water no immersion",
+      "ok": true
+    },
+    {
+      "name": "rotated water current",
+      "ok": true
+    },
+    {
+      "name": "legacy water untouched",
+      "ok": true
+    },
+    {
+      "name": "drag and current",
+      "ok": true
+    },
+    {
+      "name": "overlap does not double flow",
+      "ok": true
+    },
+    {
+      "name": "water project native persistence",
+      "ok": true
+    },
+    {
+      "name": "water metadata exported",
+      "ok": true
+    },
+    {
+      "name": "actual runtime current moves actor",
+      "ok": true
+    },
+    {
+      "name": "initial layer volume",
+      "ok": true
+    },
+    {
+      "name": "footprint removes depth locally",
+      "ok": true
+    },
+    {
+      "name": "footprint conserves volume",
+      "ok": true
+    },
+    {
+      "name": "source layer immutable",
+      "ok": true
+    },
+    {
+      "name": "saturated layer no volume lost",
+      "ok": true
+    },
+    {
+      "name": "out of bounds footprint unchanged",
+      "ok": true
+    },
+    {
+      "name": "invalid layer rejected",
+      "ok": true
+    },
+    {
+      "name": "relaxation conserves volume",
+      "ok": true
+    },
+    {
+      "name": "relaxation lowers peak",
+      "ok": true
+    },
+    {
+      "name": "sand mesh native serialization",
+      "ok": true
+    },
+    {
+      "name": "sand export keeps grid and mesh",
+      "ok": true
+    },
+    {
+      "name": "1000 surface operations conserve volume",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "currentDisplacement": 1.0000000000000013,
+      "legacyDisplacement": 0
+    },
+    {
+      "operations": 1000,
+      "relaxations": 100,
+      "maxVolumeError": 9.947598300641403e-14,
+      "initialVolume": 20.000000000000075,
+      "finalVolume": 19.999999999999986
+    }
+  ]
+}
