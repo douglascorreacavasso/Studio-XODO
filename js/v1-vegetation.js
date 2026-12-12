@@ -52,7 +52,7 @@ function assess(p,profile){
  for(let s of steps){let rise=s.top-previous.top,gap=Math.max(0,Math.abs(s.z-previous.z)-(previous.diameter+s.diameter)/2),r=profile.diameter/2;
  // Analytic upper bound: horizontal range until descending to the target height. Not a path solver.
  let speedY=Math.sqrt(2*9.8*profile.jump),disc=speedY*speedY-2*9.8*rise,range=disc>=0?profile.speed*(speedY+Math.sqrt(disc))/9.8:0;
- let fits=s.diameter>=profile.diameter,possible=fits&&(rise<=profile.step&&gap<=1e-8||profile.jump>0&&disc>=0&&range>=gap+r);
+ let fits=s.diameter>=profile.diameter,possible=fits&&(rise<=profile.step&&gap<=1e-8||profile.jump>0&&disc>=0&&range>=(previous.diameter===0?2*r+.13:gap+2*r+.13));
  legs.push({id:s.id,rise,gap,range,possible});previous=s;
  }
  return {profile:profile.id,legs,allPossible:legs.length>0&&legs.every(l=>l.possible),firstBlocked:legs.find(l=>!l.possible)?.id??null};
