@@ -1,3 +1,14 @@
+## Edição 23 — investigação científica e caderno de evidências (12/12/2026)
+Documento Mestre: 299 páginas, 297 anteriores preservadas por comparação textual e raster de baixa resolução.
+
+- Laboratório Ed.22 ampliado com quatro hipóteses predefinidas, oito pares de comparação e 14 configurações únicas. Seleção prioriza completar pares iniciados; ensaio unitário ou lote síncrono de até seis, solicitado pelo jogador. Respeita disponibilidade, energia, fome e ausência de transporte/fluxo ativo. Nenhuma renda.
+- Caderno persistente science23 v1: até quatro observações por configuração, parâmetros, resultado, tempo aplicável, origem manual ou autônoma. Classificação por evidências: a investigar, provisória/inconclusiva, sustentada no modelo, contrariada, em disputa. Exportação TXT e fallback de save Ed.22. Não reconstrói observações antigas ausentes. Hipóteses não são geradas livremente; execução não é contínua nem em segundo plano.
+- H01: inclinação e tempo; H02: diferença de resultado de elevação sob comando idêntico (não isola torque/preensão); H03: tempo ideal de rolamento em esferas diferentes; H04: verificação da regra de aderência. Oito pares sustentados na bancada analítica, não em medições independentes.
+- Chromium Linux: 38 novos testes (19 por resolução), 258 regressões (32 ciência Ed.22, 36 espacial, 36 planar, 46 navegação, 42 vida, 38 filas, 28 transporte). Total 296 verificações aprovadas; script de vida inicialmente falhou por chave fixa Ed.22, corrigido para KEY e repetido 42/42. Redação H02 refinada e 38 novos testes repetidos. localStorage simulado, sem homologação WebGL, dinâmica física, persistência nativa ou dispositivos reais.
+- Referência: [King et al., Nature 427, 247–252 (2004)](https://pubmed.ncbi.nlm.nih.gov/14724639/). Próximos passos: medições reais de cena, proveniência, repetição/incerteza, validação contextual entre mundos, efeitos audiovisuais.
+- Entregas locais: HTML SHA-256 f0e879fcc155e700e7530f29bdcd6420db1c6abb43866374e26317909f253b51; PDF SHA-256 485044bb46389e887a52c3e316a1e8e6bb4e27064f998ca8ef1db089a60864e8; ZIP SHA-256 63856c36cdd151a707ad20ae78a25f078d4b177cd1307d597e0f000a19d6468b. Atualização documental no Studio; maquete, modelos e catálogo não alterados.
+- EN: controlled analytical investigation with four predefined hypotheses, 14 configurations, evidence notebook, contradiction handling and export. 296 passing checks. No certified physical measurements, autonomous continuous research or final release.
+
 ## Edição 22 — massa, preensão, rolamento e liquidação individual (12/12/2026)
 Documento Mestre: 297 páginas; 295 anteriores preservadas por comparação textual e raster de baixa resolução.
 
