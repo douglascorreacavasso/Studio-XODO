@@ -12,9 +12,9 @@ groups.setAttribute('aria-label','Grupo');members.setAttribute('aria-label','Pe�
 const current=()=>A.groups(P.objects.filter(o=>!window.Xodo32Selection?.isTerrain(o)));
 let scene=null;
 function checkScene(){if(P!==scene){dlg.close();status('Cenário alterado; reabra o navegador de grupos.');return false}return true}
-function ids(){let g=current().groups.find(g=>String(g.id)===groups.value);return groups.value===''?current().loose:g?.ids||[]}
+function ids(){if(groups.selectedIndex<0)return [];let g=current().groups.find(g=>String(g.id)===groups.value);return groups.value===''?current().loose:g?.ids||[]}
 function showMembers(){let all=new Set(ids());members.replaceChildren();for(const o of P.objects)if(all.has(o.id))members.add(new Option((o.name||o.type)+' · '+o.id,o.id));info.textContent=all.size+' peças / objects'}
-function update(){const previous=groups.value, q=search.value.toLocaleLowerCase(), data=current();groups.replaceChildren();if(!q||'sem grupo ungrouped'.includes(q))groups.add(new Option('Sem grupo / Ungrouped ('+data.loose.length+')',''));for(const g of data.groups)if((g.name+' '+g.id).toLocaleLowerCase().includes(q))groups.add(new Option(g.name+' ('+g.ids.length+') · '+g.id,String(g.id)));if([...groups.options].some(o=>o.value===previous))groups.value=previous;showMembers()}
+function update(){const previous=groups.value, q=search.value.toLocaleLowerCase(), data=current();groups.replaceChildren();if(!q||'sem grupo ungrouped'.includes(q))groups.add(new Option('Sem grupo / Ungrouped ('+data.loose.length+')',''));for(const g of data.groups)if((String(g.name)+' '+g.id).toLocaleLowerCase().includes(q))groups.add(new Option(g.name+' ('+g.ids.length+') · '+g.id,String(g.id)));if([...groups.options].some(o=>o.value===previous))groups.value=previous;showMembers()}
 groups.onchange=showMembers;search.oninput=update;
 function select(all){if(!checkScene())return;const available=ids();const wanted=all?available:available.includes(members.value)?[members.value]:[];if(!wanted.length){info.textContent='Nenhuma peça disponível / No objects';return}const n=C.selectIds(wanted);dlg.close();status(n+' peça(s) selecionada(s)')}
 dlg.append(mk('h2','Grupos e peças / Groups and objects'),search,groups,members,info,
