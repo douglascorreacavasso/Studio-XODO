@@ -1,0 +1,140 @@
+{
+  "version": "1.0.22",
+  "base": "ac524d0b94bdd04b0bde80ac34eab1b8a286af86",
+  "environment": "V8 isolated; injected test SHA-256 implementation checked against five independent Python hashlib vectors; production Node/WebCrypto providers not executed; UI syntax only",
+  "fixtures": [
+    "mundos/t00.json",
+    "mundos/v23world1.json",
+    "mundos/v31island.json"
+  ],
+  "total": 29,
+  "passed": 29,
+  "results": [
+    {
+      "name": "real package mundos/t00.json",
+      "ok": true
+    },
+    {
+      "name": "real package mundos/v23world1.json",
+      "ok": true
+    },
+    {
+      "name": "real package mundos/v31island.json",
+      "ok": true
+    },
+    {
+      "name": "alter section source",
+      "ok": true
+    },
+    {
+      "name": "alter section runtime",
+      "ok": true
+    },
+    {
+      "name": "alter section resources",
+      "ok": true
+    },
+    {
+      "name": "alter section dependencies",
+      "ok": true
+    },
+    {
+      "name": "alter section diagnostics",
+      "ok": true
+    },
+    {
+      "name": "manifest tamper",
+      "ok": true
+    },
+    {
+      "name": "manifest digest tamper",
+      "ok": true
+    },
+    {
+      "name": "missing section",
+      "ok": true
+    },
+    {
+      "name": "extra section",
+      "ok": true
+    },
+    {
+      "name": "unknown schema",
+      "ok": true
+    },
+    {
+      "name": "publication flag forbidden",
+      "ok": true
+    },
+    {
+      "name": "missing capabilities",
+      "ok": true
+    },
+    {
+      "name": "invalid capability list",
+      "ok": true
+    },
+    {
+      "name": "native source not altered",
+      "ok": true
+    },
+    {
+      "name": "unresolved actual books and portal",
+      "ok": true
+    },
+    {
+      "name": "embedded and unresolved textures",
+      "ok": true
+    },
+    {
+      "name": "global resource inventory",
+      "ok": true
+    },
+    {
+      "name": "missing and duplicate resource diagnostics",
+      "ok": true
+    },
+    {
+      "name": "synthetic resource envelope",
+      "ok": true
+    },
+    {
+      "name": "invalid digest provider rejected",
+      "ok": true
+    },
+    {
+      "name": "no authentication assertion",
+      "ok": true
+    }
+  ],
+  "vectors": [
+    {
+      "name": "SHA-256 test provider vector 0",
+      "ok": true
+    },
+    {
+      "name": "SHA-256 test provider vector 1",
+      "ok": true
+    },
+    {
+      "name": "SHA-256 test provider vector 2",
+      "ok": true
+    },
+    {
+      "name": "SHA-256 test provider vector 3",
+      "ok": true
+    },
+    {
+      "name": "SHA-256 test provider vector 4",
+      "ok": true
+    }
+  ],
+  "limitations": [
+    "Internal preview only, not game import",
+    "No signature or authenticity",
+    "Explicit references only; external books, patterns and destinations unresolved",
+    "Embedded image payloads not decoded",
+    "No real browser or production hash provider execution",
+    "No full regression suite or installers"
+  ]
+}
