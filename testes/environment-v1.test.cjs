@@ -1,0 +1,35 @@
+const A=require('../js/v1-environment.js'),T=require('../js/v1-terrain.js'),F=require('../js/v1-foundation.js');globalThis.XodoEnvironment=A;globalThis.Xodo32Geometry=require('../js/v32-geometry.js');const R=require('../js/20-runtime.js');
+const test=function test(A,T,F,R){
+ const tests=[],metrics=[],check=(name,fn)=>{try{if(!fn())throw Error('assertion');tests.push({name,ok:true})}catch(e){tests.push({name,ok:false,error:String(e)})}},throws=fn=>{try{fn();return false}catch{return true}},near=(a,b)=>Math.abs(a-b)<1e-8;
+ let w=A.water({depth:1,drag:.5,currentZ:1}),p={height:1},a={x:0,y:.5,z:0};
+ check('valid water draft',()=>A.validWater(w)&&R.nonsolid(w));
+ check('negative depth rejected',()=>throws(()=>A.water({depth:-1})));
+ check('invalid current rejected',()=>throws(()=>A.water({currentX:99})));
+ check('half immersion',()=>near(A.immersion(w,a,p),.5));
+ check('above water no drag',()=>A.immersion(w,{...a,y:1},p)===0);
+ check('below water no immersion',()=>A.immersion(w,{...a,y:-2},p)===0);
+ check('outside water no immersion',()=>A.immersion(w,{...a,x:99},p)===0);
+ check('rotated water current',()=>{let f=A.flow([{...w,rot:90}],a,p,0,0,1);return near(f.dx,.5)&&near(f.dz,0)});
+ check('legacy water untouched',()=>{let f=A.flow([{...w,xodoWater:undefined}],a,p,1,2,1);return f.dx===1&&f.dz===2});
+ check('drag and current',()=>{let f=A.flow([w],a,p,1,0,1);return near(f.dx,.75)&&near(f.dz,.5)});
+ check('overlap does not double flow',()=>near(A.flow([w,{...w,id:'other'}],a,p,0,0,1).dz,.5));
+ check('water project native persistence',()=>F.encode(A.project(w))===JSON.stringify(A.project(w)));
+ check('water metadata exported',()=>R.exportWorld(A.project(w)).entities[0].experimentalWater.currentZ===1);
+ function drift(marked){let floor={id:'floor',type:'slab',name:'floor',x:0,y:0,z:0,w:10,h:.1,d:10,rot:0,color:'#123456',textures:{}},o={...A.water({width:8,length:8,currentZ:1,depth:2}),y:.1};if(!marked)delete o.xodoWater;let s=R.create({name:'drift',area:10,objects:[floor,o]},R.profiles[1]);Object.assign(s.actor,{x:0,y:.1,z:0,ground:'floor',vy:0});for(let i=0;i<60;i++)R.update(s,1/60,{});return s.actor.z}
+ check('actual runtime current moves actor',()=>{let z=drift(true),legacy=drift(false);metrics.push({currentDisplacement:z,legacyDisplacement:legacy});return near(z,1)&&near(legacy,0)});
+ let s=A.sand(),v=A.volume(s),f=A.footprint(s,0,0,1,.1);
+ check('initial layer volume',()=>near(v,80));
+ check('footprint removes depth locally',()=>Math.min(...f.depths)<.2&&Math.max(...f.depths)>.2);
+ check('footprint conserves volume',()=>near(A.volume(f),v));
+ check('source layer immutable',()=>s.depths.every(x=>x===.2));
+ check('saturated layer no volume lost',()=>{let s=A.sand({depth:.5,cap:.5});return near(A.volume(A.footprint(s,0,0,2,.2)),A.volume(s))});
+ check('out of bounds footprint unchanged',()=>JSON.stringify(A.footprint(s,999,999))===JSON.stringify(s));
+ check('invalid layer rejected',()=>throws(()=>A.validSand({...s,depths:[-1]})));
+ check('relaxation conserves volume',()=>near(A.volume(A.relax(f,5,20)),v));
+ check('relaxation lowers peak',()=>Math.max(...A.relax(f,0,20).depths)<Math.max(...f.depths));
+ check('sand mesh native serialization',()=>{let p=A.project(A.sandMesh(f,T));return F.encode(p)===JSON.stringify(p)&&p.objects[0].rule.solid===false});
+ check('sand export keeps grid and mesh',()=>{let o=A.sandMesh(f,T),e=R.exportWorld(A.project(o)).entities[0];return e.experimentalSand.layer.depths.length===1024&&e.mesh.v.length===o.mesh.v.length});
+ check('1000 surface operations conserve volume',()=>{let q=A.sand({n:16,area:10,depth:.2}),start=A.volume(q),seed=42,max=0;function rnd(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}for(let i=0;i<1000;i++){q=A.footprint(q,(rnd()-.5)*10,(rnd()-.5)*10,.2+rnd(),.05);if(i%10===0)q=A.relax(q,10,1);max=Math.max(max,Math.abs(A.volume(q)-start));if(q.depths.some(v=>v< -1e-9||v>q.cap+1e-9))return false}metrics.push({operations:1000,relaxations:100,maxVolumeError:max,initialVolume:start,finalVolume:A.volume(q)});return max<1e-8});
+ return {tests,metrics};
+};
+const r=test(A,T,F,R);console.log(JSON.stringify(r,null,2));process.exitCode=r.tests.some(t=>!t.ok)?1:0;
