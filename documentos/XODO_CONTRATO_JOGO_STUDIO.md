@@ -1,3 +1,14 @@
+## Edição 28 — alimentação, cozinha e higiene (12/12/2026)
+Documento Mestre: 309 páginas; 307 anteriores preservadas por atualização incremental, prefixo original e texto idênticos.
+
+- Auditoria da fonte Studio: 610 registros de comida correspondem a 305 IDs alimentares em 14 categorias; 125 registros de nível zero e fonte loja. Integrados quatro alimentos e dois itens de higiene elegíveis, com IDs e preços originais: comida_0033 (11), comida_0059 (10), comida_0117 (15), comida_0161 (14), higiene_0037 (4), higiene_0121 (14). Os 156 utensílios de cozinha da fonte não são elegíveis no nível zero.
+- Cozinha e banheiro experimentais, geladeira, bancada e pia. Compra de alimento rende cinco porções. Receita virtual de cinco porções de alface e cinco de bife gera dez porções. Digestão, fome, energia, resíduos, higiene e limpeza vinculados à contabilidade de consumo. Efeitos não representam nutrição real.
+- Correção nesta rodada: estoque refrigerado individual por ID de geladeira (dez porções), retirada limitada à cozinha local e bloqueio de guardar geladeira ocupada. Migração determinística do estoque agrupado intermediário. Schema 2, campo domestic28, fallback Ed.27; conservação de porções e saldo verificados.
+- 108 novas verificações (54 por resolução) e 54 regressões Ed.27 (27 por resolução): 162/162 aprovadas em Chromium Linux. Saldo inicial preparado por fixture, armazenamento simulado; demais bancadas não repetidas. Sem renderização física, validade temporal dos alimentos, automação doméstica, dispositivos reais ou instaladores homologados.
+- Próxima prioridade: oficina, materiais, fabricação e rotinas autônomas; não substituir catálogo original nem liberar itens fora da fase.
+- Entregas locais: HTML SHA-256 2128db978236e0b70817e2d3d116ca854971bbf7092b42f6f8d8aa3eae034fdb; PDF SHA-256 bff3a03c9e083a76617a1038445e1f5fedca12f5f6ba1c4f7db0619871fa860e; ZIP SHA-256 e70b35efd866e86a1818005b61e42edcdbd6472f1e77868e43935a2ff2e9653d. Atualização no Studio apenas documental.
+- EN: experimental domestic routines, source catalog reconciliation, four foods and two hygiene items, per-appliance refrigerated stock, legacy save migration. 162 passing checks, no certified physical runtime or release.
+
 ## Edição 27 — catálogo real, manutenção e durabilidade (12/12/2026)
 Documento Mestre: 307 páginas. As 305 anteriores foram preservadas por atualização incremental do PDF, prefixo original idêntico e comparação textual.
 
