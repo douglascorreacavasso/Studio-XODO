@@ -1,3 +1,14 @@
+## Edição 30 — cadeia produtiva e comércio (12/12/2026)
+Documento Mestre: 313 páginas, com as 311 anteriores preservadas por atualização incremental, prefixo original e comparação textual.
+
+- Oficina ampliada sem alterar as receitas anteriores nem os preços dos cinco itens do Studio. Processamento de um cano + uma viga gera um componente e uma sobra; montagem consome um componente e gera suporte modular posicionável. Cada etapa produtiva custa 3 de energia e um uso da chave inglesa. Reparo consome duas sobras e 2 de energia, restaura até 10 usos de ferramenta já adquirida, respeitando a vida máxima.
+- Venda de componente por 30 moedas (preço experimental; insumos custam 26, diferença bruta 4 antes de outros custos). Registro de eventos impede venda duplicada, conserva estoque e separa receita comercial de renda das esteiras. Saldo + gastos brutos = ganhos de trabalho + vendas. Não há venda de mobiliário final.
+- Planejamento assistido para fabricar um suporte modular: simulação em cópia do estado, estoque prioritário, proposta de aquisição ou reparo de ferramenta, processamento e montagem; execução individual autorizada pelo jogador. Não é autonomia contínua. Validação impede ações quando o plano completo não é viável.
+- Schema 2 preservado, chave Ed.30 e fallback Ed.29. 92 novas verificações (46 por resolução) e 78 regressões da oficina (39 por resolução): 170/170 aprovadas em Chromium Linux. Inclui save real Ed.29 com fabricação, compra residencial e retorno ao trabalho remunerado após venda. Armazenamento simulado e saldo inicial preparado por fixture. Não foram reexecutadas todas as bancadas anteriores.
+- Entregas locais: HTML SHA-256 326f043e42aeaecb2e54ef2e588498b68baf003e6d93d2edc58ea04c9917ee09; PDF SHA-256 1326b5b5f6df0aaa4ca3ac73920db65cb3d98c1009ab696fbc5cb9dada6b38d5; ZIP SHA-256 e742fc218be8fb7831391ef5a6f57db7a55ee89eb31fb234808374a803167d27 (18 arquivos, integridade ZIP validada).
+- Limites: sem transformação física de materiais, mercado dinâmico, custo completo por lote, desgaste adicional da bancada, autonomia contínua, persistência nativa ou distribuição homologada. Atualização do Studio exclusivamente documental. Próximo foco: profissões, especialização e planejamento autônomo controlado.
+- EN: experimental multi-stage production, scrap reuse, tool repair, component sales, assisted planning and ledger conservation. 170 passing checks, not a certified 3D runtime or release.
+
 ## Edição 29 — oficina e fabricação (12/12/2026)
 Documento Mestre: 311 páginas; 309 anteriores preservadas por atualização incremental, prefixo original e comparação textual.
 
