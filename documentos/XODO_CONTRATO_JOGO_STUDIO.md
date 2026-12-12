@@ -1,3 +1,14 @@
+## Edição 22 — massa, preensão, rolamento e liquidação individual (12/12/2026)
+Documento Mestre: 297 páginas; 295 anteriores preservadas por comparação textual e raster de baixa resolução.
+
+- Laboratório opcional de esferas em M001, fora do modo exploração: três amostras maciças de diferentes densidades, volumes e luminosidade visual; massa calculada, peso, capacidade de preensão por duas mandíbulas, torque ideal e trabalho de elevação. Consumo de energia parametrizado e memória científica persistente de contagens e última experiência.
+- Rolamento analítico em rampa ideal de 3 m: a=5g sen(theta)/7 e atrito estático mínimo=2 tan(theta)/7. Se aderência insuficiente, recusa a previsão; não simula deslizamento, deformação da areia ou contatos. Perfil gráfico esquemático, não integração às esferas da maquete. Parâmetros em SI não calibrados ao corpo.
+- Opção de liquidação individual no modo espacial: cada peça vale uma moeda se o destino detectado corresponde à cor; destino inválido conta como falha; peça fora das zonas retorna ao estoque lógico. Uma falha não cancela o acerto da outra peça. Modo conjunto anterior preservado como padrão. Schema 2 com fallback Ed.21.
+- Chromium Linux: 32 verificações novas (16 por resolução, 192 combinações analíticas), 226 regressões (36 espacial, 36 planar, 46 navegação, 42 vida/trabalho, 38 filas, 28 transporte). Total 258/258. Corrigido script de teste e chave de armazenamento; execução concorrente interrompida, fila desktop e vida repetidas com sucesso. Armazenamento simulado; sem homologação física 3D ou plataformas.
+- Referências: [OpenStax — Rolling Motion](https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion), [Godot RigidBody3D](https://docs.godotengine.org/en/4.5/classes/class_rigidbody3d.html). Próximo foco: relevo e objetos reais, investigação autônoma, efeitos de eventos e energia.
+- Entregas locais: HTML SHA-256 62b53c859fa6a448bae094e32caf662456bd9b6ea8b6239e403727e8546d6438; PDF SHA-256 9c7bce507a7bba639402176a01dc54c187e45ead074ff4051fd0d68b616eff4f; ZIP SHA-256 616b47957419a88d51b9605d8ca866cb51f9f2d885c7b7cea73f14e67c902b72. Atualização documental; maquete Ed.17, Studio V33 e modelos anteriores intactos.
+- EN: analytical sphere laboratory with persistent experiment counters and optional independent piece settlement. 258 checks passed. No certified 3D physics or final release.
+
 ## Edição 21 — manipulação espacial e memória motora parametrizada (12/12/2026)
 Documento Mestre: 295 páginas; 293 anteriores preservadas por comparação textual e raster de baixa resolução.
 
