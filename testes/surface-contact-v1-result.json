@@ -109,5 +109,497 @@
       "nodes": 400,
       "reachable": 180
     }
+  ],
+  "extra": [
+    {
+      "name": "legacy runtime equivalence mundos/v23world2.json",
+      "ok": true
+    },
+    {
+      "name": "legacy runtime equivalence mundos/t00.json",
+      "ok": true
+    },
+    {
+      "name": "legacy runtime equivalence mundos/v31island.json",
+      "ok": true
+    },
+    {
+      "name": "legacy runtime equivalence mundos/v23world1.json",
+      "ok": true
+    },
+    {
+      "name": "mutated mesh export revalidation",
+      "ok": true
+    }
+  ],
+  "regression": {
+    "foundation": [
+      {
+        "name": "native round trip + metadata",
+        "ok": true
+      },
+      {
+        "name": "reject duplicate",
+        "ok": true
+      },
+      {
+        "name": "reject version",
+        "ok": true
+      },
+      {
+        "name": "reject area",
+        "ok": true
+      },
+      {
+        "name": "reject negative dimension",
+        "ok": true
+      },
+      {
+        "name": "reject nonfinite",
+        "ok": true
+      },
+      {
+        "name": "reject unknown type",
+        "ok": true
+      },
+      {
+        "name": "reject invalid color",
+        "ok": true
+      },
+      {
+        "name": "reject missing arrays",
+        "ok": true
+      },
+      {
+        "name": "reject nonserializable metadata",
+        "ok": true
+      },
+      {
+        "name": "reject nested infinity",
+        "ok": true
+      },
+      {
+        "name": "empty journal",
+        "ok": true
+      },
+      {
+        "name": "save and recover revision",
+        "ok": true
+      },
+      {
+        "name": "second revision",
+        "ok": true
+      },
+      {
+        "name": "slot quota preserves old",
+        "ok": true
+      },
+      {
+        "name": "head interruption preserves committed revision",
+        "ok": true
+      },
+      {
+        "name": "uncommitted first slot not recovered",
+        "ok": true
+      },
+      {
+        "name": "corrupt active fallback",
+        "ok": true
+      },
+      {
+        "name": "save after fallback preserves good slot",
+        "ok": true
+      },
+      {
+        "name": "both slots corrupt reject",
+        "ok": true
+      },
+      {
+        "name": "corrupt head rejects without overwrite",
+        "ok": true
+      },
+      {
+        "name": "invalid candidate does not replace checkpoint",
+        "ok": true
+      },
+      {
+        "name": "100 sequential snapshots",
+        "ok": true
+      },
+      {
+        "name": "real fixture mundos/v23world2.json",
+        "ok": true
+      },
+      {
+        "name": "real fixture mundos/t00.json",
+        "ok": true
+      },
+      {
+        "name": "real fixture mundos/v31island.json",
+        "ok": true
+      }
+    ],
+    "library": [
+      {
+        "name": "native classification",
+        "ok": true
+      },
+      {
+        "name": "legacy recognized without conversion",
+        "ok": true
+      },
+      {
+        "name": "unknown format rejected",
+        "ok": true
+      },
+      {
+        "name": "metadata roundtrip",
+        "ok": true
+      },
+      {
+        "name": "independent projects same name",
+        "ok": true
+      },
+      {
+        "name": "history old version",
+        "ok": true
+      },
+      {
+        "name": "deduplicate unchanged save",
+        "ok": true
+      },
+      {
+        "name": "eight revisions retained",
+        "ok": true
+      },
+      {
+        "name": "conflicting writer rejected",
+        "ok": true
+      },
+      {
+        "name": "missing project not recreated",
+        "ok": true
+      },
+      {
+        "name": "bad ID rejected",
+        "ok": true
+      },
+      {
+        "name": "bad expected revision rejected",
+        "ok": true
+      },
+      {
+        "name": "invalid native data rejected",
+        "ok": true
+      },
+      {
+        "name": "quota preserves previous",
+        "ok": true
+      },
+      {
+        "name": "corrupt head rejected, older readable",
+        "ok": true
+      },
+      {
+        "name": "old revision restored by new commit",
+        "ok": true
+      },
+      {
+        "name": "invalid record sequence rejected",
+        "ok": true
+      },
+      {
+        "name": "no storage API fails explicitly",
+        "ok": true
+      },
+      {
+        "name": "real fixture mundos/v23world2.json",
+        "ok": true
+      },
+      {
+        "name": "real fixture mundos/t00.json",
+        "ok": true
+      },
+      {
+        "name": "real fixture mundos/v31island.json",
+        "ok": true
+      }
+    ],
+    "spatial": [
+      {
+        "name": "empty index",
+        "ok": true
+      },
+      {
+        "name": "touching bounds retained",
+        "ok": true
+      },
+      {
+        "name": "large terrain not dropped",
+        "ok": true
+      },
+      {
+        "name": "excluded selected IDs",
+        "ok": true
+      },
+      {
+        "name": "invalid bounds fallback",
+        "ok": true
+      },
+      {
+        "name": "invalid query falls back to all",
+        "ok": true
+      },
+      {
+        "name": "rebuild after mutation",
+        "ok": true
+      },
+      {
+        "name": "no edit from index",
+        "ok": true
+      },
+      {
+        "name": "group ids retained incl same names",
+        "ok": true
+      },
+      {
+        "name": "small operations use linear path",
+        "ok": true
+      },
+      {
+        "name": "negative y blocked",
+        "ok": true
+      },
+      {
+        "name": "randomized broad phase versus exact geometry",
+        "ok": true
+      },
+      {
+        "name": "batch comparisons on 5000 synthetic pieces",
+        "ok": true
+      },
+      {
+        "name": "batch blocks real collision",
+        "ok": true
+      },
+      {
+        "name": "mesh roundtrip preserves geometry",
+        "ok": true
+      },
+      {
+        "name": "invalid mesh index rejected",
+        "ok": true
+      },
+      {
+        "name": "invalid mesh vertex rejected",
+        "ok": true
+      },
+      {
+        "name": "missing mesh rejected",
+        "ok": true
+      },
+      {
+        "name": "real fixture spatial equivalence mundos/v23world2.json",
+        "ok": true
+      },
+      {
+        "name": "real fixture spatial equivalence mundos/t00.json",
+        "ok": true
+      },
+      {
+        "name": "real fixture spatial equivalence mundos/v31island.json",
+        "ok": true
+      },
+      {
+        "name": "real fixture spatial equivalence mundos/v23world1.json",
+        "ok": true
+      }
+    ],
+    "group": [
+      {
+        "name": "clear",
+        "ok": true
+      },
+      {
+        "name": "blocked",
+        "ok": true
+      },
+      {
+        "name": "negative",
+        "ok": true
+      },
+      {
+        "name": "unchanged",
+        "ok": true
+      }
+    ],
+    "terrain": [
+      {
+        "name": "flat height and bounds",
+        "ok": true
+      },
+      {
+        "name": "invalid resolution",
+        "ok": true
+      },
+      {
+        "name": "invalid area",
+        "ok": true
+      },
+      {
+        "name": "invalid heights",
+        "ok": true
+      },
+      {
+        "name": "brush raises center only",
+        "ok": true
+      },
+      {
+        "name": "brush lowering clamps base",
+        "ok": true
+      },
+      {
+        "name": "brush raising clamps maximum",
+        "ok": true
+      },
+      {
+        "name": "smooth reduces spike",
+        "ok": true
+      },
+      {
+        "name": "flatten target",
+        "ok": true
+      },
+      {
+        "name": "invalid brush operation",
+        "ok": true
+      },
+      {
+        "name": "dune against rear edge descends inward",
+        "ok": true
+      },
+      {
+        "name": "irregular basin",
+        "ok": true
+      },
+      {
+        "name": "mountain and plateau",
+        "ok": true
+      },
+      {
+        "name": "no mutation of source",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 16 mountain",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 16 mountain",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 16 dune",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 16 dune",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 16 basin",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 16 basin",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 16 plateau",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 16 plateau",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 32 mountain",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 32 mountain",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 32 dune",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 32 dune",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 32 basin",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 32 basin",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 32 plateau",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 32 plateau",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 64 mountain",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 64 mountain",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 64 dune",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 64 dune",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 64 basin",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 64 basin",
+        "ok": true
+      },
+      {
+        "name": "closed oriented mesh 64 plateau",
+        "ok": true
+      },
+      {
+        "name": "native JSON roundtrip 64 plateau",
+        "ok": true
+      },
+      {
+        "name": "triangulated sample matches rendered top",
+        "ok": true
+      },
+      {
+        "name": "analytic slope of flat surface",
+        "ok": true
+      }
+    ]
+  },
+  "totalPassed": 140,
+  "limitations": [
+    "Approximate nine-point footprint, kinematic runtime, not rigid-body physics",
+    "No independent game import, browser, GPU, native platform or offline package certification",
+    "Slope thresholds provisional, no continuous collision or granular/fluid mechanics"
   ]
 }
