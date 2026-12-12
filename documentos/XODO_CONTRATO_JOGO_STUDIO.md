@@ -1,3 +1,14 @@
+## Edição 21 — manipulação espacial e memória motora parametrizada (12/12/2026)
+Documento Mestre: 295 páginas; 293 anteriores preservadas por comparação textual e raster de baixa resolução.
+
+- Protótipo Ed.20 ampliado com braço espacial opcional: azimute, dois ângulos de flexão, rotação do pulso; controles de altura, desvio lateral e rotação. Projeções superior e lateral; soltura balística ideal e detecção de volume da peça após aterrissagem. Sem solver de contatos ou controle livre das juntas.
+- O sensor calcula a zona de chegada a partir da posição e rotação da peça. Alvos de soltura impossíveis são rejeitados. Uma entrega fora da zona cancela a rodada inteira sem moeda, débito ou aprendizagem; liquidação independente por peça ainda pendente.
+- Memória persistente work.motor21: último perfil de parâmetros bem-sucedido por cor, com contador de demonstrações. XODÓ repete o perfil anterior à rodada ou usa perfil inicial explícito. Não é aprendizagem neural ou de trajetória livre. Save schema 2, chave Ed.21 e fallback Ed.20; modo clássico e planar preservados.
+- Chromium Linux: 36 novos testes (18 por resolução, 9.600 amostras cinemáticas), 190 regressões (36 planar, 42 vida/trabalho, 46 navegação, 38 filas, 28 transporte clássico). Total 226/226. Os três testes móveis pendentes da Ed.20 foram concluídos nesta edição. Armazenamento simulado; não há certificação WebGL, dinâmica articulada, preensão, plataformas ou dispositivos reais.
+- Referências: [Modern Robotics](https://modernrobotics.northwestern.edu/nu-gm-book-resource/inverse-kinematics-of-open-chains/), [Godot Area3D](https://docs.godotengine.org/en/stable/classes/class_area3d.html), [RigidBody3D](https://docs.godotengine.org/en/stable/classes/class_rigidbody3d.html). Próxima etapa: contato e massa, economia por peça e aplicação às esferas M001.
+- Entregas locais: HTML SHA-256 9487f305a6b93bc8abcaecb440032e2a6fdc14a451dd619645c062a1fdc98122; PDF SHA-256 fc94a108058761a84801d90a139d7efa85f9f057cffc06800ca9ebb694916c47; ZIP SHA-256 a268963dd5f28e01e9d70daaca6f1d95581164e124448a146c1694ad297b56da. Studio V33, modelos e maquete Ed.17 não alterados; atualização documental.
+- EN: optional spatial kinematics, ballistic drop, volume sensor and persistent successful motion parameters. 226 checks passed; no certified rigid-body dynamics or final release.
+
 ## Edição 20 — braços e coleta assistida (12/12/2026)
 Documento Mestre: 293 páginas; as 291 anteriores preservadas por comparação textual e raster de baixa resolução.
 
