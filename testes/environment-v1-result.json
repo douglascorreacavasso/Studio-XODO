@@ -51,6 +51,10 @@
       "ok": true
     },
     {
+      "name": "water test project has support and actor spawn",
+      "ok": true
+    },
+    {
       "name": "water metadata exported",
       "ok": true
     },
@@ -119,5 +123,279 @@
       "initialVolume": 20.000000000000075,
       "finalVolume": 19.999999999999986
     }
+  ],
+  "regression": {
+    "foundation": {
+      "passed": 26,
+      "total": 26
+    },
+    "library": {
+      "passed": 21,
+      "total": 21
+    },
+    "spatial": {
+      "passed": 22,
+      "total": 22
+    },
+    "group": {
+      "passed": 4,
+      "total": 4
+    },
+    "terrain": {
+      "passed": 40,
+      "total": 40
+    },
+    "surface": [
+      {
+        "name": "old visual terrain stays nonsolid",
+        "ok": true
+      },
+      {
+        "name": "explicit contact opt-in",
+        "ok": true
+      },
+      {
+        "name": "terrain mesh mismatch refused",
+        "ok": true
+      },
+      {
+        "name": "unknown contact version refused",
+        "ok": true
+      },
+      {
+        "name": "terrain point matches triangle interpolation",
+        "ok": true
+      },
+      {
+        "name": "translated rotated scaled terrain",
+        "ok": true
+      },
+      {
+        "name": "edge rejects partial footprint support",
+        "ok": true
+      },
+      {
+        "name": "terrain collision under surface",
+        "ok": true
+      },
+      {
+        "name": "terrain contact at support not blocked",
+        "ok": true
+      },
+      {
+        "name": "bridge ends and crown",
+        "ok": true
+      },
+      {
+        "name": "bridge underside clearance",
+        "ok": true
+      },
+      {
+        "name": "bridge deck blocks intrusion",
+        "ok": true
+      },
+      {
+        "name": "bridge closed oriented edges",
+        "ok": true
+      },
+      {
+        "name": "bridge native serialization",
+        "ok": true
+      },
+      {
+        "name": "slope thresholds differ by profile",
+        "ok": true
+      },
+      {
+        "name": "runtime export preserves mesh and metadata",
+        "ok": true
+      },
+      {
+        "name": "runtime spawn on terrain",
+        "ok": true
+      },
+      {
+        "name": "runtime crosses bridge in both directions",
+        "ok": true
+      },
+      {
+        "name": "legacy slab support unchanged",
+        "ok": true
+      },
+      {
+        "name": "exploration has reachable terrain nodes",
+        "ok": true
+      },
+      {
+        "name": "invalid bridge dimensions refused",
+        "ok": true
+      },
+      {
+        "name": "invalid draft metadata refused",
+        "ok": true
+      }
+    ],
+    "materials": [
+      {
+        "name": "box volume",
+        "ok": true
+      },
+      {
+        "name": "sphere volume",
+        "ok": true
+      },
+      {
+        "name": "cylinder volume",
+        "ok": true
+      },
+      {
+        "name": "cone volume",
+        "ok": true
+      },
+      {
+        "name": "ramp volume",
+        "ok": true
+      },
+      {
+        "name": "unknown mesh rejected",
+        "ok": true
+      },
+      {
+        "name": "negative dimension rejected",
+        "ok": true
+      },
+      {
+        "name": "invalid density rejected",
+        "ok": true
+      },
+      {
+        "name": "invalid friction rejected",
+        "ok": true
+      },
+      {
+        "name": "mass cubic scale",
+        "ok": true
+      },
+      {
+        "name": "weight not mass",
+        "ok": true
+      },
+      {
+        "name": "apply preserves metadata and does not mutate",
+        "ok": true
+      },
+      {
+        "name": "rolling resistance smaller than sliding",
+        "ok": true
+      },
+      {
+        "name": "incline requires more effort",
+        "ok": true
+      },
+      {
+        "name": "heavy sphere exceeds egg force",
+        "ok": true
+      },
+      {
+        "name": "advanced can move intermediate sphere",
+        "ok": true
+      },
+      {
+        "name": "old object push behavior unchanged",
+        "ok": true
+      },
+      {
+        "name": "invalid marked material fails closed",
+        "ok": true
+      },
+      {
+        "name": "half submerged sphere",
+        "ok": true
+      },
+      {
+        "name": "steel sinks",
+        "ok": true
+      },
+      {
+        "name": "neutral buoyancy",
+        "ok": true
+      },
+      {
+        "name": "buoyancy rejects ellipsoid",
+        "ok": true
+      },
+      {
+        "name": "impulse inverse mass",
+        "ok": true
+      },
+      {
+        "name": "pressure",
+        "ok": true
+      },
+      {
+        "name": "invalid pressure",
+        "ok": true
+      },
+      {
+        "name": "float cap inversion across 99 densities",
+        "ok": true
+      },
+      {
+        "name": "force monotonic across 1000 sizes",
+        "ok": true
+      },
+      {
+        "name": "runtime export marked metadata only",
+        "ok": true
+      },
+      {
+        "name": "actual runtime heavy push blocked",
+        "ok": true
+      },
+      {
+        "name": "actual runtime light push allowed",
+        "ok": true
+      }
+    ],
+    "legacy": [
+      {
+        "name": "legacy runtime equivalence mundos/v23world2.json",
+        "ok": true
+      },
+      {
+        "name": "legacy runtime equivalence mundos/t00.json",
+        "ok": true
+      },
+      {
+        "name": "legacy runtime equivalence mundos/v31island.json",
+        "ok": true
+      },
+      {
+        "name": "legacy runtime equivalence mundos/v23world1.json",
+        "ok": true
+      }
+    ],
+    "cache": {
+      "name": "mutated mesh export revalidation",
+      "ok": true
+    },
+    "materialExtra": [
+      {
+        "name": "resize recomputes exported mass",
+        "ok": true
+      },
+      {
+        "name": "native material metadata roundtrip",
+        "ok": true
+      }
+    ]
+  },
+  "totalPassed": 199,
+  "limitations": [
+    "Kinematic horizontal current and drag; not fluid dynamics, swimming or buoyancy integration",
+    "Rectangular water zones, no irregular lake/river mesh",
+    "Sand volume conserved in grid only; no runtime footprint integration, permanent terrain untouched",
+    "Visual sand mesh interpolates cell values",
+    "UI syntax checked only; browser, game import and offline packaging untested"
   ]
 }
