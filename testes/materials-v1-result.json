@@ -170,5 +170,57 @@
       "rollingForce": 0.2770884720466198,
       "floating": "sink"
     }
+  ],
+  "extra": [
+    {
+      "name": "resize recomputes exported mass",
+      "ok": true
+    },
+    {
+      "name": "native material metadata roundtrip",
+      "ok": true
+    }
+  ],
+  "regression": {
+    "foundation": {
+      "passed": 26,
+      "total": 26
+    },
+    "library": {
+      "passed": 21,
+      "total": 21
+    },
+    "spatial": {
+      "passed": 22,
+      "total": 22
+    },
+    "groupIntegration": {
+      "passed": 4,
+      "total": 4
+    },
+    "terrain": {
+      "passed": 40,
+      "total": 40
+    },
+    "surface": {
+      "passed": 22,
+      "total": 22
+    },
+    "legacyRuntime": {
+      "passed": 4,
+      "total": 4
+    },
+    "meshCache": {
+      "passed": 1,
+      "total": 1
+    }
+  },
+  "totalPassed": 172,
+  "totalFailed": 0,
+  "limitations": [
+    "Kinematic push threshold on level support; no rolling dynamics, fluid solver, granular deformation or physical sensor",
+    "Visual properties are metadata only",
+    "Game units and presets provisional; no SI calibration",
+    "UI parsed, not real browser; offline package and game import not homologated"
   ]
 }
