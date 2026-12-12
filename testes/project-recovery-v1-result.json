@@ -1,0 +1,211 @@
+{
+  "version": "1.0.21",
+  "base": "45a1779ed5ccf61f46a919932250762340444c2d",
+  "environment": "V8 isolated, actual project library and foundation, serialized in-memory storage double. UI syntax only.",
+  "fixtures": [
+    "mundos/v23world2.json",
+    "mundos/t00.json",
+    "mundos/v31island.json"
+  ],
+  "total": 47,
+  "passed": 47,
+  "results": [
+    {
+      "name": "all intact",
+      "ok": true
+    },
+    {
+      "name": "old damaged current readable",
+      "ok": true
+    },
+    {
+      "name": "latest damaged selects previous",
+      "ok": true
+    },
+    {
+      "name": "recover intact head with damaged past",
+      "ok": true
+    },
+    {
+      "name": "recover older intact head fallback",
+      "ok": true
+    },
+    {
+      "name": "explicit old revision",
+      "ok": true
+    },
+    {
+      "name": "explicit corrupted revision rejected",
+      "ok": true
+    },
+    {
+      "name": "all corrupt no destination",
+      "ok": true
+    },
+    {
+      "name": "malformed sequence rejected safely",
+      "ok": true
+    },
+    {
+      "name": "same ID forbidden",
+      "ok": true
+    },
+    {
+      "name": "existing destination unchanged",
+      "ok": true
+    },
+    {
+      "name": "protected survives source rotation",
+      "ok": true
+    },
+    {
+      "name": "protected cannot overwrite even same data",
+      "ok": true
+    },
+    {
+      "name": "protected can recover as editable copy",
+      "ok": true
+    },
+    {
+      "name": "portable backup roundtrip",
+      "ok": true
+    },
+    {
+      "name": "backup corruption rejected",
+      "ok": true
+    },
+    {
+      "name": "backup format rejected",
+      "ok": true
+    },
+    {
+      "name": "backup source validation",
+      "ok": true
+    },
+    {
+      "name": "backup invalid native data with matching checksum rejected",
+      "ok": true
+    },
+    {
+      "name": "restore conflict does not overwrite",
+      "ok": true
+    },
+    {
+      "name": "quota abort preserves source",
+      "ok": true
+    },
+    {
+      "name": "concurrent destination only one winner",
+      "ok": true
+    },
+    {
+      "name": "backup checksum not authenticity",
+      "ok": true
+    },
+    {
+      "name": "real backup mundos/v23world2.json",
+      "ok": true
+    },
+    {
+      "name": "real backup mundos/t00.json",
+      "ok": true
+    },
+    {
+      "name": "real backup mundos/v31island.json",
+      "ok": true
+    }
+  ],
+  "regression": [
+    {
+      "name": "native classification",
+      "ok": true
+    },
+    {
+      "name": "legacy recognized without conversion",
+      "ok": true
+    },
+    {
+      "name": "unknown format rejected",
+      "ok": true
+    },
+    {
+      "name": "metadata roundtrip",
+      "ok": true
+    },
+    {
+      "name": "independent projects same name",
+      "ok": true
+    },
+    {
+      "name": "history old version",
+      "ok": true
+    },
+    {
+      "name": "deduplicate unchanged save",
+      "ok": true
+    },
+    {
+      "name": "eight revisions retained",
+      "ok": true
+    },
+    {
+      "name": "conflicting writer rejected",
+      "ok": true
+    },
+    {
+      "name": "missing project not recreated",
+      "ok": true
+    },
+    {
+      "name": "bad ID rejected",
+      "ok": true
+    },
+    {
+      "name": "bad expected revision rejected",
+      "ok": true
+    },
+    {
+      "name": "invalid native data rejected",
+      "ok": true
+    },
+    {
+      "name": "quota preserves previous",
+      "ok": true
+    },
+    {
+      "name": "corrupt head rejected, older readable",
+      "ok": true
+    },
+    {
+      "name": "old revision restored by new commit",
+      "ok": true
+    },
+    {
+      "name": "invalid record sequence rejected",
+      "ok": true
+    },
+    {
+      "name": "no storage API fails explicitly",
+      "ok": true
+    },
+    {
+      "name": "real fixture mundos/v23world2.json",
+      "ok": true
+    },
+    {
+      "name": "real fixture mundos/t00.json",
+      "ok": true
+    },
+    {
+      "name": "real fixture mundos/v31island.json",
+      "ok": true
+    }
+  ],
+  "limitations": [
+    "No real IndexedDB, browser UI, quota or OS crash test",
+    "Protected snapshots share browser storage; not a substitute for external backup",
+    "Legacy FNV-1a checksum detects accidental corruption only, not authentication",
+    "Structurally damaged history envelope cannot be automatically salvaged",
+    "No full historical suite, installer, game integration or release certification"
+  ]
+}

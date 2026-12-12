@@ -1,4 +1,4 @@
-/* XODÓ Studio V1.0.2 — independent project library. */
+/* XODÓ Studio V1.0.21 — independent project library, protected snapshots and copy recovery. */
 (function(root){const F=typeof module==='object'&&module.exports?require('./v1-foundation.js'):root.XodoFoundation;const api=(function makeLibrary(F){
 'use strict';
 const LIMIT=8, MAX_RAW=24*1024*1024;
@@ -16,16 +16,39 @@ function recordCheck(r,id){
 function plan(current,id,expected,raw,now){
  idCheck(id);if(typeof raw!=='string'||raw.length>MAX_RAW)err('Projeto excede limite de 24 milhões de caracteres');
  const p=F.validate(JSON.parse(raw));if(!Number.isSafeInteger(now)||now<0)err('Data inválida');
- if(current!==undefined&&current!==null){recordCheck(current,id);if(current.head!==expected)err('Conflito de revisão: abra novamente ou salve como cópia');for(const rev of current.revisions)decode(rev);
+ if(current!==undefined&&current!==null){recordCheck(current,id);if(current.kind==='protected')err('Cópia protegida: salve como novo projeto');if(current.head!==expected)err('Conflito de revisão: abra novamente ou salve como cópia');for(const rev of current.revisions)decode(rev);
  if(current.revisions[0].raw===raw)return {record:current,changed:false};
  }else if(expected!==0)err('Projeto ausente: não sobrescrito');
  const seq=(current?.head||0)+1;if(!Number.isSafeInteger(seq))err('Limite de revisão');
- return {record:{id,name:p.name,head:seq,updated:now,revisions:[{seq,at:now,raw,checksum:F.digest(raw)},...(current?.revisions||[])].slice(0,LIMIT)},changed:true};
+ return {record:{id,name:p.name,head:seq,updated:now,...(current?.origin?{origin:current.origin}:{}),revisions:[{seq,at:now,raw,checksum:F.digest(raw)},...(current?.revisions||[])].slice(0,LIMIT)},changed:true};
 }
 function read(record,id,seq){
- recordCheck(record,id);let r=record.revisions.find(x=>x.seq===(seq??record.head));if(!r)err('Revisão não encontrada');return {project:decode(r),raw:r.raw,seq:r.seq,head:record.head};
+ recordCheck(record,id);let r=record.revisions.find(x=>x.seq===(seq??record.head));if(!r)err('Revisão não encontrada');return {project:decode(r),raw:r.raw,seq:r.seq,head:record.head,...(record.kind==='protected'?{kind:'protected'}:{})};
 }
-function summary(r){recordCheck(r,r.id);return {id:r.id,name:r.name,head:r.head,updated:r.updated,revisions:r.revisions.map(x=>({seq:x.seq,at:x.at}))}}
+function summary(r){recordCheck(r,r.id);return {id:r.id,name:r.name,head:r.head,updated:r.updated,...(r.kind==='protected'?{kind:'protected'}:{}),...(r.origin?{origin:{...r.origin}}:{}),revisions:r.revisions.map(x=>({seq:x.seq,at:x.at}))}}
+// Recovery is read-only on the source. A new ID must be vacant.
+function inspect(record,id){
+ idCheck(id);recordCheck(record,id);
+ const revisions=record.revisions.map(r=>{try{decode(r);return {seq:r.seq,at:r.at,ok:true}}catch(e){return {seq:r.seq,at:r.at,ok:false,error:String(e.message)}}});
+ return {id,head:record.head,latestIntact:revisions.find(r=>r.ok)?.seq??null,revisions};
+}
+function snapshot(record,id,seq){
+ idCheck(id);const r=read(record,id,seq);
+ return {schema:'xodo.project.backup/1',source:{id,seq:r.seq},raw:r.raw,checksum:F.digest(r.raw)};
+}
+function verifyBackup(b){
+ if(!b||b.schema!=='xodo.project.backup/1'||!b.source)err('Formato de backup inválido');
+ idCheck(b.source.id);
+ const project=decode({seq:b.source.seq,raw:b.raw,checksum:b.checksum});
+ return {project,raw:b.raw,origin:{id:b.source.id,seq:b.source.seq}};
+}
+function planCopy(current,id,backup,now,protect=false){
+ if(current!==null&&current!==undefined)err('ID de destino já existe; nada sobrescrito');
+ const b=verifyBackup(backup),next=plan(null,id,0,b.raw,now);
+ next.record.origin=b.origin;
+ if(protect)next.record.kind='protected';
+ return next;
+}
 function format(p){if(p&&p.version===1&&Array.isArray(p.objects)){F.validate(p);return 'native-v1'}if(p&&Array.isArray(p.blocks)&&p.workspace)return 'legacy-blocks';err('Formato não reconhecido')}
 function indexedDBBackend(factory){
  let opening;
@@ -60,7 +83,25 @@ function indexedDBBackend(factory){
  };
 }
 function library(backend){
- return {async save(id,expected,p,now=Date.now()){idCheck(id);if(!Number.isSafeInteger(expected)||expected<0)err('Revisão esperada inválida');const raw=F.encode(p);return backend.write(id,current=>plan(current,id,expected,raw,now))},async get(id,seq){idCheck(id);return read(await backend.get(id),id,seq)},async list(){return backend.list()}};
+ async function backup(id,seq){idCheck(id);return snapshot(await backend.get(id),id,seq)}
+ async function restore(id,b,now=Date.now(),protect=false){idCheck(id);return backend.write(id,current=>planCopy(current,id,b,now,protect))}
+ return {
+ async save(id,expected,p,now=Date.now()){idCheck(id);if(!Number.isSafeInteger(expected)||expected<0)err('Revisão esperada inválida');const raw=F.encode(p);return backend.write(id,current=>plan(current,id,expected,raw,now))},
+ async get(id,seq){idCheck(id);return read(await backend.get(id),id,seq)},async list(){return backend.list()},
+ async inspect(id){idCheck(id);return inspect(await backend.get(id),id)},
+ backup,
+ async recoverCopy(sourceId,destinationId,seq,now=Date.now()){
+  idCheck(sourceId);idCheck(destinationId);if(sourceId===destinationId)err('Recuperação exige novo ID');
+  const record=await backend.get(sourceId),audit=inspect(record,sourceId),selected=seq??audit.latestIntact;
+  if(selected===null)err('Nenhuma revisão íntegra; original preservado');
+  return restore(destinationId,snapshot(record,sourceId,selected),now);
+ },
+ async protectCopy(sourceId,destinationId,seq,now=Date.now()){
+  idCheck(sourceId);idCheck(destinationId);if(sourceId===destinationId)err('Proteção exige novo ID');
+  return restore(destinationId,await backup(sourceId,seq),now,true);
+ },
+ async restoreBackup(id,b,now=Date.now()){return restore(id,b,now)}
+ };
 }
-return Object.freeze({plan,read,summary,format,library,indexedDBBackend,LIMIT});
+return Object.freeze({plan,read,summary,format,library,indexedDBBackend,inspect,snapshot,verifyBackup,planCopy,LIMIT});
 })(F);if(typeof module==='object'&&module.exports)module.exports=api;else root.XodoProjectLibrary=api;})(globalThis);
