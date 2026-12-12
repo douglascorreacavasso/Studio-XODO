@@ -1,6 +1,7 @@
 {
   "version": "1.0.15",
   "environment": "V8 isolated; actual cognitive and sorting modules",
+  "initialIssue": "Arrival marked trail as visited, preventing explicit exploration action. Separated visited and explored, added regression.",
   "tests": [
     {
       "name": "initial paused no mutation",
@@ -51,6 +52,10 @@
       "ok": true
     },
     {
+      "name": "arrival and exploration are separate activities",
+      "ok": true
+    },
+    {
       "name": "untrained actor cannot earn",
       "ok": true
     },
@@ -85,16 +90,17 @@
   ],
   "metrics": [
     {
-      "ticks": 126,
+      "ticks": 130,
       "actions": {
-        "move": 54,
+        "move": 56,
         "study": 2,
+        "explore": 1,
         "work": 44,
-        "eat": 11,
+        "eat": 12,
         "rest": 15
       },
       "credits": 200,
-      "food": 89,
+      "food": 88,
       "health": 100,
       "halt": "sem tarefa viável; aguardar orientação",
       "visited": [
