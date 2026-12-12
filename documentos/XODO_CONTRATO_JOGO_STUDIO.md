@@ -1,3 +1,13 @@
+## Edição 34 — memória associativa e grafo de evidências (12/12/2026)
+Documento Mestre: 321 páginas, 319 anteriores preservadas por prefixo original e comparação integral de texto. HTML/PDF/ZIP Ed.33 conferidos pelos hashes publicados. Alinhamento com inteligência individual, contexto e revisão de evidências (pp.164 e 274 do PDF).
+
+- Índice determinístico derivado dos episódios disponíveis: conceitos tipados, relações direcionadas, IDs das fontes, agregação de repetições, ações, origem, local anterior/posterior, campos de contexto permitidos e sinais dos deltas de energia, fome, higiene e moedas. Referências de ID separadas por ação. Busca normalizada, filtro por tipo, ordenação por frequência e consulta de relações; diferenças de sinal não são tratadas como contradições ou causalidade comprovadas.
+- Grafo reconstruído a partir da janela Ed.33 de até 256 episódios, sem novo campo no save. Consulta somente leitura, sem XP ou pagamento. Fontes expiram com a janela; sem inventar o passado. Até 100 conceitos e 30 relações exibidos por seleção. Schema 2, chave Ed.34 e fallback Ed.33. Captura real do roteiro: 14 episódios, 25 conceitos, 46 relações; M001 remete a três fontes.
+- 66 novas verificações (33 por resolução) e 74 regressões Ed.33 (37 por resolução): 140/140 aprovadas em Chromium Linux, 1366x768 e 390x844. Armazenamento simulado; demais bancadas históricas não reexecutadas. Sem identidade física unificada de objetos, retenção durável, captura de tentativas recusadas ou inferência semântica aberta.
+- Entregas locais: HTML SHA-256 aec7a87f843f6eea7303ef7b63d2dcd232399651814af85688426333e331fa37; PDF SHA-256 c56bad8993c5234010c37ca7831c4f55771c48dd034f2b4d77cbce4b68945945; ZIP SHA-256 464b3c51c8168c3bd7b22d6bf4639632e8875bf294fe1adb3ac18affa959c897 (71 arquivos, integridade validada, versões 29–33 preservadas).
+- Próximo: trabalhos cognitivos baseados em experiências próprias com validação e remuneração única, hipóteses contextuais e revisão de evidências. Física e sensores independentes M001 seguem prioridade estrutural. Atualização do Studio exclusivamente documental; não há homologação de plataformas, autonomia contínua ou aprendizagem neural.
+- EN: deterministic evidence graph from bounded episodic records; 140 passing browser checks, not causal inference or a certified 3D release.
+
 ## Edição 33 — memória de experiências e recuperação por pistas (12/12/2026)
 Documento Mestre: 319 páginas; 317 anteriores preservadas por prefixo original e comparação integral de texto. HTML, PDF e ZIP Ed.32 conferidos com hashes registrados. Alinhamento: inteligência individual e comunicação (p.164), dados de uma experiência (p.274). Maquete, modelos corporais e catálogo Studio não alterados.
 
