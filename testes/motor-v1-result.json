@@ -161,5 +161,74 @@
         }
       ]
     }
+  ],
+  "currentRun": {
+    "terrain": {
+      "passed": 40,
+      "total": 40,
+      "failures": []
+    },
+    "surface-contact": {
+      "passed": 22,
+      "total": 22,
+      "failures": []
+    },
+    "materials": {
+      "passed": 30,
+      "total": 30,
+      "failures": []
+    },
+    "environment": {
+      "passed": 27,
+      "total": 27,
+      "failures": []
+    },
+    "lake-buoyancy": {
+      "passed": 24,
+      "total": 24,
+      "failures": []
+    },
+    "vegetation": {
+      "passed": 30,
+      "total": 30,
+      "failures": []
+    },
+    "navigation": {
+      "passed": 13,
+      "total": 13,
+      "failures": []
+    },
+    "perception": {
+      "passed": 12,
+      "total": 12,
+      "failures": []
+    },
+    "motor": {
+      "passed": 12,
+      "total": 12,
+      "failures": []
+    }
+  },
+  "totalPassed": 210,
+  "notRerun": [
+    "foundation",
+    "project-library",
+    "spatial standalone",
+    "group integration",
+    "mechanics",
+    "control",
+    "robot",
+    "learning",
+    "cognition",
+    "autonomy",
+    "historical extras"
+  ],
+  "limitations": [
+    "Author-selected target support and coordinates; no vertical graph planning, autonomous perception or general climbing",
+    "Bounded straight walking and sampled launch/landing candidates; no proof of impossible route",
+    "Landing can be near requested center; actual support and position recorded",
+    "Conservative risk boxes and per-tick simulation; no continuous collision guarantee",
+    "300 static pieces; not full Free01, no moving mechanisms",
+    "UI syntax checked only; no browser, GPU or offline build certification"
   ]
 }
