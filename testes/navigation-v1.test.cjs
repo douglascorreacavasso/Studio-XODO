@@ -1,0 +1,21 @@
+globalThis.Xodo32Geometry=require('../js/v32-geometry.js');const A=require('../js/v1-navigation.js'),R=require('../js/20-runtime.js');
+const tests=function tests(A,R){
+ let tests=[],metrics=[],check=(name,fn)=>{try{if(!fn())throw Error('assertion');tests.push({name,ok:true})}catch(e){tests.push({name,ok:false,error:String(e)})}},throws=fn=>{try{fn();return false}catch{return true}};
+ const piece=(id,x,z,w,d,extra={})=>({id,name:id,type:'box',x,y:.1,z,w,h:2,d,rot:0,color:'#888888',textures:{},...extra});
+ const floor=piece('floor',0,0,12,12,{type:'slab',y:0,h:.1,terrainBase:true}),project=(objects=[])=>({version:1,name:'navigation test',area:12,objects:[floor,...objects],portal:{spawn:{x:-3.75,z:.25}},textures:[],assets:[]});
+ const wall=piece('wall',0,0,.5,6),p=R.profiles[1],q=project([wall]),original=JSON.stringify(q);
+ check('native scene snapshot unmodified',()=>{let s=A.create(q,p,.5,2);A.explore(s,10);return JSON.stringify(q)===original});
+ check('unknown destinations refused',()=>{let s=A.create(q,p,.5,2),id=s.nodes.find(n=>!s.known.has(n.id)).id;return A.plan(s,id)===null&&!A.move(s,id)});
+ check('initial knowledge local',()=>{let s=A.create(q,p,.5,2);return s.known.size>0&&s.known.size<s.nodes.length});
+ check('exploration grows memory',()=>{let s=A.create(q,p,.5,2),n=s.known.size;A.explore(s,30);return s.known.size>n&&s.visited.size>1&&!s.halt});
+ check('actual runtime detour around wall',()=>{let s=A.create(q,p,.5,3);for(let i=0;i<8;i++)A.explore(s,100);let t=s.nodes.find(n=>n.x===3.75&&n.z===.25&&n.y===.1);let a=s.runtime.actor,d=s.distance;let path=A.plan(s,t.id);if(!path||!A.move(s,t.id)||s.halt)return false;let r=A.report(s);metrics.push({nodes:r.nodes,known:r.known.length,visited:r.visited.length,distance:r.distance,ticks:r.ticks,health:r.health,final:r.position,lastRouteDistance:r.distance-d,routeNodes:path.length});return Math.abs(r.position.x-3.75)<1e-5&&r.health===100&&r.distance>7.5});
+ check('complete separating wall unreachable',()=>{let s=A.create(project([piece('wall',0,0,.5,12)]),p,.5,3);for(let i=0;i<4;i++)A.explore(s,100);return !s.halt&&s.nodes.filter(n=>n.x>2).every(n=>!s.visited.has(n.id))});
+ check('hazard strip excluded',()=>{let s=A.create(project([piece('water',0,0,1,12,{h:.2,rule:{action:'water',solid:false}})]),p,.5,3);for(let i=0;i<4;i++)A.explore(s,100);return s.runtime.actor.health===100&&s.nodes.filter(n=>n.x>2).every(n=>!s.visited.has(n.id))});
+ check('anatomy affects narrow corridor',()=>{let scene=project([piece('a',0,-3.3,.5,5.4),piece('b',0,3.3,.5,5.4)]),a=A.create(scene,R.profiles[0],.5,3),b=A.create(scene,R.profiles[3],.5,3);for(let i=0;i<5;i++){A.explore(a,100);A.explore(b,100)}return a.nodes.some(n=>n.x>2&&a.visited.has(n.id))&&!b.nodes.some(n=>n.x>2&&b.visited.has(n.id))});
+ check('moving scene rejected',()=>throws(()=>A.create(project([piece('belt',0,0,1,1,{rule:{action:'conveyor'}})]),p)));
+ check('budget rejected',()=>throws(()=>A.create({...project(Array.from({length:8},(_,i)=>piece('o'+i,0,i,1,1))),area:1000},p,.25,2)));
+ check('report serializable without live maps',()=>{let s=A.create(q,p,.5,2);return JSON.parse(JSON.stringify(A.report(s))).known.length===s.known.size});
+ check('known graph routes adjacent',()=>{let s=A.create(q,p,.5,3);A.explore(s,20);return s.route.every((id,i,a)=>!i||s.edges.get(a[i-1]).includes(id))});
+ return {tests,metrics};
+};
+const r=tests(A,R);console.log(JSON.stringify(r,null,2));process.exitCode=r.tests.some(t=>!t.ok)?1:0;
