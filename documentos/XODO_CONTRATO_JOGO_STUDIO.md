@@ -1,3 +1,14 @@
+## Edição 35 — trabalhos cognitivos com experiências próprias (12/12/2026)
+Documento Mestre: 323 páginas; 321 anteriores preservadas por prefixo original e comparação integral de texto. HTML, PDF e ZIP Ed.34 conferidos com hashes publicados. Alinhamento: Livro Mestre, p.279 do PDF, cruzamento e consolidação de experiências. Maquete, corpos e catálogo Studio preservados.
+
+- Novo trabalho sobre 3–6 episódios confirmados elegíveis, com pelo menos duas ações distintas. Seleção cronológica, cursor sem reutilização de fontes remuneradas, exclusão de tarefas sintéticas, carinho e análises próprias. Agrupa ação, origem, destino e tipo de fonte; preserva IDs e soma deltas de energia, fome, higiene e dinheiro. Validador separado confere partição, unicidade e somatórios. Não infere causalidade.
+- Autorização na residência acordado, custo 2 de energia, +1 fome, reserva final energia >=20 e fome <70; pagamento 2 moedas por análise validada, máximo experimental 16 análises/32 moedas. Plano desatualizado recusado. Os nove trabalhos sintéticos Ed.32 permanecem; receita cognitiva separada e conservação do saldo.
+- Campo opcional experience35 v1, schema 2, chave Ed.35 e fallback Ed.34. Recibos guardam fontes e resultados mesmo após expiração da janela de 256 episódios. Fontes ainda presentes são comparadas à memória; as expiradas não têm auditoria independente. Sem proteção criptográfica contra adulteração coordenada do save.
+- 88 novas verificações (44 por resolução), 66 regressões Ed.34 e 74 regressões Ed.33: 228/228 aprovadas em Chromium Linux, 1366x768 e 390x844. Incluem repetição recusada, saldo, fontes adulteradas, retenção isolada, novo lote e migração. Armazenamento simulado; demais bancadas históricas não reexecutadas.
+- Entregas locais: HTML SHA-256 aa903807733da266878c1a74cf07a6b386fc8f7231f03dc1287dfe06db382e0e; PDF SHA-256 c7fe68dc3c54ac067c583d994d07692823a5615c965dc528ceab93236fa0158c; ZIP SHA-256 efed47b6b8ee67c47c36c043649f94d66a2a9fce372443dd83a7c47876e85221 (90 arquivos, integridade validada, versões 29–34 preservadas).
+- Próximo: hipóteses contextuais, contraprovas e revisão de evidências; experimentos independentes e integração física M001 continuam necessários. Sem autonomia contínua, aprendizagem neural, física real ou homologação nativa. Atualização do Studio apenas documental; código do jogo permanece separado.
+- EN: bounded paid analysis of actual committed game episodes, evidence provenance and duplicate prevention; 228 passing browser checks, no certified 3D runtime.
+
 ## Edição 34 — memória associativa e grafo de evidências (12/12/2026)
 Documento Mestre: 321 páginas, 319 anteriores preservadas por prefixo original e comparação integral de texto. HTML/PDF/ZIP Ed.33 conferidos pelos hashes publicados. Alinhamento com inteligência individual, contexto e revisão de evidências (pp.164 e 274 do PDF).
 
