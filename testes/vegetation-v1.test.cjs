@@ -2,6 +2,7 @@ const A=require('../js/v1-vegetation.js'),F=require('../js/v1-foundation.js');gl
 const tests=function tests(A,F,R){
  const tests=[],metrics=[],check=(name,fn)=>{try{if(!fn())throw Error('assertion');tests.push({name,ok:true})}catch(e){tests.push({name,ok:false,error:String(e)})}},throws=fn=>{try{fn();return false}catch{return true}};
  let f=A.forest(),b=A.barrier(),r=A.route(),tree=A.tree();
+ check('single tree native project',()=>{let p=A.single({height:8,diameter:1.2,crown:4});return p.objects.length===13&&F.encode(p)===JSON.stringify(p)&&p.objects[1].h===8});
  check('deterministic forest',()=>JSON.stringify(f)===JSON.stringify(A.forest()));
  check('seed changes forest',()=>JSON.stringify(f)!==JSON.stringify(A.forest({seed:43})));
  check('invalid seed rejected',()=>throws(()=>A.forest({seed:-1})));
