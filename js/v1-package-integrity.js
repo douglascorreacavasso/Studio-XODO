@@ -55,6 +55,7 @@ function dependencies(p){
 }
 function compatibility(p){
  const required=new Set(['xodo.world.runtime/1']);
+ if(p.worldRules?.edgePolicy!==undefined)required.add('territorial-policy');
  for(const o of p.objects){if(o.mesh)required.add('mesh');if(o.motionCycle)required.add('motion-cycle');if(o.xodoMachine)required.add('experimental-machine');if(o.xodoWater)required.add('experimental-water');if(o.xodoSand)required.add('experimental-sand');if(o.xodoSurface)required.add('experimental-surface');if(o.xodoMaterial)required.add('experimental-material');if(o.xodoVegetation)required.add('vegetation');if(o.availability)required.add('availability');if(o.economy)required.add('economy');if(o.knowledge)required.add('knowledge');}
  return [...required].sort();
 }

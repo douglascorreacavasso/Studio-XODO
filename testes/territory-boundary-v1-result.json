@@ -1,0 +1,243 @@
+{
+  "version": "1.0.24",
+  "base": "11bcea3b80644715ce2ac69f409c823ce1204a4d",
+  "environment": "V8 isolated, actual runtime, motion and availability regression suite; UI syntax only",
+  "total": 56,
+  "passed": 56,
+  "results": [
+    {
+      "name": "legacy unchanged fall",
+      "ok": true
+    },
+    {
+      "name": "explicit fall",
+      "ok": true
+    },
+    {
+      "name": "protected east",
+      "ok": true
+    },
+    {
+      "name": "protected west",
+      "ok": true
+    },
+    {
+      "name": "protected north",
+      "ok": true
+    },
+    {
+      "name": "protected south",
+      "ok": true
+    },
+    {
+      "name": "protected diagonal",
+      "ok": true
+    },
+    {
+      "name": "portal mode protected",
+      "ok": true
+    },
+    {
+      "name": "different body radii",
+      "ok": true
+    },
+    {
+      "name": "unknown policy fails explicitly",
+      "ok": true
+    },
+    {
+      "name": "protected conveyor cannot push actor out",
+      "ok": true
+    },
+    {
+      "name": "recovery returns to safe spawn",
+      "ok": true
+    },
+    {
+      "name": "recovery preserves score flags and health",
+      "ok": true
+    },
+    {
+      "name": "recovery does not revive fatal damage",
+      "ok": true
+    },
+    {
+      "name": "no safe surface fails instead of teleporting",
+      "ok": true
+    },
+    {
+      "name": "hazardous recovery surface rejected",
+      "ok": true
+    },
+    {
+      "name": "explicit portal request at opening",
+      "ok": true
+    },
+    {
+      "name": "portal request idempotent",
+      "ok": true
+    },
+    {
+      "name": "portal request too far",
+      "ok": true
+    },
+    {
+      "name": "portal aperture too narrow",
+      "ok": true
+    },
+    {
+      "name": "portal aperture too low",
+      "ok": true
+    },
+    {
+      "name": "portal missing destination",
+      "ok": true
+    },
+    {
+      "name": "dead cannot request exit",
+      "ok": true
+    },
+    {
+      "name": "policy captured independent of author",
+      "ok": true
+    },
+    {
+      "name": "export retains explicit policy",
+      "ok": true
+    },
+    {
+      "name": "actor footprint rejects outside restore position",
+      "ok": true
+    },
+    {
+      "name": "moving platform cannot carry protected actor outside",
+      "ok": true
+    }
+  ],
+  "regression": [
+    {
+      "name": "default headless gates blocked",
+      "ok": true
+    },
+    {
+      "name": "both requirements unlock",
+      "ok": true
+    },
+    {
+      "name": "only level blocked",
+      "ok": true
+    },
+    {
+      "name": "only anatomy blocked",
+      "ok": true
+    },
+    {
+      "name": "unknown capability blocked",
+      "ok": true
+    },
+    {
+      "name": "invalid context rejected",
+      "ok": true
+    },
+    {
+      "name": "fractional gate blocked",
+      "ok": true
+    },
+    {
+      "name": "malformed gate blocked",
+      "ok": true
+    },
+    {
+      "name": "terrain exception preserved",
+      "ok": true
+    },
+    {
+      "name": "legacy legs inferred",
+      "ok": true
+    },
+    {
+      "name": "snapshot context independent",
+      "ok": true
+    },
+    {
+      "name": "source untouched and author sees all",
+      "ok": true
+    },
+    {
+      "name": "hidden hazard and coin do nothing",
+      "ok": true
+    },
+    {
+      "name": "unlocked hazard and coin work",
+      "ok": true
+    },
+    {
+      "name": "hidden wall no collider",
+      "ok": true
+    },
+    {
+      "name": "visible wall collides",
+      "ok": true
+    },
+    {
+      "name": "hidden moving machinery absent",
+      "ok": true
+    },
+    {
+      "name": "hidden support unavailable",
+      "ok": true
+    },
+    {
+      "name": "hidden lamp absent from render input",
+      "ok": true
+    },
+    {
+      "name": "direct graph filters hidden wall",
+      "ok": true
+    },
+    {
+      "name": "query cannot reinsert hidden wall",
+      "ok": true
+    },
+    {
+      "name": "unlocked graph differs",
+      "ok": true
+    },
+    {
+      "name": "navigation ignores hidden moving machinery",
+      "ok": true
+    },
+    {
+      "name": "navigation rejects visible moving machinery",
+      "ok": true
+    },
+    {
+      "name": "motor ignores hidden machinery",
+      "ok": true
+    },
+    {
+      "name": "motor rejects visible machinery",
+      "ok": true
+    },
+    {
+      "name": "advanced perception memory excludes locked",
+      "ok": true
+    },
+    {
+      "name": "advanced perception sees unlocked",
+      "ok": true
+    },
+    {
+      "name": "perception occlusion excludes hidden wall in scene snapshot",
+      "ok": true
+    }
+  ],
+  "limitations": [
+    "No actual portal transfer or inter-world loader",
+    "Recovery only for void below -3 units; no healing or resurrection",
+    "Existing barrier metadata now enforced; no catalog-wide traversal",
+    "No real browser, GPU or checkpoint execution",
+    "No complete historical regression suite",
+    "Moving platform fixture may reject spawn; not sufficient to certify carried-edge behavior"
+  ]
+}

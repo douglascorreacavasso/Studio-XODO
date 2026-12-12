@@ -17,6 +17,7 @@ function audit(project){
  let raw;
  try{raw=F.encode(project)}catch(e){err('project','native: '+e.message);return {errors,warnings};}
  const p=JSON.parse(raw);
+ try{R.edgePolicy(p)}catch(e){warn('worldRules.edgePolicy',e.message)}
  if(p.portal!=null&&!obj(p.portal))err('portal','invalid record');
  if(p.portal?.spawn!=null){
   const s=p.portal.spawn;
