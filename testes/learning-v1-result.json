@@ -1,0 +1,142 @@
+{
+  "version": "1.0.13",
+  "environment": "V8 isolated, actual mechanical/control/robot plan modules",
+  "initialIssue": "Unmatched contribution test allowed online learning; corrected fixture to use egg anatomy without grip.",
+  "tests": [
+    {
+      "name": "blank memory abstains",
+      "ok": true
+    },
+    {
+      "name": "one demonstration insufficient",
+      "ok": true
+    },
+    {
+      "name": "two correct demonstrations allow decision",
+      "ok": true
+    },
+    {
+      "name": "unobserved color remains unknown",
+      "ok": true
+    },
+    {
+      "name": "wrong demonstration lowers confidence",
+      "ok": true
+    },
+    {
+      "name": "corrective demonstrations recover confidence",
+      "ok": true
+    },
+    {
+      "name": "duplicate observation idempotent",
+      "ok": true
+    },
+    {
+      "name": "conflicting identity rejected",
+      "ok": true
+    },
+    {
+      "name": "invalid result rejected",
+      "ok": true
+    },
+    {
+      "name": "memory roundtrip",
+      "ok": true
+    },
+    {
+      "name": "session memory isolated",
+      "ok": true
+    },
+    {
+      "name": "no start no stock issuance",
+      "ok": true
+    },
+    {
+      "name": "unknown work object waits without reward",
+      "ok": true
+    },
+    {
+      "name": "manual demonstration must reach sensor",
+      "ok": true
+    },
+    {
+      "name": "teaching learns from confirmed human choices only",
+      "ok": true
+    },
+    {
+      "name": "wrong human choice is recorded as failure",
+      "ok": true
+    },
+    {
+      "name": "learned work transfers memory and gives single credit",
+      "ok": true
+    },
+    {
+      "name": "anatomy gate blocks learned action",
+      "ok": true
+    },
+    {
+      "name": "cooperation rewards only confirmed pairs",
+      "ok": true
+    },
+    {
+      "name": "no reward for unmatched human contribution",
+      "ok": true
+    },
+    {
+      "name": "emergency freezes pending decision",
+      "ok": true
+    },
+    {
+      "name": "reused teaching session rejected",
+      "ok": true
+    },
+    {
+      "name": "altered reward detected",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "teaching": 60,
+      "memory": 60,
+      "knowledge": [
+        {
+          "color": "red",
+          "destination": "red",
+          "support": 14,
+          "attempts": 14,
+          "confidence": 0.8823529411764706
+        },
+        {
+          "color": "green",
+          "destination": "green",
+          "support": 21,
+          "attempts": 21,
+          "confidence": 0.9166666666666666
+        },
+        {
+          "color": "blue",
+          "destination": "blue",
+          "support": 25,
+          "attempts": 25,
+          "confidence": 0.9285714285714286
+        }
+      ]
+    },
+    {
+      "cooperation": {
+        "events": 400,
+        "robot": 200,
+        "human": 200,
+        "pairs": 200,
+        "coins": 400,
+        "unpaired": [
+          0,
+          0
+        ],
+        "scans": 2623
+      }
+    }
+  ]
+}
