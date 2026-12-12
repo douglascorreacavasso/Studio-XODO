@@ -112,5 +112,58 @@
       ],
       "experiments": 2
     }
+  ],
+  "currentRun": {
+    "mechanics": {
+      "passed": 26,
+      "total": 26,
+      "failures": []
+    },
+    "control": {
+      "passed": 26,
+      "total": 26,
+      "failures": []
+    },
+    "robot": {
+      "passed": 17,
+      "total": 17,
+      "failures": []
+    },
+    "learning": {
+      "passed": 23,
+      "total": 23,
+      "failures": []
+    },
+    "cognition": {
+      "passed": 19,
+      "total": 19,
+      "failures": []
+    },
+    "autonomy": {
+      "passed": 21,
+      "total": 21,
+      "failures": []
+    }
+  },
+  "totalPassed": 132,
+  "notRerun": [
+    "foundation",
+    "project-library",
+    "spatial",
+    "group integration",
+    "terrain",
+    "surface-contact",
+    "materials",
+    "environment",
+    "lake-buoyancy",
+    "vegetation",
+    "historical extras"
+  ],
+  "limitations": [
+    "Abstract six-node graph, no real 3D movement or obstacle perception",
+    "Priority rules and resources provisional, no general autonomous AI or game save integration",
+    "Work uses existing symbolic learning, not motor learning; study uses existing model",
+    "Maximum 2000 actions per run, finite food/medicine; no replenishment",
+    "UI syntax only; browser, GPU and offline packaging not certified"
   ]
 }
