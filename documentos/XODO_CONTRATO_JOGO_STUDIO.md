@@ -1,3 +1,13 @@
+## Edição 18 — transporte e liquidação de trabalho (12/12/2026)
+Documento Mestre: 289 páginas; 287 anteriores preservadas em texto e raster de baixa resolução. Maquete Ed.17, biblioteca corporal e Studio V33 intactos.
+
+- Protótipo Ed.17 ampliado: duas esteiras com três coletores cada; uma peça por esteira por rodada, percurso 2D cinemático de 1,1 s. Escolha do destino não credita moeda. Somente progresso final autoriza a liquidação interna; cada acerto gera uma moeda para o XODÓ. A segunda esteira usa votos anteriores à rodada; previsão ambígua é recusada.
+- Rodada em trânsito volátil: retorno, deslocamento, importação, reinício ou recarga cancelam sem prêmio ou consumo. Bloqueio de comando repetido durante trânsito e de rodada vencida; chave Ed.18 com fallback Ed.17, schema 2 preservado.
+- Chromium Linux: 46 verificações de navegação e 42 regressões de vida/trabalho, mais 14 testes de transporte em cada uma das resoluções 1366 × 768 e 390 × 844. Total 116 aprovadas; execução inicial de transporte interrompida pelo limite do ambiente após desktop completo e parte do móvel; móvel repetido integralmente com 14/14. Armazenamento simulado, sem certificação de persistência nativa, WebGL, toque físico ou plataformas.
+- Limites: não há fila de múltiplas peças por esteira, estoque físico consumível, alimentação contínua independente, braço articulado, colisão, sensor de coletor ou física 3D. A confirmação é cinemática, não contato físico. Próxima etapa: fila e IDs persistentes, estoque e sensores, integração do braço.
+- Entregas locais: HTML SHA-256 721c83cfcaf8eb5251f1149b9e09b144cf38742d006a30e9b3e631521d880484; PDF SHA-256 c994c3057a27b584c4274172897543ed8b3011e069007894047076087882862d; ZIP SHA-256 d782312960bb195f9ae62cc5185bbde605ad9f913b9be2e1698783e45261cee6. Atualização documental no Studio, não lançamento.
+- EN: two-lane kinematic transport prototype, payout only at trajectory completion, safe cancellation and legacy save fallback; 116 passing checks. No certified physical collection or 3D runtime.
+
 ## Edição 17 — conectividade da ponte M001 (12/12/2026)
 Documento Mestre: 287 páginas; 285 anteriores preservadas por comparação textual e raster de baixa resolução.
 
