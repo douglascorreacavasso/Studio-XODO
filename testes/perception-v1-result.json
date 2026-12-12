@@ -61,5 +61,69 @@
       "ticks": 413,
       "visited": 6
     }
+  ],
+  "currentRun": {
+    "terrain": {
+      "passed": 40,
+      "total": 40,
+      "failures": []
+    },
+    "surface-contact": {
+      "passed": 22,
+      "total": 22,
+      "failures": []
+    },
+    "materials": {
+      "passed": 30,
+      "total": 30,
+      "failures": []
+    },
+    "environment": {
+      "passed": 27,
+      "total": 27,
+      "failures": []
+    },
+    "lake-buoyancy": {
+      "passed": 24,
+      "total": 24,
+      "failures": []
+    },
+    "vegetation": {
+      "passed": 30,
+      "total": 30,
+      "failures": []
+    },
+    "navigation": {
+      "passed": 13,
+      "total": 13,
+      "failures": []
+    },
+    "perception": {
+      "passed": 12,
+      "total": 12,
+      "failures": []
+    }
+  },
+  "totalPassed": 198,
+  "notRerun": [
+    "foundation",
+    "project-library",
+    "spatial standalone",
+    "group integration",
+    "mechanics",
+    "control",
+    "robot",
+    "learning",
+    "cognition",
+    "autonomy",
+    "historical extras"
+  ],
+  "limitations": [
+    "Solid AABB center ray approximation, not mesh raycasting or visual recognition",
+    "Static flat walking only; no jumping, slope transitions or moving obstacle replanning",
+    "5000-piece synthetic mostly non-solid scene, not full Free01 validation",
+    "Candidate count is not measured speedup; runtime movement still uses linear scan",
+    "Budget 3 million cumulative index candidates, no wall-clock or FPS guarantee",
+    "Browser UI syntax only; no standalone game or offline build homologation"
   ]
 }
