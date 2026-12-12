@@ -1,0 +1,165 @@
+{
+  "version": "1.0.18",
+  "environment": "V8 isolated native runtime rehearsal and replay",
+  "initialIssues": [
+    "Walk loop recomputed limit from remaining distance; fixed constant bound",
+    "Ramp spawn invalid; fixture starts on adjacent floor",
+    "Landing now requires exact target footprint after touchdown"
+  ],
+  "tests": [
+    {
+      "name": "bridge across and back without teleport",
+      "ok": true
+    },
+    {
+      "name": "ramp ascent and descent",
+      "ok": true
+    },
+    {
+      "name": "landing footprint rejects edge",
+      "ok": true
+    },
+    {
+      "name": "failed trajectory preserves runtime",
+      "ok": true
+    },
+    {
+      "name": "missing target rejected",
+      "ok": true
+    },
+    {
+      "name": "moving scene refused",
+      "ok": true
+    },
+    {
+      "name": "hazard strip rejects walking",
+      "ok": true
+    },
+    {
+      "name": "gap rejects unsupported walk",
+      "ok": true
+    },
+    {
+      "name": "advanced reaches final trunk and treasure",
+      "ok": true
+    },
+    {
+      "name": "egg cannot jump first trunk",
+      "ok": true
+    },
+    {
+      "name": "route source unchanged",
+      "ok": true
+    },
+    {
+      "name": "report serializes replay commands",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "bridge": {
+        "out": true,
+        "back": true,
+        "ticks": 546,
+        "peak": 1.4999791666666664,
+        "final": {
+          "x": 0,
+          "y": 0.8015624999999997,
+          "z": -5,
+          "vy": 0,
+          "ground": "bridge_draft",
+          "health": 100,
+          "dead": false,
+          "score": 0
+        }
+      }
+    },
+    {
+      "ramp": {
+        "out": true,
+        "back": true,
+        "ticks": 342,
+        "end": {
+          "x": 0,
+          "y": 0.485,
+          "z": 2.5,
+          "vy": 0,
+          "ground": "ramp",
+          "health": 100,
+          "dead": false,
+          "score": 0
+        },
+        "first": [
+          {
+            "mode": "walk",
+            "launch": null,
+            "target": [
+              0,
+              1.485,
+              -2.5
+            ],
+            "ok": true,
+            "reason": "ok",
+            "ticks": 205,
+            "maxY": 1.485
+          }
+        ]
+      }
+    },
+    {
+      "trunks": [
+        {
+          "profile": "ovo",
+          "landed": [],
+          "score": 0,
+          "ticks": 0,
+          "attemptTicks": 137,
+          "last": "anatomia sem salto",
+          "attempts": 1
+        },
+        {
+          "profile": "base",
+          "landed": [
+            "step_0"
+          ],
+          "score": 0,
+          "ticks": 40,
+          "attemptTicks": 1539,
+          "last": "nenhuma trajetória validada no orçamento",
+          "attempts": 19
+        },
+        {
+          "profile": "pernas",
+          "landed": [
+            "step_0",
+            "step_1",
+            "step_2",
+            "step_3"
+          ],
+          "score": 0,
+          "ticks": 326,
+          "attemptTicks": 1765,
+          "last": "nenhuma trajetória validada no orçamento",
+          "attempts": 25
+        },
+        {
+          "profile": "avancado",
+          "landed": [
+            "step_0",
+            "step_1",
+            "step_2",
+            "step_3",
+            "step_4",
+            "step_5"
+          ],
+          "score": 1,
+          "ticks": 525,
+          "attemptTicks": 2251,
+          "last": "ok",
+          "attempts": 29
+        }
+      ]
+    }
+  ]
+}
