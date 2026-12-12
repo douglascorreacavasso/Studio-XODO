@@ -1,0 +1,273 @@
+{
+  "version": "1.0.25",
+  "base": "e8ba4919e9e12524e998f33753589ccf45a715e0",
+  "environment": "V8 isolated; actual runtime/navigation/perception/spatial/geometry; UI syntax only",
+  "total": 46,
+  "passed": 46,
+  "results": [
+    {
+      "name": "legacy global scale",
+      "ok": true
+    },
+    {
+      "name": "fine window retains requested step",
+      "ok": true
+    },
+    {
+      "name": "sector clipped near northeast border",
+      "ok": true
+    },
+    {
+      "name": "sector clipped near opposite border",
+      "ok": true
+    },
+    {
+      "name": "small whole world",
+      "ok": true
+    },
+    {
+      "name": "fine budget rejects instead of coarsening",
+      "ok": true
+    },
+    {
+      "name": "invalid sector center rejected",
+      "ok": true
+    },
+    {
+      "name": "sector requires advanced index",
+      "ok": true
+    },
+    {
+      "name": "fine sector metadata",
+      "ok": true
+    },
+    {
+      "name": "fine graph stays within sector and territory",
+      "ok": true
+    },
+    {
+      "name": "coarse overview genuinely sampled",
+      "ok": true
+    },
+    {
+      "name": "fine corridor route physically traversed and returned",
+      "ok": true
+    },
+    {
+      "name": "coarse graph lacks gap samples",
+      "ok": true
+    },
+    {
+      "name": "closed corridor refuses route",
+      "ok": true
+    },
+    {
+      "name": "blocked wall omitted from fine graph",
+      "ok": true
+    },
+    {
+      "name": "unknown destination remains refused",
+      "ok": true
+    },
+    {
+      "name": "global author analysis does not mutate actor memory",
+      "ok": true
+    },
+    {
+      "name": "original world untouched",
+      "ok": true
+    },
+    {
+      "name": "fine world source coordinates retained",
+      "ok": true
+    },
+    {
+      "name": "hazard excludes fine nodes",
+      "ok": true
+    },
+    {
+      "name": "full world fine mode on small scene",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "coarse": {
+        "authorOnly": true,
+        "approximate": true,
+        "step": 6.25,
+        "cells": 25600,
+        "nodes": 25600,
+        "reachable": 12800,
+        "levels": 1
+      }
+    },
+    {
+      "fine": {
+        "nodes": 968,
+        "known": 570,
+        "ticks": 362,
+        "distance": 4.749999999999999,
+        "reached": {
+          "x": 0.875,
+          "z": 0.125
+        },
+        "returned": true,
+        "health": 100,
+        "grid": {
+          "n": 32,
+          "step": 0.25,
+          "x0": -5,
+          "z0": -4,
+          "span": 8
+        }
+      }
+    }
+  ],
+  "regressions": [
+    {
+      "suite": "testes/navigation-v1.test.cjs",
+      "tests": [
+        {
+          "name": "native scene snapshot unmodified",
+          "ok": true
+        },
+        {
+          "name": "unknown destinations refused",
+          "ok": true
+        },
+        {
+          "name": "initial knowledge local",
+          "ok": true
+        },
+        {
+          "name": "exploration grows memory",
+          "ok": true
+        },
+        {
+          "name": "actual runtime detour around wall",
+          "ok": true
+        },
+        {
+          "name": "complete separating wall unreachable",
+          "ok": true
+        },
+        {
+          "name": "hazard strip excluded",
+          "ok": true
+        },
+        {
+          "name": "anatomy affects narrow corridor",
+          "ok": true
+        },
+        {
+          "name": "moving scene rejected",
+          "ok": true
+        },
+        {
+          "name": "budget rejected",
+          "ok": true
+        },
+        {
+          "name": "report serializable without live maps",
+          "ok": true
+        },
+        {
+          "name": "export retains known node positions only",
+          "ok": true
+        },
+        {
+          "name": "known graph routes adjacent",
+          "ok": true
+        }
+      ],
+      "metrics": [
+        {
+          "nodes": 456,
+          "known": 456,
+          "visited": 456,
+          "distance": 251.5000000000276,
+          "ticks": 9557,
+          "health": 100,
+          "final": {
+            "x": 3.75,
+            "y": 0.1,
+            "z": 0.25
+          },
+          "lastRouteDistance": 14.500000000002473,
+          "routeNodes": 30
+        }
+      ]
+    },
+    {
+      "suite": "testes/perception-v1.test.cjs",
+      "tests": [
+        {
+          "name": "ray detects box",
+          "ok": true
+        },
+        {
+          "name": "ray misses box",
+          "ok": true
+        },
+        {
+          "name": "solid occlusion",
+          "ok": true
+        },
+        {
+          "name": "unblocked line",
+          "ok": true
+        },
+        {
+          "name": "field forward and rear",
+          "ok": true
+        },
+        {
+          "name": "sensor excludes occluded object",
+          "ok": true
+        },
+        {
+          "name": "indexed graph exact equivalence",
+          "ok": true
+        },
+        {
+          "name": "advanced memory remembers seen objects",
+          "ok": true
+        },
+        {
+          "name": "occluded nodes remain unknown",
+          "ok": true
+        },
+        {
+          "name": "advanced detour around occlusion",
+          "ok": true
+        },
+        {
+          "name": "narrow field changes discovery on turn",
+          "ok": true
+        },
+        {
+          "name": "5000-piece static scene indexed analysis",
+          "ok": true
+        }
+      ],
+      "metrics": [
+        {
+          "pieces": 5000,
+          "nodes": 1600,
+          "queries": 70505,
+          "candidates": 112551,
+          "linearEquivalent": 352525000,
+          "ticks": 413,
+          "visited": 6
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Two resolutions: coarse author overview and fine fixed spawn sector, not a connected hierarchical path graph",
+    "No automatic sector transitions, dynamic refinement or streaming",
+    "Flat static graph only; existing motor rehearsal handles vertical trials separately",
+    "No browser, GPU, installer, complete catalog or standalone game validation"
+  ]
+}
