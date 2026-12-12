@@ -1,7 +1,7 @@
 /* Studio XODÓ — foundation 1.0.1: native contract and local checkpoint journal. */
 (function(root){const api=(function createFoundation(){
   'use strict';
-  const types=new Set('box slab wall ramp cylinder stairs cone sphere tri hexprism octprism pentprism starprism trapezoid rounded'.split(' '));
+  const types=new Set('box slab wall ramp cylinder stairs cone sphere tri hexprism octprism pentprism starprism trapezoid rounded mesh'.split(' '));
   const fail=(field,msg)=>{throw new Error(field+': '+msg)};
   function validate(p){
     if(!p||typeof p!=='object'||Array.isArray(p))fail('project','objeto esperado');
@@ -16,6 +16,12 @@
       if(!o||typeof o.id!=='string'||!o.id.trim())fail(f+'.id','identificador ausente');
       if(ids.has(o.id))fail(f+'.id','duplicado: '+o.id);ids.add(o.id);
       if(!types.has(o.type))fail(f+'.type','forma não suportada');
+      if(o.type==='mesh'){
+        const m=o.mesh;
+        if(!m||!Array.isArray(m.v)||!Array.isArray(m.f)||m.v.length>60000||m.f.length>30000||
+           !m.v.every(v=>Array.isArray(v)&&v.length===3&&v.every(Number.isFinite))||
+           !m.f.every(face=>Array.isArray(face)&&face.length>=3&&face.length<=100&&face.every(i=>Number.isInteger(i)&&i>=0&&i<m.v.length)))fail(f+'.mesh','malha inválida');
+      }
       for(const k of ['x','y','z','w','h','d','rot'])if(!Number.isFinite(o[k])||(['w','h','d'].includes(k)&&o[k]<=0))fail(f+'.'+k,'medida inválida');
       if(typeof o.color!=='string'||!/^#[0-9a-f]{6}$/i.test(o.color))fail(f+'.color','cor inválida');
     }
