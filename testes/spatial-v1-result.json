@@ -324,5 +324,29 @@
     "5000 editor cap unchanged",
     "Mesh shape preserved, no new mesh physics",
     "UI/browser/offline build not homologated"
+  ],
+  "integration": [
+    {
+      "name": "group translation clear",
+      "ok": true
+    },
+    {
+      "name": "group translation blocked",
+      "ok": true
+    },
+    {
+      "name": "negative y rejected",
+      "ok": true
+    },
+    {
+      "name": "no mutation of original",
+      "ok": true
+    }
+  ],
+  "syntaxChecked": [
+    "js/10-context.js",
+    "js/02-groups.js",
+    "js/v32-editor.js",
+    "js/v1-spatial-ui.js"
   ]
 }
