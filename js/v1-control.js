@@ -32,7 +32,7 @@ function preset(){return {version:1,nodes:[
  {id:'power',type:'input',in:[]},{id:'run',type:'input',in:[]},{id:'presence0',type:'input',in:[]},{id:'presence1',type:'input',in:[]},{id:'permit',type:'and',in:['power','run']},{id:'motor',type:'relay',in:['permit']},{id:'delay0',type:'timer',in:['presence0'],limit:3},{id:'delay1',type:'timer',in:['presence1'],limit:3},{id:'sort0',type:'and',in:['motor','delay0']},{id:'sort1',type:'and',in:['motor','delay1']},{id:'feed0',type:'relay',in:['motor']},{id:'feed1',type:'relay',in:['motor']}]}}
 function create(graph=preset(),config=M.defaults()){
  const order=compile(graph);for(let id of ['motor','sort0','sort1','feed0','feed1'])assert(order.some(n=>n.id===id),'Saída obrigatória ausente: '+id);
- return {graph:JSON.parse(JSON.stringify(graph)),order,memory:Object.create(null),values:Object.create(null),machine:M.create(config),emergency:false,armed:false,scans:0,fault:null,startHeld:false};
+ return {graph:JSON.parse(JSON.stringify(graph)),order,memory:Object.create(null),values:Object.create(null),machine:{...M.create(config),paused:true},emergency:false,armed:false,scans:0,fault:null,startHeld:false};
 }
 function scan(s,cmd={}){
  s.scans++;let startEdge=cmd.start===true&&!s.startHeld;s.startHeld=cmd.start===true;
