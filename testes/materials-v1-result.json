@@ -1,0 +1,174 @@
+{
+  "version": "1.0.6",
+  "environment": "V8 isolated, actual runtime push loop",
+  "tests": [
+    {
+      "name": "box volume",
+      "ok": true
+    },
+    {
+      "name": "sphere volume",
+      "ok": true
+    },
+    {
+      "name": "cylinder volume",
+      "ok": true
+    },
+    {
+      "name": "cone volume",
+      "ok": true
+    },
+    {
+      "name": "ramp volume",
+      "ok": true
+    },
+    {
+      "name": "unknown mesh rejected",
+      "ok": true
+    },
+    {
+      "name": "negative dimension rejected",
+      "ok": true
+    },
+    {
+      "name": "invalid density rejected",
+      "ok": true
+    },
+    {
+      "name": "invalid friction rejected",
+      "ok": true
+    },
+    {
+      "name": "mass cubic scale",
+      "ok": true
+    },
+    {
+      "name": "weight not mass",
+      "ok": true
+    },
+    {
+      "name": "apply preserves metadata and does not mutate",
+      "ok": true
+    },
+    {
+      "name": "rolling resistance smaller than sliding",
+      "ok": true
+    },
+    {
+      "name": "incline requires more effort",
+      "ok": true
+    },
+    {
+      "name": "heavy sphere exceeds egg force",
+      "ok": true
+    },
+    {
+      "name": "advanced can move intermediate sphere",
+      "ok": true
+    },
+    {
+      "name": "old object push behavior unchanged",
+      "ok": true
+    },
+    {
+      "name": "invalid marked material fails closed",
+      "ok": true
+    },
+    {
+      "name": "half submerged sphere",
+      "ok": true
+    },
+    {
+      "name": "steel sinks",
+      "ok": true
+    },
+    {
+      "name": "neutral buoyancy",
+      "ok": true
+    },
+    {
+      "name": "buoyancy rejects ellipsoid",
+      "ok": true
+    },
+    {
+      "name": "impulse inverse mass",
+      "ok": true
+    },
+    {
+      "name": "pressure",
+      "ok": true
+    },
+    {
+      "name": "invalid pressure",
+      "ok": true
+    },
+    {
+      "name": "float cap inversion across 99 densities",
+      "ok": true
+    },
+    {
+      "name": "force monotonic across 1000 sizes",
+      "ok": true
+    },
+    {
+      "name": "runtime export marked metadata only",
+      "ok": true
+    },
+    {
+      "name": "actual runtime heavy push blocked",
+      "ok": true
+    },
+    {
+      "name": "actual runtime light push allowed",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "floatCases": 99,
+      "maxFractionError": 4.440892098500626e-16
+    },
+    {
+      "preset": "foam",
+      "mass": 0.07853981633974481,
+      "weight": 0.7696902001294992,
+      "rollingForce": 0.06157521601035994,
+      "floating": "float"
+    },
+    {
+      "preset": "wood",
+      "mass": 0.34033920413889424,
+      "weight": 3.3353242005611636,
+      "rollingForce": 0.11673634701964074,
+      "floating": "float"
+    },
+    {
+      "preset": "stone",
+      "mass": 1.361356816555577,
+      "weight": 13.341296802244655,
+      "rollingForce": 0.5336518720897862,
+      "floating": "sink"
+    },
+    {
+      "preset": "steel",
+      "mass": 4.084070449666731,
+      "weight": 40.02389040673397,
+      "rollingForce": 0.8004778081346794,
+      "floating": "sink"
+    },
+    {
+      "preset": "glass",
+      "mass": 1.308996938995747,
+      "weight": 12.828170002158322,
+      "rollingForce": 0.19242255003237482,
+      "floating": "sink"
+    },
+    {
+      "preset": "luminous",
+      "mass": 0.9424777960769379,
+      "weight": 9.236282401553993,
+      "rollingForce": 0.2770884720466198,
+      "floating": "sink"
+    }
+  ]
+}
