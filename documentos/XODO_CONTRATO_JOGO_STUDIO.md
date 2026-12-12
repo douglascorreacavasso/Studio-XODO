@@ -1,3 +1,14 @@
+## Edição 15 — integração do quarto, M001 e trabalho (12/12/2026)
+Documento Mestre consolidado: 282 páginas. As 279 páginas anteriores foram preservadas por comparação de texto e renderização em baixa resolução. Studio V33, biblioteca corporal e maquete M001 V05 não modificados.
+
+- Protótipo HTML autocontido: conserva nascimento e cuidados Ed.14, acrescenta entrada e retorno gratuitos do M001, duas vistas renderizadas da maquete, estação de trabalho, saldo e histórico compartilhados, hibernação manual e migração do save. O visualizador 3D V05 e catálogo de 413 conceitos permanecem separados no pacote.
+- Ensino por associação discreta: matriz de votos cor/destino baseada em classificações corretas; dois exemplos positivos de cada cor habilitam a segunda esteira. XODÓ usa maior voto não ambíguo. Cada acerto gera uma moeda para a criatura; dois acertos pagam duas; rodada vencida é rejeitada. Consumo de energia e fome limitam trabalho. Não constitui visão ou controle motor aprendido.
+- Save schema 2 e chave distinta: preserva save legado e valida indicadores, conservação de alimento e dados do trabalho. Hibernação simulada manualmente no quarto após 14 dias, sem renda offline. Sem relógio civil seguro, nem proteção contra edição deliberada de arquivo local.
+- 42 verificações de interface/lógica aprovadas (21 em 1366 x 768 e 21 em 390 x 844), mais 22 testes de regressão da referência Python Ed.13. Chromium Linux; navegação HTTP bloqueada pelo ambiente; conteúdo em memória e localStorage simulado. Exportação/importação JSON verificadas, persistência nativa e dispositivos físicos não homologados.
+- Próximo marco: integrar GLB de corpo e M001, colisores, movimento e coleta física; depois sensores reais do motor e políticas motoras. A interface atual é SVG e imagens renderizadas com animação ilustrativa das esteiras, não uma cena 3D jogável.
+- Entregas locais: XODO_Documento_Mestre_Ed15.pdf SHA-256 4b149d2ffe055f5e6bcbe101ff8b3456790e4967eae1357254bdd618cfe07bb2; XODO_Prototipo_Integrado_Ed15.html SHA-256 e5983ee0b6185c9e801ef31d2a1e72d86be493614a7552197c7287a627b0dd94; ZIP com fontes, versões anteriores e evidências SHA-256 f4c970c8c97d17bc825c0b8b224c63de11498db1b74fd45a928a413d5dd9f5ca. Atualização no Studio apenas documental.
+- EN: integrated experimental life/work prototype with free portal and return, learned color-to-bin votes, shared wallet and save migration. 64 isolated checks passed; no native persistence, physics or platform certification.
+
 ## Edição 14 — nascimento interativo (12/12/2026)
 Documento Mestre: 279 páginas; 275 anteriores preservadas, verificadas por comparação de texto e renderização de baixa resolução. Studio V33, M001 V05, GLB e catálogos existentes não modificados.
 
