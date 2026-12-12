@@ -219,5 +219,45 @@
     "Scripted controller does not demonstrate learned motor behavior or prove no alternative route for weaker profiles",
     "Decorative foliage is non-solid; no new ecological simulation, instancing or shadow renderer",
     "Browser and standalone game not homologated"
+  ],
+  "currentRun": {
+    "terrain": {
+      "passed": 40,
+      "total": 40,
+      "failures": []
+    },
+    "surface-contact": {
+      "passed": 22,
+      "total": 22,
+      "failures": []
+    },
+    "materials": {
+      "passed": 30,
+      "total": 30,
+      "failures": []
+    },
+    "environment": {
+      "passed": 27,
+      "total": 27,
+      "failures": []
+    },
+    "lake-buoyancy": {
+      "passed": 24,
+      "total": 24,
+      "failures": []
+    },
+    "vegetation": {
+      "passed": 30,
+      "total": 30,
+      "failures": []
+    }
+  },
+  "totalPassed": 173,
+  "notRerun": [
+    "foundation",
+    "project-library",
+    "spatial",
+    "group integration",
+    "additional historical tests not in six scripts"
   ]
 }
