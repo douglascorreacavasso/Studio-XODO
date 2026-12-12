@@ -6,6 +6,7 @@ function create(project,profile,spacing=.5,radius=2,options={}){
  assert(project&&Number.isFinite(project.area)&&project.area>=2&&project.area<=1000&&Array.isArray(project.objects)&&project.objects.length<=(options.advanced?5000:300),'Bancada excede limite de peças');
  assert(profile&&[profile.diameter,profile.height,profile.speed,profile.step].every(Number.isFinite)&&profile.diameter>0&&profile.height>0&&profile.speed>0,'Perfil inválido');
  assert(Number.isFinite(spacing)&&spacing>=.25&&spacing<=10&&Number.isFinite(radius)&&radius>=spacing&&radius<=20,'Grade ou raio inválido');
+ if(options.advanced)assert(Number.isFinite(options.fov??360)&&(options.fov??360)>=30&&(options.fov??360)<=360,'Campo visual inválido');
  const n=Math.min(160,Math.ceil(project.area/spacing));assert(options.advanced||n*n*Math.max(1,project.objects.length)<=180000,'Grade excede orçamento; aumente espaçamento');
  assert(!project.objects.some(o=>R.motion(o)||o.motionCycle||['conveyor','push','socket'].includes(o.rule?.action)),'Máquinas e objetos móveis ainda não homologados');
  let runtime=R.create(project,profile),p=runtime.profile,objects=runtime.objects;
@@ -40,7 +41,7 @@ function drive(s,target){let a=s.runtime.actor,p=s.profile,beforeHealth=a.health
  let x=a.x,z=a.z;if(l>eps)s.heading=Math.atan2(dx,dz);R.update(s.runtime,1/60,{x:dx/Math.max(l,p.speed/60),z:dz/Math.max(l,p.speed/60)});s.ticks++;s.distance+=Math.hypot(a.x-x,a.z-z);
  if(a.dead||a.health<beforeHealth||Math.abs(a.y-target.y)>.05){s.halt='dano ou perda de apoio';return false}}
  s.halt='trajeto bloqueado no runtime';return false}
-function move(s,target){if(s.halt)return false;let path=plan(s,target);if(!path)return false;s.route=path.slice();for(let id of path.slice(1)){if(!drive(s,s.byId.get(id)))return false;s.current=id;reveal(s)}return true}
+function move(s,target){if(s.halt)return false;let path=plan(s,target);if(!path)return false;s.route=path.slice();for(let id of path.slice(1)){if(!drive(s,s.byId.get(id)))return false;s.current=id;try{reveal(s)}catch(e){s.halt=e.message;return false}}return true}
 function explore(s,limit=1){assert(Number.isInteger(limit)&&limit>=1&&limit<=100,'Limite de exploração inválido');for(let i=0;i<limit&&!s.halt;i++){let p=search(s,id=>!s.visited.has(id));if(!p||!move(s,p.at(-1)))break}return s}
 function look(s,heading){if(!s.vision||!Number.isFinite(heading))throw Error('Visão avançada necessária');s.heading=heading;reveal(s);return s}
 function report(s){return {version:1,...(s.vision?{perception:{fov:s.fov,heading:s.heading,nearest:s.nearest,objects:[...s.seenObjects.values()],index:{...s.ix.stats}}}:{}),profile:s.profile.id,spacing:s.spacing,radius:s.radius,nodes:s.nodes.length,known:[...s.known],knownPositions:[...s.known].map(id=>({...s.byId.get(id)})),visited:[...s.visited],discoveries:JSON.parse(JSON.stringify(s.discoveries)),distance:s.distance,energyEstimate:s.distance*(1+s.profile.diameter),ticks:s.ticks,health:s.runtime.actor.health,halt:s.halt,position:{x:s.runtime.actor.x,y:s.runtime.actor.y,z:s.runtime.actor.z},route:s.route.slice()}}
