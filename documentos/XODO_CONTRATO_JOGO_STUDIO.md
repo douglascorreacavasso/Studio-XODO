@@ -1,3 +1,13 @@
+## Edição 19 — abastecimento e filas cadenciadas (12/12/2026)
+Documento Mestre: 291 páginas; 289 anteriores preservadas por comparação textual e raster de baixa resolução. Studio V33, maquete Ed.17 e biblioteca corporal preservados.
+
+- Protótipo Ed.18 ampliado com modo opcional de alimentação automática: até três peças por esteira, avanço de 0,8 s à decisão, espera pelo jogador, coleta em 1,1 s e reposição automática da cabeça da fila. Até seis peças em cooperação; as duas esteiras continuam liquidando rodadas juntas. Modo clássico mantido.
+- IDs lógicos M001-rodada-esteira derivados do contador persistido; fila volátil e retomada explícita. Estoque separado do modo clássico: 2.411 por lote, debitado somente na liquidação (inclusive erros). Reposição gratuita experimental quando restam menos de duas peças, preservando o saldo. Campo opcional work.stream no schema 2; fallback Ed.18.
+- 154 verificações aprovadas no Chromium Linux: 46 navegação, 42 vida/trabalho, 28 transporte clássico, 38 filas (19 por resolução). Execução conjunta atingiu limite durante transporte móvel; 14 testes móveis repetidos integralmente e aprovados. Fixture de cooperação nos testes de fila; ensino pela interface exercitado na regressão. localStorage simulado.
+- Limites: não há alimentação física da pilha, processamento independente de múltiplas peças, braços articulados, sensores físicos, WebGL homologado, persistência nativa ou plataformas certificadas. Próxima prioridade: mecanismo de braço e sensor de chegada, integrados ao transporte, sem substituir o modo anterior.
+- Entregas locais: HTML SHA-256 2ba1056913b9b22aa56ec620cd8e33a25d67397eda1be1a2419587453b2fbd22; PDF SHA-256 694e62bf8201286871da37ea8cf9d596c5ef1eaf6d49ff8f091292a1cb1d6ca6; ZIP SHA-256 af5cce035d9509269125d5de45c4515f5f3837eef2e440da4a33651d45dd072b. Atualização do Studio limitada à documentação.
+- EN: optional staged automatic feeder and three-piece buffers per belt, conserved logical stock and stable logical IDs; 154 passing checks. No certified 3D runtime or release.
+
 ## Edição 18 — transporte e liquidação de trabalho (12/12/2026)
 Documento Mestre: 289 páginas; 287 anteriores preservadas em texto e raster de baixa resolução. Maquete Ed.17, biblioteca corporal e Studio V33 intactos.
 
