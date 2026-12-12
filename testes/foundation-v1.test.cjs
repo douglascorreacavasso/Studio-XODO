@@ -1,0 +1,25 @@
+const fs=require('node:fs');const path=require('node:path');const api=require('../js/v1-foundation.js');
+const runTests=function runTests(api, fixtures){
+  const results=[]; const check=(name,fn)=>{try{if(!fn())throw Error('assertion');results.push({name,ok:true})}catch(e){results.push({name,ok:false,error:String(e)})}};
+  const throws=fn=>{try{fn();return false}catch{return true}};
+  const sample={version:1,name:'teste',area:6,objects:[{id:'a',type:'box',x:0,y:0,z:0,w:1,h:1,d:1,rot:0,color:'#123456'}],textures:[],assets:[],extra:{future:[1,'á']}};
+  const cp=x=>JSON.parse(JSON.stringify(x));
+  const mem=()=>{const m=new Map();return {m,failKey:null,getItem(k){return m.has(k)?m.get(k):null},setItem(k,v){if(k===this.failKey)throw Error('quota/interruption');m.set(k,v)}}};
+  check('native round trip + metadata',()=>api.encode(sample)===JSON.stringify(sample));
+  for(const [name,change] of [['duplicate',p=>p.objects.push(cp(p.objects[0]))],['version',p=>p.version=999],['area',p=>p.area=1001],['negative dimension',p=>p.objects[0].w=-1],['nonfinite',p=>p.objects[0].x=Infinity],['unknown type',p=>p.objects[0].type='future'],['invalid color',p=>p.objects[0].color='red'],['missing arrays',p=>delete p.assets],['nonserializable metadata',p=>p.extra.bad=undefined],['nested infinity',p=>p.extra.bad=Infinity]])check('reject '+name,()=>{let p=cp(sample);change(p);return throws(()=>api.encode(p))});
+  check('empty journal',()=>api.journal(mem()).recover()===null);
+  check('save and recover revision',()=>{let j=api.journal(mem());return j.save(sample)===1&&j.recover().raw===JSON.stringify(sample)});
+  check('second revision',()=>{let j=api.journal(mem());j.save(sample);let p=cp(sample);p.name='next';return j.save(p)===2&&j.recover().project.name==='next'});
+  check('slot quota preserves old',()=>{let s=mem(),j=api.journal(s);j.save(sample);s.failKey='xodo.foundation.v1.slot1';return throws(()=>j.save({...sample,name:'next'}))&&j.recover().seq===1});
+  check('head interruption preserves committed revision',()=>{let s=mem(),j=api.journal(s);j.save(sample);s.failKey='xodo.foundation.v1.head';return throws(()=>j.save({...sample,name:'next'}))&&j.recover().seq===1});
+  check('uncommitted first slot not recovered',()=>{let s=mem(),j=api.journal(s);s.failKey='xodo.foundation.v1.head';return throws(()=>j.save(sample))&&j.recover()===null});
+  check('corrupt active fallback',()=>{let s=mem(),j=api.journal(s);j.save(sample);j.save({...sample,name:'next'});s.m.set('xodo.foundation.v1.slot1','bad');let r=j.recover();return r.seq===1&&r.fallback&&r.project.name==='teste'});
+  check('save after fallback preserves good slot',()=>{let s=mem(),j=api.journal(s);j.save(sample);j.save({...sample,name:'next'});s.m.set('xodo.foundation.v1.slot1','bad');return j.save({...sample,name:'third'})===3&&j.recover().project.name==='third'});
+  check('both slots corrupt reject',()=>{let s=mem(),j=api.journal(s);j.save(sample);j.save(sample);s.m.set('xodo.foundation.v1.slot0','bad');s.m.set('xodo.foundation.v1.slot1','bad');return throws(()=>j.recover())&&throws(()=>j.save(sample))});
+  check('corrupt head rejects without overwrite',()=>{let s=mem(),j=api.journal(s);s.m.set('xodo.foundation.v1.head','bad');return throws(()=>j.save(sample))&&s.m.get('xodo.foundation.v1.head')==='bad'});
+  check('invalid candidate does not replace checkpoint',()=>{let j=api.journal(mem());j.save(sample);return throws(()=>j.save({...sample,version:9}))&&j.recover().seq===1});
+  check('100 sequential snapshots',()=>{let j=api.journal(mem());for(let i=1;i<=100;i++)if(j.save({...sample,name:String(i)})!==i||j.recover().project.name!==String(i))return false;return true});
+  for(const [name,p] of fixtures)check('real fixture '+name,()=>{let j=api.journal(mem());j.save(p);return j.recover().raw===JSON.stringify(p)});
+  return results;
+};
+const files=["mundos/v23world2.json","mundos/t00.json","mundos/v31island.json"];const fixtures=files.map(f=>[f,JSON.parse(fs.readFileSync(path.join(__dirname,'..',f),'utf8'))]);const results=runTests(api,fixtures);console.log(JSON.stringify(results,null,2));process.exitCode=results.some(x=>!x.ok)?1:0;
