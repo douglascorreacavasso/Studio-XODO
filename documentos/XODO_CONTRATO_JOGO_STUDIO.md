@@ -1,3 +1,14 @@
+## Edição 10 — engenharia motora (12/12/2026)
+Documento Mestre: 258 páginas, 252 anteriores preservadas (texto e comparação de renderização em baixa resolução). Sem alterações nos assets do Studio, nos GLB Ed.09 ou na maquete M001 V05.
+
+- Inspeção B02: raio 0,16 u, bitola 0,64 u, soma das massas propostas 41,7649 kg. Massa e escala não calibradas. Duas rodas sem terceiro apoio declarado: avaliar apoio adicional ou equilíbrio ativo. Ombro Y e cotovelo X na convenção Z-up: o ensaio planar 2R não representa o braço espacial original.
+- Referência analítica: cinemática diferencial exata para comandos constantes, margem de tração quasi-estática, colisão segmento/disco, IK planar com limites, sustentação ideal da garra, apoio estático retangular, altura balística e energia simplificada.
+- Testes: 27 casos unittest aprovados, incluindo 1.000 amostras de integração e 1.000 de cinemática inversa; hashes dos oito GLB conferidos. MuJoCo/PyBullet não instalados no ambiente. Não se trata de solver 3D, simulação de contatos, treino neural, homologação do jogo ou instaladores.
+- Critério futuro: cenas de contato e convergência, marcha, impulso, aterrissagem, garra espacial e avaliação dos percursos M001. Preservar ponte, baú, estoque, montanha e regras de pagamento.
+- Referências: [Modern Robotics](https://modernrobotics.northwestern.edu/chapters/chapter13/), [MuJoCo Modeling](https://mujoco.readthedocs.io/en/stable/modeling.html), [MIT Underactuated Robotics](https://underactuated.mit.edu/).
+- Arquivos locais entregues na conversa: XODO_Documento_Mestre_Ed10.pdf (SHA-256 cc6e590e4e9c0651e9507889c53e9fbc91e82c47fda0c928558de244dae217b8), XODO_Bancada_Motora_Ed10.py e log. Não confundir com lançamento do Studio.
+- EN: analytical reference bench, 27 passing tests, 2,000 deterministic samples in two tests. No dynamic physics or platform certification.
+
 ## Edição 09 — biblioteca corporal experimental (12/12/2026)
 Documento Mestre consolidado: 252 páginas. Preservadas 244 páginas da Ed.08, verificadas por texto e renderização. M001 V05 e Studio V33 não modificados.
 
