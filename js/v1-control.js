@@ -34,7 +34,7 @@ function create(graph=preset(),config=M.defaults()){
  const order=compile(graph);for(let id of ['motor','sort0','sort1','feed0','feed1'])assert(order.some(n=>n.id===id),'Saída obrigatória ausente: '+id);
  return {graph:JSON.parse(JSON.stringify(graph)),order,memory:Object.create(null),values:Object.create(null),machine:{...M.create(config),paused:true},emergency:false,armed:false,scans:0,fault:null,startHeld:false};
 }
-function scan(s,cmd={}){
+function scan(s,cmd={},sorter=null){
  s.scans++;let startEdge=cmd.start===true&&!s.startHeld;s.startHeld=cmd.start===true;
  if(cmd.emergency===true){s.emergency=true;s.armed=false}
  if(cmd.power!==true||cmd.run!==true)s.armed=false;
@@ -48,7 +48,7 @@ function scan(s,cmd={}){
  if(!allow)return s;
  if(!M.audit(s.machine)){s.fault='Falha de conservação/espaçamento';s.armed=false;s.machine.paused=true;return s}
  for(let lane=0;lane<2;lane++){
-  let hit=hits[lane];if(hit&&q.values['sort'+lane])M.choose(s.machine,lane,hit.id,hit.color);
+  let hit=hits[lane];if(hit&&q.values['sort'+lane]){let dest=sorter?sorter(lane,hit,s):hit.color;if(dest!==null&&dest!==undefined)M.choose(s.machine,lane,hit.id,dest);}
   if(q.values['feed'+lane])M.feed(s.machine,lane);
  }
  M.step(s.machine);
