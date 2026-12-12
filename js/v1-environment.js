@@ -44,6 +44,11 @@ function sandMesh(s,T){
  validSand(s);let t=T.create(s.area,s.n,.05);t.heights=t.heights.map((_,k)=>{let i=k%(s.n+1),j=Math.floor(k/(s.n+1)),sum=0,count=0;for(let y of [j-1,j])for(let x of [i-1,i])if(x>=0&&x<s.n&&y>=0&&y<s.n){sum+=s.depths[y*s.n+x];count++}return .05+sum/count});
  let o=T.mesh(t,'sand_draft','#c5a56b');o.name='Camada superficial de areia (visual)';o.xodoSand={version:1,layer:JSON.parse(JSON.stringify(s))};return o;
 }
-function project(o){return {version:1,name:o.name,area:Math.max(2,o.w,o.d),objects:[o],textures:[],assets:[],plan:[],portal:null,terrain:null}}
+function project(o){
+ const area=Math.min(1000,Math.max(2,o.w,o.d)+(validWater(o)?2:0));
+ let objects=[o];
+ if(validWater(o)){objects=[{...o,y:.1},{id:o.id+'_floor',name:'Piso de ensaio',type:'slab',x:0,y:0,z:0,w:area,h:.1,d:area,rot:0,color:'#b6ab94',textures:{},body:'static',terrainBase:true}]}
+ return {version:1,name:o.name,area,objects,textures:[],assets:[],plan:[],portal:null,terrain:null}
+}
 return Object.freeze({water,validWater,immersion,flow,sand,validSand,volume,footprint,relax,sandMesh,project});
 })();if(typeof module==='object'&&module.exports)module.exports=api;else root.XodoEnvironment=api;})(globalThis);
