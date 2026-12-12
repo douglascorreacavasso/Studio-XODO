@@ -1,3 +1,15 @@
+# V1.0.8 — Lagos irregulares e bancada de flutuação (12/12/2026)
+
+Território > Oficina de água e areia: novo modelo de lago radial irregular, semente determinística, largura, comprimento, profundidade, irregularidade e corrente local. Contorno, malha fechada e cálculo de volume coerentes; imersão e corrente usam a posição no polígono e não todo o retângulo envolvente. Edição incompatível da malha invalida a zona experimental; danos de água irregular não se aplicam fora do contorno. Exportação runtime inclui malha e metadados para importador futuro. Água retangular, areia superficial e mundos existentes preservados. O lago não gera leito escavado automaticamente: usa piso de ensaio separado. Sem ilhas, furos, rede de rios, solver de fluidos ou superfície ondulante.
+
+Território > Bancada de flutuação: esfera única em fluido imóvel, empuxo proporcional ao volume submerso, gravidade 9,8, amortecimento, fundo rígido e passo 1/120 s; parâmetros e trajetória exportáveis. Não desloca objetos no simulador principal. Densidades e forças em unidades experimentais do jogo. UI verificada sintaticamente, não homologada em navegador físico.
+
+Evidência da rodada: 26 verificações novas e 119 regressões físicas (40 relevo, 22 contato, 30 materiais, 27 ambiente), total 145/145 nesta execução. As demais bancadas de persistência e geometria não foram repetidas nesta rodada. Lago 12 × 18 × 2 u, semente 42: volume 266,4518967 u³, deslocamento da corrente 1 u em 60 atualizações. Esfera de raio 0,5 em água de 3 u, razão de densidade 0,5: centro final 3 u; razão 2: centro final 0,5 u (fundo). Sem homologação do jogo, desempenho gráfico, instaladores ou pacote offline.
+
+Reproduzir: `node testes/lake-buoyancy-v1.test.cjs` e bancadas físicas anteriores; duas verificações adicionais registradas no relatório `testes/lake-buoyancy-v1-result.json`.
+
+EN: deterministic irregular lake, polygon-based current/immersion, isolated buoyancy trajectory bench. 145 checks passed in this round; no full fluid dynamics or game certification.
+
 # V1.0.7 — Oficina de água e areia (12/12/2026)
 
 Território > Oficina de água e areia. Bancada independente de água retangular: largura, comprimento, profundidade, densidade, arrasto e velocidade de corrente local X/Z. Exporta projeto com piso de ensaio e água não sólida. O simulador cinemático aplica deslocamento horizontal da corrente e redução de movimento proporcionais à fração de altura do corpo submersa, em objetos explicitamente marcados. Zonas sobrepostas não somam correntes; escolhe maior imersão (empate: ordem dos objetos). A rotação transforma a corrente para o mundo. Densidade é metadado; flutuação analítica da V1.0.6 continua separada. Não há natação, solver de fluidos, onda, vazão conservativa ou lago irregular. Água antiga permanece inalterada.
