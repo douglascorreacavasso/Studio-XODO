@@ -7,7 +7,7 @@ const risk={home:0,kitchen:0,lab:0,work:0,trail:0,cliff:80},profiles=['ovo','bas
 function create({id='autonomy',cognition=C.create(),profile='avancado',energy=85,hunger=15,health=100,food=20,medicine=3,stock=120}={}){
  C.validate(cognition);assert(profiles.includes(profile)&&[energy,hunger,health].every(v=>Number.isInteger(v)&&v>=0&&v<=100)&&Number.isInteger(food)&&food>=0&&food<=5000&&Number.isInteger(medicine)&&medicine>=0&&medicine<=500,'Estado inicial inválido');
  let work=L.create({id,mode:'work',knowledge:cognition.demonstrations,machine:M.defaults({stock,length:3,speed:5}),robot:{profile}});
- return {version:1,profile,cognition:cp(cognition),work,location:'home',energy,hunger,health,food,medicine,initialFood:food,initialMedicine:medicine,visited:['home'],tick:0,history:[],paused:true,halt:null,goal:null};
+ return {version:1,profile,cognition:cp(cognition),work,location:'home',energy,hunger,health,food,medicine,initialFood:food,initialMedicine:medicine,visited:['home'],explored:[],tick:0,history:[],paused:true,halt:null,goal:null};
 }
 function route(from,to){if(!Object.hasOwn(places,from)||!Object.hasOwn(places,to)||risk[from]>0||risk[to]>0)return null;let q=[[from]],seen=new Set([from]);while(q.length){let a=q.shift(),last=a.at(-1);if(last===to)return a;for(let n of places[last])if(!seen.has(n)&&risk[n]===0){seen.add(n);q.push([...a,n])}}return null}
 function canWork(s){return s.work.events.length<s.work.controller.machine.config.stock&&C.semantic(s.cognition).every(e=>!!e.destination&&R.plan(s.work.robot,e.destination).ok)&&!s.work.controller.fault&&!s.work.controller.emergency}
@@ -19,7 +19,7 @@ function decision(s){
  else if(s.hunger>=55||goal==='eat'&&s.hunger>20){if(!s.food)return {kind:'halt',reason:'sem alimento'};goal='eat'}
  else if(s.energy<=35||goal==='rest'&&s.energy<85)goal='rest';
  else if(C.next(s.cognition))goal='study';
- else if(!s.visited.includes('trail')&&s.profile!=='ovo')goal='explore';
+ else if(!s.explored.includes('trail')&&s.profile!=='ovo')goal='explore';
  else if(canWork(s))goal='work';
  else return {kind:'halt',reason:C.infer(s.cognition).status==='contradiction'?'revisão humana necessária':'sem tarefa viável; aguardar orientação'};
  let dest={heal:'home',eat:'kitchen',rest:'home',study:'lab',explore:'trail',work:'work'}[goal],path=route(s.location,dest);
@@ -41,7 +41,7 @@ function step(s){
  case 'eat':s.food--;s.hunger-=40;break;
  case 'rest':s.energy+=25;s.hunger+=3;break;
  case 'study':C.experiment(s.cognition,C.next(s.cognition));s.energy-=8;s.hunger+=6;break;
- case 'explore':s.energy-=5;s.hunger+=4;break;
+ case 'explore':s.explored.push(s.location);s.energy-=5;s.hunger+=4;break;
  case 'work':{let c=s.work.controller;if(!c.armed)L.scan(s.work,{power:true,run:true,start:true});for(let i=0;i<60;i++)L.scan(s.work,{power:true,run:true});s.energy-=6;s.hunger+=5;break}
  }
  // All actions are abstract intervals, not real elapsed time.
@@ -54,6 +54,7 @@ function pause(s){s.paused=true;stopWork(s);return s}
 function resume(s){if(!s.halt)s.paused=false;return s}
 function audit(s){
  if(!L.audit(s.work)||s.history.length!==s.tick||s.food!==s.initialFood-s.history.filter(e=>e.action==='eat').length||s.medicine!==s.initialMedicine-s.history.filter(e=>e.action==='heal').length)return false;
+ if(JSON.stringify(s.explored)!==JSON.stringify(s.history.filter(e=>e.action==='explore').map(e=>e.after.location)))return false;
  if(!Object.hasOwn(places,s.location)||risk[s.location]>0||![s.energy,s.hunger,s.health].every(v=>Number.isFinite(v)&&v>=0&&v<=100))return false;
  return s.history.every((e,i)=>e.tick===i+1&&(!i||JSON.stringify(e.before)===JSON.stringify(s.history[i-1].after))&&(e.action==='move'?places[e.before.location].includes(e.after.location)&&risk[e.after.location]===0:e.before.location===e.after.location))&&(!s.history.length||JSON.stringify(snapshot(s))===JSON.stringify(s.history.at(-1).after));
 }
