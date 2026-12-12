@@ -1,7 +1,11 @@
 {
   "version": "1.0.9",
-  "environment": "V8 isolated, actual Studio runtime",
+  "environment": "V8 isolated, actual Studio runtime, scripted controller",
   "tests": [
+    {
+      "name": "single tree native project",
+      "ok": true
+    },
     {
       "name": "deterministic forest",
       "ok": true
@@ -95,6 +99,22 @@
       "ok": true
     },
     {
+      "name": "egg cannot land on first trunk in scripted traversal",
+      "ok": true
+    },
+    {
+      "name": "base reaches first trunk but not treasure",
+      "ok": true
+    },
+    {
+      "name": "legs reaches five trunks but not treasure",
+      "ok": true
+    },
+    {
+      "name": "advanced reaches six trunks and collects treasure",
+      "ok": true
+    },
+    {
       "name": "export vegetation metadata",
       "ok": true
     },
@@ -116,18 +136,57 @@
         },
         {
           "profile": "base",
-          "firstBlocked": "step_0",
+          "firstBlocked": "step_1",
           "allPossible": false
         },
         {
           "profile": "pernas",
-          "firstBlocked": "step_5",
+          "firstBlocked": "step_4",
           "allPossible": false
         },
         {
           "profile": "avancado",
           "firstBlocked": null,
           "allPossible": true
+        }
+      ]
+    },
+    {
+      "scriptedTraversal": [
+        {
+          "profile": "ovo",
+          "landed": [],
+          "score": 0
+        },
+        {
+          "profile": "base",
+          "landed": [
+            "step_0"
+          ],
+          "score": 0
+        },
+        {
+          "profile": "pernas",
+          "landed": [
+            "step_0",
+            "step_1",
+            "step_2",
+            "step_3",
+            "step_4"
+          ],
+          "score": 0
+        },
+        {
+          "profile": "avancado",
+          "landed": [
+            "step_0",
+            "step_1",
+            "step_2",
+            "step_3",
+            "step_4",
+            "step_5"
+          ],
+          "score": 1
         }
       ]
     },
@@ -153,5 +212,12 @@
         "groups": 6
       }
     }
+  ],
+  "initialIssue": "Common start position overlapped the advanced body's collision radius. Corrected initial position per profile; no teleport between trunks.",
+  "limitations": [
+    "Analytic progression is an upper-bound estimate, not proof of general route reachability",
+    "Scripted controller does not demonstrate learned motor behavior or prove no alternative route for weaker profiles",
+    "Decorative foliage is non-solid; no new ecological simulation, instancing or shadow renderer",
+    "Browser and standalone game not homologated"
   ]
 }
