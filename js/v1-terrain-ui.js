@@ -41,6 +41,8 @@ function locate(e){const r=cv.getBoundingClientRect();return [Math.max(-.5,Math.
 cv.onpointerdown=e=>{if(stroke||e.button!==0)return;try{const p=locate(e),next=A.brush(t,op.value,p[0],p[1],+radius.value,+strength.value,+target.value);snapshot();t=next;stroke={id:e.pointerId,p};cv.setPointerCapture(e.pointerId);render()}catch(err){stroke=null;tell(err.message)}};
 cv.onpointermove=e=>{try{let p=locate(e);coords.textContent='X '+p[0].toFixed(2)+' · Z '+p[1].toFixed(2)+' · Y '+A.sample(t,...p)?.toFixed(2);if(!stroke||stroke.id!==e.pointerId)return;let dx=p[0]-stroke.p[0],dz=p[1]-stroke.p[1],dist=Math.hypot(dx,dz),step=Math.max(t.area/t.n*.5,+radius.value*.2);if(dist<step)return;let n=Math.min(32,Math.ceil(dist/step));for(let i=1;i<=n;i++)dab(stroke.p[0]+dx*i/n,stroke.p[1]+dz*i/n);stroke.p=p;render()}catch(err){stroke=null;tell(err.message)}};
 cv.onpointerup=cv.onpointercancel=cv.onlostpointercapture=()=>{stroke=null};
+const physical=mk('input');physical.type='checkbox';field('Contato experimental / Experimental contact',physical);
+function terrainProject(){const p=A.project(t,physical.checked?'Estudo de relevo (contato experimental)':'Estudo de relevo (visual)',color.value);if(physical.checked){if(!window.XodoSurfaceContact)throw Error('Módulo de contato indisponível');p.objects[0]=XodoSurfaceContact.enable(p.objects[0])}return p}
 const actions=mk('div');actions.style.cssText='display:flex;flex-wrap:wrap;gap:6px';
 const input=mk('input');input.type='file';input.accept='.json,application/json';input.hidden=true;
 input.onchange=async()=>{const f=input.files?.[0];input.value='';if(!f)return;try{if(f.size>2000000)throw Error('Rascunho excede 2 MB');const raw=JSON.parse(await f.text());const next=A.validate(raw);if(!dlg.open)return;snapshot();t={version:1,area:next.area,n:next.n,heights:next.heights.slice()};updateFields();render();tell('Rascunho importado / Draft imported')}catch(e){tell(e.message)}};
@@ -51,17 +53,17 @@ actions.append(
  btn('Refazer','Refazer no rascunho.',()=>{if(future.length){history.push(t);t=future.pop();updateFields();render()}}),
  btn('Exportar rascunho','Salvar o mapa de alturas editável.',()=>download(JSON.stringify(t),'xodo_relevo.rascunho.json')),
  btn('Importar rascunho','Reabrir um mapa de alturas anteriormente salvo.',()=>input.click()),
- btn('Exportar projeto 3D','Malha nativa independente, sem colisão física homologada.',()=>download(XodoFoundation.encode(A.project(t,'Estudo de relevo',color.value)),'xodo_relevo_projeto.json')),
+ btn('Exportar projeto 3D','Malha independente, contato opcional experimental.',()=>download(XodoFoundation.encode(terrainProject()),'xodo_relevo_projeto.json')),
  btn('Abrir no 3D','Abrir como novo cenário; exporte o atual antes de confirmar.',()=>{
   if(P.id==='furniture-workspace')throw Error('Volte do ateliê de móveis antes de abrir outro cenário.');
-  const next=A.project(t,'Estudo de relevo (visual)',color.value),raw=XodoFoundation.encode(next);
+  const next=terrainProject(),raw=XodoFoundation.encode(next);
   if(!validProject(next))throw Error('O editor rejeitou o projeto de relevo.');
-  if(!confirm('Abrir o rascunho como cenário separado? Exporte o cenário atual antes se necessário. O relevo ainda não possui colisão de caminhada.'))return;
+  if(!confirm('Abrir o rascunho como cenário separado? Exporte o cenário atual antes se necessário. Contato experimental somente no simulador do Studio, se ativado.'))return;
   const old=P,ou=undo.slice(),or=redo.slice(),os=sel;
-  try{hist();P=JSON.parse(raw);sel=null;sync();$('fit').click();dlg.close();status('Relevo visual aberto; colisão não integrada.')}catch(e){P=old;undo=ou;redo=or;sel=os;try{sync()}catch{}throw e}
+  try{hist();P=JSON.parse(raw);sel=null;sync();$('fit').click();dlg.close();status(physical.checked?'Relevo aberto com contato experimental.':'Relevo visual aberto.')}catch(e){P=old;undo=ou;redo=or;sel=os;try{sync()}catch{}throw e}
  }),
  btn('Fechar','Fechar a oficina sem mudar o cenário.',()=>dlg.close())
 );
-dlg.append(mk('h2','Escultor de relevo / Terrain sculptor'),mk('p','Rascunho independente. Eleve, rebaixe, suavize ou nivele o terreno. Exporte o rascunho para reeditá-lo. A malha 3D é visual e não possui colisão de caminhada nesta versão.'),controls,cv,coords,legend,actions,msg,input);document.body.append(dlg);
+dlg.append(mk('h2','Escultor de relevo / Terrain sculptor'),mk('p','Rascunho independente. Eleve, rebaixe, suavize ou nivele o terreno. Exporte o rascunho para reeditá-lo. Por padrão, a malha é visual. Ative contato experimental para ensaiar apoio no simulador do Studio; não equivale a física certificada.'),controls,cv,coords,legend,actions,msg,input);document.body.append(dlg);
 const open=btn('Escultor de relevo','Criar montanhas, dunas, bacias e platôs sem substituir o chão existente.',()=>{updateFields();render();dlg.showModal()});host.append(open);
 })();
