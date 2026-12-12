@@ -1,0 +1,115 @@
+{
+  "version": "1.0.8",
+  "environment": "V8 isolated; actual Studio runtime current; separate vertical sphere bench",
+  "tests": [
+    {
+      "name": "lake native validation",
+      "ok": true
+    },
+    {
+      "name": "deterministic shoreline",
+      "ok": true
+    },
+    {
+      "name": "seed varies shoreline",
+      "ok": true
+    },
+    {
+      "name": "center submerged",
+      "ok": true
+    },
+    {
+      "name": "bounding rectangle corner dry",
+      "ok": true
+    },
+    {
+      "name": "rotated translated center",
+      "ok": true
+    },
+    {
+      "name": "invalid ring rejected",
+      "ok": true
+    },
+    {
+      "name": "invalid irregularity rejected",
+      "ok": true
+    },
+    {
+      "name": "rectangular volume unchanged",
+      "ok": true
+    },
+    {
+      "name": "irregular volume below rectangle",
+      "ok": true
+    },
+    {
+      "name": "closed mesh edge winding",
+      "ok": true
+    },
+    {
+      "name": "shore mesh signed volume agrees",
+      "ok": true
+    },
+    {
+      "name": "runtime export keeps shoreline and mesh",
+      "ok": true
+    },
+    {
+      "name": "runtime current moves actor inside lake",
+      "ok": true
+    },
+    {
+      "name": "no current outside shoreline",
+      "ok": true
+    },
+    {
+      "name": "sphere half submerged at surface center",
+      "ok": true
+    },
+    {
+      "name": "sphere dry above water",
+      "ok": true
+    },
+    {
+      "name": "sphere fully submerged",
+      "ok": true
+    },
+    {
+      "name": "floating equilibrium stays fixed",
+      "ok": true
+    },
+    {
+      "name": "light sphere settles",
+      "ok": true
+    },
+    {
+      "name": "dense sphere sinks to floor",
+      "ok": true
+    },
+    {
+      "name": "invalid depth refused",
+      "ok": true
+    },
+    {
+      "name": "oversized step refused",
+      "ok": true
+    },
+    {
+      "name": "finite trajectories varied density",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "lakeDrift": 1.0000000000000013,
+      "volume": 266.4518967122637
+    },
+    {
+      "floatingY": 3.0000000000019607,
+      "floatingVelocity": 2.5027087163645624e-11
+    },
+    {
+      "sinkingY": 0.5
+    }
+  ]
+}
