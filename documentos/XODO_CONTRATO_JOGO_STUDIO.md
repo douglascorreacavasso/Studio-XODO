@@ -1,3 +1,15 @@
+## Edição 08 — atualização de 12/12/2026
+Documento Mestre consolidado: 244 páginas, preservando as 232 páginas da edição 07. Design do jogo, não release do Studio.
+
+- Navegação: arestas direcionadas por perfil corporal, largura, altura livre, inclinação, desnível, superfície e ação. Validar retorno independentemente da ida. Um link no grafo não comprova salto ou escalada física.
+- M001: preservar maquete V05 e ponte aprovada. As medidas de navegação da bancada são sintéticas, não extraídas do GLB.
+- Memória: separar eventos episódicos, hipóteses semânticas, políticas motoras, mapa percebido e diário. IDs de eventos estáveis, autoria manual/autônoma, revisão do mundo e corpo.
+- Léxico: observações distintas e evidências contextuais; significado confirmado contradito torna-se disputado, sem substituição silenciosa. Interface bilíngue não concede vocabulário automaticamente.
+- Evolução: montar candidato, validar encaixes e envelope, preservar identidade e save, recalibrar habilidades e confirmar ou restaurar. Não liberar acesso ao baú apenas pelo nível.
+- Bancada Python/SQLite e grafo sintético: 13 casos; primeira execução 12 aprovados e 1 reprovado (mudança silenciosa de significado), correção da confirmação persistente, segunda execução 13 aprovados. Não testados: visão, voz, física, IA neural, jogo completo e plataformas.
+- Referências: [Soar Semantic Memory](https://soar.eecs.umich.edu/soar_manual/06_SemanticMemory/), [Smith e Yu](https://pubmed.ncbi.nlm.nih.gov/17692305/), [Godot NavigationLinks](https://docs.godotengine.org/en/stable/tutorials/navigation/navigation_using_navigationlinks.html).
+- EN: design-only revision; directed capability graph, persistent evidence and disputed confirmed meanings. Thirteen isolated tests passed after one initial failure was corrected. No runtime assets or executable changed.
+
 # Contrato de integração XODÓ / Studio — edição 07
 **Idealização e desenvolvimento:** Douglas Corrêa Cavasso.  
 **Estado:** proposta de design, 11/12/2026. Não é implementação nem lançamento.
