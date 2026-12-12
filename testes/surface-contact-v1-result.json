@@ -1,0 +1,113 @@
+{
+  "version": "1.0.5",
+  "environment": "V8 isolated, actual runtime functions",
+  "initialFailures": [
+    "Bridge test ran only 270 ticks, maximum Z=4.9",
+    "Explore used reduced footprint radius, zero nodes"
+  ],
+  "tests": [
+    {
+      "name": "old visual terrain stays nonsolid",
+      "ok": true
+    },
+    {
+      "name": "explicit contact opt-in",
+      "ok": true
+    },
+    {
+      "name": "terrain mesh mismatch refused",
+      "ok": true
+    },
+    {
+      "name": "unknown contact version refused",
+      "ok": true
+    },
+    {
+      "name": "terrain point matches triangle interpolation",
+      "ok": true
+    },
+    {
+      "name": "translated rotated scaled terrain",
+      "ok": true
+    },
+    {
+      "name": "edge rejects partial footprint support",
+      "ok": true
+    },
+    {
+      "name": "terrain collision under surface",
+      "ok": true
+    },
+    {
+      "name": "terrain contact at support not blocked",
+      "ok": true
+    },
+    {
+      "name": "bridge ends and crown",
+      "ok": true
+    },
+    {
+      "name": "bridge underside clearance",
+      "ok": true
+    },
+    {
+      "name": "bridge deck blocks intrusion",
+      "ok": true
+    },
+    {
+      "name": "bridge closed oriented edges",
+      "ok": true
+    },
+    {
+      "name": "bridge native serialization",
+      "ok": true
+    },
+    {
+      "name": "slope thresholds differ by profile",
+      "ok": true
+    },
+    {
+      "name": "runtime export preserves mesh and metadata",
+      "ok": true
+    },
+    {
+      "name": "runtime spawn on terrain",
+      "ok": true
+    },
+    {
+      "name": "runtime crosses bridge in both directions",
+      "ok": true
+    },
+    {
+      "name": "legacy slab support unchanged",
+      "ok": true
+    },
+    {
+      "name": "exploration has reachable terrain nodes",
+      "ok": true
+    },
+    {
+      "name": "invalid bridge dimensions refused",
+      "ok": true
+    },
+    {
+      "name": "invalid draft metadata refused",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "samples": 1600,
+      "maxError": 1.7763568394002505e-15
+    },
+    {
+      "bridgeMaxZ": 5.010000000000015,
+      "bridgeFinalZ": -5,
+      "ticks": 546
+    },
+    {
+      "nodes": 400,
+      "reachable": 180
+    }
+  ]
+}
