@@ -1,0 +1,20 @@
+globalThis.Xodo32Geometry=require('../js/v32-geometry.js');const A=require('../js/v1-navigation.js'),R=require('../js/20-runtime.js'),V=require('../js/v1-perception.js');
+const tests=function tests(A,R,V){
+ const tests=[],metrics=[],check=(name,fn)=>{try{if(!fn())throw Error('assertion');tests.push({name,ok:true})}catch(e){tests.push({name,ok:false,error:String(e)})}};
+ const o=(id,x,z,w,d,extra={})=>({id,name:id,type:'box',x,z,y:.1,w,d,h:2,rot:0,color:'#888888',textures:{},...extra}),floor=o('floor',0,0,12,12,{type:'slab',y:0,h:.1,terrainBase:true}),scene=objects=>({version:1,name:'perception',area:12,objects:[floor,...objects],portal:{spawn:{x:-2.75,z:.25}},textures:[],assets:[]}),p=R.profiles[1];
+ const wall=o('wall',0,0,.4,5),behind=o('hidden',1,0,.4,.4),left=o('near',-2,1,.3,.3),q=scene([wall,behind,left]),ix=V.index(q.objects);
+ check('ray detects box',()=>V.ray([-2,1,0],[2,1,0],R.bounds(wall))!==null);
+ check('ray misses box',()=>V.ray([-2,3,0],[2,3,0],R.bounds(wall))===null);
+ check('solid occlusion',()=>!V.visible(ix,[-2,1,0],[1,1,0],'hidden'));
+ check('unblocked line',()=>V.visible(ix,[-2,1,0],[-2,1,1],'near'));
+ check('field forward and rear',()=>V.field([0,0,0],[0,0,2],0,120,3)&&!V.field([0,0,0],[0,0,-2],0,120,3));
+ check('sensor excludes occluded object',()=>{let s=V.scan(ix,{x:-2,y:.1,z:0},p,{radius:5});return s.objects.some(o=>o.id==='wall')&&!s.objects.some(o=>o.id==='hidden')&&s.nearest!==null});
+ check('indexed graph exact equivalence',()=>{let a=R.explore(q,p,.5),b=R.explore(q,p,.5,(x,z)=>ix.column(x,z,p.diameter/2));return JSON.stringify(a)===JSON.stringify(b)});
+ check('advanced memory remembers seen objects',()=>{let s=A.create(q,p,.5,5,{advanced:true});let prior=s.seenObjects.get('wall');if(!prior||s.seenObjects.has('hidden'))return false;A.look(s,Math.PI);return s.seenObjects.get('wall').first===prior.first});
+ check('occluded nodes remain unknown',()=>{let s=A.create(q,p,.5,5,{advanced:true}),t=s.nodes.find(n=>n.x===1.75&&n.z===.25&&n.y===.1);return t&&!s.known.has(t.id)&&A.plan(s,t.id)===null});
+ check('advanced detour around occlusion',()=>{let s=A.create(q,p,.5,3,{advanced:true});for(let i=0;i<6;i++)A.explore(s,100);let t=s.nodes.find(n=>n.x===3.75&&n.z===.25&&n.y===.1);return !s.halt&&s.seenObjects.has('hidden')&&A.move(s,t.id)&&s.runtime.actor.health===100});
+ check('narrow field changes discovery on turn',()=>{let s=A.create(q,p,.5,3,{advanced:true,fov:90}),n=s.known.size;A.look(s,Math.PI);return s.known.size>n});
+ check('5000-piece static scene indexed analysis',()=>{let a=80,objects=[{...floor,w:a,d:a}];for(let i=0;i<4999;i++)objects.push(o('d'+i,-39+(i%100)*.78,-39+Math.floor(i/100)*1.55,.2,.2,{h:.1,rule:{solid:false}}));let scene={...q,area:a,objects,portal:{spawn:{x:.5,z:.5}}};let s=A.create(scene,p,2,3,{advanced:true});A.explore(s,5);let r=A.report(s);metrics.push({pieces:objects.length,nodes:r.nodes,queries:r.perception.index.queries,candidates:r.perception.index.candidates,linearEquivalent:r.perception.index.linearEquivalent,ticks:r.ticks,visited:r.visited.length});return !s.halt&&r.nodes>1000&&r.perception.index.candidates<r.perception.index.linearEquivalent/10});
+ return {tests,metrics};
+};
+const r=tests(A,R,V);console.log(JSON.stringify(r,null,2));process.exitCode=r.tests.some(t=>!t.ok)?1:0;
