@@ -138,5 +138,49 @@
         "scans": 2623
       }
     }
+  ],
+  "currentRun": {
+    "mechanics": {
+      "passed": 26,
+      "total": 26,
+      "failures": []
+    },
+    "control": {
+      "passed": 26,
+      "total": 26,
+      "failures": []
+    },
+    "robot": {
+      "passed": 17,
+      "total": 17,
+      "failures": []
+    },
+    "learning": {
+      "passed": 23,
+      "total": 23,
+      "failures": []
+    }
+  },
+  "totalPassed": 92,
+  "notRerun": [
+    "foundation",
+    "project-library",
+    "spatial",
+    "group integration",
+    "terrain",
+    "surface-contact",
+    "materials",
+    "environment",
+    "lake-buoyancy",
+    "vegetation",
+    "historical extras"
+  ],
+  "limitations": [
+    "Symbolic color labels, not vision or neural learning",
+    "Confidence is heuristic, not calibrated probability",
+    "No observed motor trajectory or physical grasp; robot plan feasibility only",
+    "Manual input in browser not exercised; test demonstrator scripted",
+    "Imported memory is not authenticated; virtual rewards per session, no durable game wallet",
+    "No standalone game import, browser or offline packaging certification"
   ]
 }
