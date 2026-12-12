@@ -1,3 +1,14 @@
+## Edição 26 — arquitetura residencial e circulação (12/12/2026)
+Documento Mestre: 305 páginas; 303 anteriores preservadas por atualização incremental do PDF (prefixo original idêntico), comparação textual e renderização.
+
+- Protótipo Ed.25 ampliado com ala opcional: seis projetos de cômodo (estudo, biblioteca, oficina, jardim interno, sala, depósito), doze tipos de mobiliário com dimensões e preços experimentais. Quarto original, extensão Ed.25 e bens anteriores preservados.
+- Grade de 0,5 u, rotação de 90 graus, ocupação multicélula e busca em largura que verifica conectividade das células livres e acesso adjacente aos móveis. Grafo cardinal de pai/filho, coordenadas de lote exclusivas e vãos reservados. Sem teleporte entre salas não adjacentes. Coordenadas de lote abstratas, não planta métrica global.
+- Saldo + gastos Ed.25 + gastos Ed.26 = ganhos históricos; gastos recalculados. Campo opcional house26, schema 2, chave Ed.26 e fallback Ed.25. Estantes com capacidade nominal de 3 ou 6 livros, somente BOOK-H01-001 existente; localização exclusiva entre módulos, leitura sem renda.
+- 68 novos testes (34 por resolução), 54 regressões Ed.25 e cinco ensaios sintéticos de escala: 127 verificações aprovadas. Corrigido painel que não era atualizado no render principal. Cadeia sintética de 400 extensões e 400 móveis no inventário aceita; 401 rejeitado. Não comprova importação dos 400 cômodos existentes nem circulação de todos pela interface. Chromium Linux e armazenamento simulado; demais bancadas não repetidas.
+- Próxima etapa: inventariar catálogos existentes, correspondência de IDs, importação não destrutiva, dimensões e vãos físicos, materiais, durabilidade e novos livros com fontes verificáveis. Sem certificação de física 3D, WebGL, dispositivos reais ou instaladores.
+- Entregas locais: HTML SHA-256 8f95f11ffd0556d17346a4c943ae20683e698f9aa4dd8c58762ac30b18f86383; PDF SHA-256 1f2cd0b0dff506f9751f1dcb3e10ca37a7554f37bad0ebee6bf2434dfb3a426a; ZIP SHA-256 c53b580e7fd9b231891a7e1a330c8441b0eeeea4facfe41ce03ae6dbf3758e03. Atualização no Studio limitada à documentação.
+- EN: optional logical architectural wing with six room types, 12 furniture types, adjacency and grid connectivity checks; 127 checks passed. No certified 3D runtime or final release.
+
 ## Edição 25 — residência, biblioteca e economia doméstica (12/12/2026)
 Documento Mestre: 303 páginas; 301 anteriores preservadas por comparação textual e raster de baixa resolução.
 
