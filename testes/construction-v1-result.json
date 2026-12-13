@@ -1,0 +1,243 @@
+{
+  "version": "1.0.28",
+  "base": "28ee429453c50e6055164ee342bedcbac3bfcda2",
+  "environment": "V8 isolated; actual geometry, spatial index, foundation and authoring regression; UI syntax only",
+  "total": 55,
+  "passed": 55,
+  "results": [
+    {
+      "name": "rotated box measurement",
+      "ok": true
+    },
+    {
+      "name": "measurement includes height",
+      "ok": true
+    },
+    {
+      "name": "align minima",
+      "ok": true
+    },
+    {
+      "name": "align centers",
+      "ok": true
+    },
+    {
+      "name": "align maxima",
+      "ok": true
+    },
+    {
+      "name": "align to active piece",
+      "ok": true
+    },
+    {
+      "name": "align absolute",
+      "ok": true
+    },
+    {
+      "name": "vertical center respects bottom anchor",
+      "ok": true
+    },
+    {
+      "name": "distribute unequal widths with equal gaps",
+      "ok": true
+    },
+    {
+      "name": "fixed gap",
+      "ok": true
+    },
+    {
+      "name": "snap whole selection without changing offsets",
+      "ok": true
+    },
+    {
+      "name": "translate maintains geometry and rule",
+      "ok": true
+    },
+    {
+      "name": "source unmodified",
+      "ok": true
+    },
+    {
+      "name": "collision with stationary piece rejected",
+      "ok": true
+    },
+    {
+      "name": "new internal collision rejected",
+      "ok": true
+    },
+    {
+      "name": "existing group overlap preserved on shared translation",
+      "ok": true
+    },
+    {
+      "name": "touching faces allowed",
+      "ok": true
+    },
+    {
+      "name": "territory crossing rejected",
+      "ok": true
+    },
+    {
+      "name": "below floor rejected",
+      "ok": true
+    },
+    {
+      "name": "protected geometry refused",
+      "ok": true
+    },
+    {
+      "name": "duplicate selection rejected",
+      "ok": true
+    },
+    {
+      "name": "unknown selection rejected",
+      "ok": true
+    },
+    {
+      "name": "invalid numeric input rejected",
+      "ok": true
+    },
+    {
+      "name": "zero grid rejected",
+      "ok": true
+    },
+    {
+      "name": "distribution needs three",
+      "ok": true
+    },
+    {
+      "name": "insufficient distribution span rejected",
+      "ok": true
+    },
+    {
+      "name": "no-op not counted",
+      "ok": true
+    },
+    {
+      "name": "nonselected record preserved",
+      "ok": true
+    },
+    {
+      "name": "native roundtrip",
+      "ok": true
+    },
+    {
+      "name": "real world measurement without edits",
+      "ok": true
+    }
+  ],
+  "regression": [
+    {
+      "name": "complete factory unchanged",
+      "ok": true
+    },
+    {
+      "name": "all factory definitions generate valid native geometry",
+      "ok": true
+    },
+    {
+      "name": "stable origin and individual part index",
+      "ok": true
+    },
+    {
+      "name": "catalog price not automatic reward",
+      "ok": true
+    },
+    {
+      "name": "search by ID",
+      "ok": true
+    },
+    {
+      "name": "search by multiple unaccented words",
+      "ok": true
+    },
+    {
+      "name": "category and rarity intersect",
+      "ok": true
+    },
+    {
+      "name": "price ordering nonmutating",
+      "ok": true
+    },
+    {
+      "name": "unknown search returns empty",
+      "ok": true
+    },
+    {
+      "name": "batch updates and preserves unknown nested fields",
+      "ok": true
+    },
+    {
+      "name": "non-selected objects unchanged",
+      "ok": true
+    },
+    {
+      "name": "geometry and source metadata untouched",
+      "ok": true
+    },
+    {
+      "name": "explicit replacement clears previous rule",
+      "ok": true
+    },
+    {
+      "name": "empty section merge does not clear",
+      "ok": true
+    },
+    {
+      "name": "reject protected terrain",
+      "ok": true
+    },
+    {
+      "name": "reject missing selection without mutation",
+      "ok": true
+    },
+    {
+      "name": "reject geometry change",
+      "ok": true
+    },
+    {
+      "name": "reject duplicate selection",
+      "ok": true
+    },
+    {
+      "name": "reject invalid reward",
+      "ok": true
+    },
+    {
+      "name": "reject malformed rule",
+      "ok": true
+    },
+    {
+      "name": "reject dangerous key",
+      "ok": true
+    },
+    {
+      "name": "preserve explicit false and zero",
+      "ok": true
+    },
+    {
+      "name": "reject overwriting material-derived mass",
+      "ok": true
+    },
+    {
+      "name": "native roundtrip and runtime export origin",
+      "ok": true
+    },
+    {
+      "name": "real world edit preserves original",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "catalogItems": 5467,
+      "geometryParts": 65470
+    }
+  ],
+  "limitations": [
+    "Conservative box bounds; not exact mesh intersection",
+    "No vertex/face editing, boolean operations, or visual preview",
+    "Generated terrain/plan structures protected",
+    "No browser interaction or offline package rebuild"
+  ]
+}
