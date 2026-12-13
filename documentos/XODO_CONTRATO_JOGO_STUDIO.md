@@ -1,3 +1,13 @@
+## Edição 55 — memória persistente de trajetórias (13/12/2026)
+Documento Mestre: 357 páginas; 356 anteriores preservadas por prefixo original e comparação integral de texto. HTML reconstruído identicamente; histórico do ZIP conferido.
+
+- Route55 arquiva mediante autorização explícita até oito trajetórias concluídas distintas de 1 a 64 passos. Perfil, origem, destino, caminho efetivamente confirmado, configuração de apoio e memória, fontes de obstáculos, subida e descida acumuladas. Recusa trajetórias vazias, canceladas, repetidas ou invalidadas por deslocamento posterior. Revalida adjacência, unicidade de células, grade, envelope corporal, Support51 quando ativo, métricas e fontes do mesmo contexto. Cache estático limitado. Campo opcional route55 v1; schema 2, chave Ed.55, fallback Ed.54. Evento route55:record associado à memória episódica, sem renda, XP ou consumo vital.
+- M001: E12 recusa por apoio insuficiente, E13 arquivamento da rota base de dois passos de (129,132) a (130,133) via (130,132). Restauração integral após reabrir nas duas resoluções. Repetição, cancelamento, chegada vazia, alteração de trajetória e fontes inválidas testados.
+- 100.000 casos sintéticos, semente 550013, 600.000 asserções, 100.000 registros válidos e 100.000 mutações inválidas rejeitadas; zero falhas. Não são travessias físicas completas. 90 verificações nas bancadas Ed.55 e 60 regressões Ed.54: 150/150 (há etapas comuns). Chromium Linux 1366x768 e 390x844, armazenamento simulado. Uma execução interrompida foi preservada separadamente, não somada; reteste completo após ajuste da bancada.
+- Entregas locais: HTML SHA-256 07624a78cf1056060acc3249dfa5095001a783ec3d36caba7a426bfcdf65389f; PDF SHA-256 41b648d502dc086d9b4d72f937b12f2764e16f9ccfa19147d46c219f1248cc0d; ZIP SHA-256 ceacdc36e31419892c98ec3dc667f411c9aa3f729f24ea617c942b6e37c3150f (458 arquivos).
+- Próximo: sustentação dinâmica, revisão de auto-interseções e validação visual GLB experimental. Não autentica adulteração coordenada do save, não mede forças, não modifica automaticamente o planejador, não aprende política motora. Demais bancadas históricas e dispositivos físicos não homologados. Atualização Studio exclusivamente documental; código do jogo no pacote separado.
+- EN: persistent, bounded archive of confirmed guarded trajectories; 100,000 synthetic integrity cases and 150 passing browser checks.
+
 ## Edição 54 — auditoria de rotas executadas (13/12/2026)
 Documento Mestre: 356 páginas; 355 anteriores preservadas por prefixo original e comparação integral de texto. HTML/PDF/ZIP Ed.53 conferidos pelos hashes publicados. Geometria, motores e histórico preservados.
 
