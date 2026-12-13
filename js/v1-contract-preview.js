@@ -28,6 +28,8 @@ function audit(project){
   if(has(o,'mass')&&(!Number.isFinite(o.mass)||o.mass<0))err(path+'.mass','invalid nonnegative mass');
   for(const key of ['availability','economy','rule'])if(o[key]!=null&&!obj(o[key]))err(path+'.'+key,'invalid record');
   const a=o.availability||{},e=o.economy||{},r=o.rule||{};
+  if(has(r,'loadAware')&&typeof r.loadAware!=='boolean')err(path+'.rule.loadAware','invalid flag');
+  if(has(r,'drive')){if(r.action!=='move'&&!o.motionCycle)warn(path+'.rule.drive','drive not assigned to supported moving mechanism');if(!R.loadDrive(o,false)?.allowed){warn(path+'.rule.drive','invalid or insufficient unloaded drive; blocked at runtime')}}
   if(has(a,'minLevel')&&!nat(a.minLevel))err(path+'.availability.minLevel','invalid nonnegative integer');
   if(has(a,'capability')&&a.capability!==''&&a.capability!==null){
    if(typeof a.capability!=='string')err(path+'.availability.capability','invalid capability');

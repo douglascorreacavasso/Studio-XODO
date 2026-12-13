@@ -1,0 +1,447 @@
+{
+  "version": "1.0.26",
+  "base": "7706ef4d3c5481d28bf4f271160eb9020834861b",
+  "environment": "V8 isolated; actual material, mechanics, runtime, programmed motion and geometry; UI syntax only",
+  "total": 87,
+  "passed": 87,
+  "results": [
+    {
+      "name": "ratio torque and direction",
+      "ok": true
+    },
+    {
+      "name": "power conservation with losses",
+      "ok": true
+    },
+    {
+      "name": "shaft efficiency",
+      "ok": true
+    },
+    {
+      "name": "multi stage power loss",
+      "ok": true
+    },
+    {
+      "name": "invalid efficiency rejected",
+      "ok": true
+    },
+    {
+      "name": "invalid radius rejected",
+      "ok": true
+    },
+    {
+      "name": "invalid rider mass rejected",
+      "ok": true
+    },
+    {
+      "name": "horizontal vs vertical load",
+      "ok": true
+    },
+    {
+      "name": "rider overload",
+      "ok": true
+    },
+    {
+      "name": "zero torque cannot move",
+      "ok": true
+    },
+    {
+      "name": "legacy lift unchanged",
+      "ok": true
+    },
+    {
+      "name": "rated lift speed capped",
+      "ok": true
+    },
+    {
+      "name": "overloaded lift stalls",
+      "ok": true
+    },
+    {
+      "name": "rated lift carries rider",
+      "ok": true
+    },
+    {
+      "name": "rider overload stalls actual runtime",
+      "ok": true
+    },
+    {
+      "name": "invalid drive fails closed",
+      "ok": true
+    },
+    {
+      "name": "signal gate preserved",
+      "ok": true
+    },
+    {
+      "name": "programmed cycle actual capped progress",
+      "ok": true
+    },
+    {
+      "name": "programmed cycle overload stalls",
+      "ok": true
+    },
+    {
+      "name": "native material mass used",
+      "ok": true
+    },
+    {
+      "name": "legacy push stays permissive",
+      "ok": true
+    },
+    {
+      "name": "load-aware heavy push rejected",
+      "ok": true
+    },
+    {
+      "name": "load-aware light push allowed",
+      "ok": true
+    },
+    {
+      "name": "invalid mass rejected",
+      "ok": true
+    },
+    {
+      "name": "full footprint supported",
+      "ok": true
+    },
+    {
+      "name": "overhanging footprint blocked",
+      "ok": true
+    },
+    {
+      "name": "legacy center support preserved",
+      "ok": true
+    },
+    {
+      "name": "actual light load moves",
+      "ok": true
+    },
+    {
+      "name": "actual heavy load remains",
+      "ok": true
+    },
+    {
+      "name": "hidden rated mechanism absent",
+      "ok": true
+    },
+    {
+      "name": "runtime export preserves configuration",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "ratedLiftY": 0.4141592653589795,
+      "legacyY": 1.1000000000000014
+    }
+  ],
+  "regressions": [
+    {
+      "suite": "testes/materials-v1.test.cjs",
+      "tests": [
+        {
+          "name": "box volume",
+          "ok": true
+        },
+        {
+          "name": "sphere volume",
+          "ok": true
+        },
+        {
+          "name": "cylinder volume",
+          "ok": true
+        },
+        {
+          "name": "cone volume",
+          "ok": true
+        },
+        {
+          "name": "ramp volume",
+          "ok": true
+        },
+        {
+          "name": "unknown mesh rejected",
+          "ok": true
+        },
+        {
+          "name": "negative dimension rejected",
+          "ok": true
+        },
+        {
+          "name": "invalid density rejected",
+          "ok": true
+        },
+        {
+          "name": "invalid friction rejected",
+          "ok": true
+        },
+        {
+          "name": "mass cubic scale",
+          "ok": true
+        },
+        {
+          "name": "weight not mass",
+          "ok": true
+        },
+        {
+          "name": "apply preserves metadata and does not mutate",
+          "ok": true
+        },
+        {
+          "name": "rolling resistance smaller than sliding",
+          "ok": true
+        },
+        {
+          "name": "incline requires more effort",
+          "ok": true
+        },
+        {
+          "name": "heavy sphere exceeds egg force",
+          "ok": true
+        },
+        {
+          "name": "advanced can move intermediate sphere",
+          "ok": true
+        },
+        {
+          "name": "old object push behavior unchanged",
+          "ok": true
+        },
+        {
+          "name": "invalid marked material fails closed",
+          "ok": true
+        },
+        {
+          "name": "half submerged sphere",
+          "ok": true
+        },
+        {
+          "name": "steel sinks",
+          "ok": true
+        },
+        {
+          "name": "neutral buoyancy",
+          "ok": true
+        },
+        {
+          "name": "buoyancy rejects ellipsoid",
+          "ok": true
+        },
+        {
+          "name": "impulse inverse mass",
+          "ok": true
+        },
+        {
+          "name": "pressure",
+          "ok": true
+        },
+        {
+          "name": "invalid pressure",
+          "ok": true
+        },
+        {
+          "name": "float cap inversion across 99 densities",
+          "ok": true
+        },
+        {
+          "name": "force monotonic across 1000 sizes",
+          "ok": true
+        },
+        {
+          "name": "runtime export marked metadata only",
+          "ok": true
+        },
+        {
+          "name": "actual runtime heavy push blocked",
+          "ok": true
+        },
+        {
+          "name": "actual runtime light push allowed",
+          "ok": true
+        }
+      ],
+      "metrics": [
+        {
+          "floatCases": 99,
+          "maxFractionError": 4.440892098500626e-16
+        },
+        {
+          "preset": "foam",
+          "mass": 0.07853981633974481,
+          "weight": 0.7696902001294992,
+          "rollingForce": 0.06157521601035994,
+          "floating": "float"
+        },
+        {
+          "preset": "wood",
+          "mass": 0.34033920413889424,
+          "weight": 3.3353242005611636,
+          "rollingForce": 0.11673634701964074,
+          "floating": "float"
+        },
+        {
+          "preset": "stone",
+          "mass": 1.361356816555577,
+          "weight": 13.341296802244655,
+          "rollingForce": 0.5336518720897862,
+          "floating": "sink"
+        },
+        {
+          "preset": "steel",
+          "mass": 4.084070449666731,
+          "weight": 40.02389040673397,
+          "rollingForce": 0.8004778081346794,
+          "floating": "sink"
+        },
+        {
+          "preset": "glass",
+          "mass": 1.308996938995747,
+          "weight": 12.828170002158322,
+          "rollingForce": 0.19242255003237482,
+          "floating": "sink"
+        },
+        {
+          "preset": "luminous",
+          "mass": 0.9424777960769379,
+          "weight": 9.236282401553993,
+          "rollingForce": 0.2770884720466198,
+          "floating": "sink"
+        }
+      ]
+    },
+    {
+      "suite": "testes/mechanics-v1.test.cjs",
+      "tests": [
+        {
+          "name": "gear reversal and ratio",
+          "ok": true
+        },
+        {
+          "name": "open belt same direction",
+          "ok": true
+        },
+        {
+          "name": "cross belt reverses",
+          "ok": true
+        },
+        {
+          "name": "shaft preserves RPM",
+          "ok": true
+        },
+        {
+          "name": "compound transmission",
+          "ok": true
+        },
+        {
+          "name": "zero ratio rejected",
+          "ok": true
+        },
+        {
+          "name": "fractional gear teeth rejected",
+          "ok": true
+        },
+        {
+          "name": "arm target reached",
+          "ok": true
+        },
+        {
+          "name": "unreachable outer target",
+          "ok": true
+        },
+        {
+          "name": "unreachable inner target",
+          "ok": true
+        },
+        {
+          "name": "arm endpoints over 1000 configurations",
+          "ok": true
+        },
+        {
+          "name": "invalid stock rejected",
+          "ok": true
+        },
+        {
+          "name": "invalid speed rejected",
+          "ok": true
+        },
+        {
+          "name": "no early detection or classification",
+          "ok": true
+        },
+        {
+          "name": "entry spacing prevents duplicate insertion",
+          "ok": true
+        },
+        {
+          "name": "pause prevents movement and new insertion",
+          "ok": true
+        },
+        {
+          "name": "zero stock prevents feed",
+          "ok": true
+        },
+        {
+          "name": "sensor and one-time correct settlement",
+          "ok": true
+        },
+        {
+          "name": "incorrect classification recorded as reject",
+          "ok": true
+        },
+        {
+          "name": "wrong item ID rejected",
+          "ok": true
+        },
+        {
+          "name": "stalled queue keeps separation",
+          "ok": true
+        },
+        {
+          "name": "large two-lane deterministic run",
+          "ok": true
+        },
+        {
+          "name": "identical seeds reproduce result",
+          "ok": true
+        },
+        {
+          "name": "native scene roundtrip",
+          "ok": true
+        },
+        {
+          "name": "two conveyors and six collectors",
+          "ok": true
+        },
+        {
+          "name": "unique scene IDs",
+          "ok": true
+        }
+      ],
+      "metrics": [
+        {
+          "armCases": 1000,
+          "maxTipError": 1.2560739669470201e-15
+        },
+        {
+          "items": 2000,
+          "ticks": 12358,
+          "maxConcurrent": 6,
+          "counts": {
+            "red": 640,
+            "green": 692,
+            "blue": 668,
+            "reject": 0
+          }
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Opt-in experimental units, not SI calibrated",
+    "Kinematic speed/force threshold, not full rigid-body dynamics; no acceleration, slip, tipping or cargo conveyor",
+    "Rider mass configured by creator; not measured from anatomy",
+    "Five-point support sampling is not continuous contact proof",
+    "No browser, full historical regression suite, game or installers"
+  ]
+}

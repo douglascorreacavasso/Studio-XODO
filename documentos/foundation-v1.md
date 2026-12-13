@@ -1,3 +1,11 @@
+# V1.0.26 — Carga mecânica experimental e acionamento limitado (12/12/2026)
+
+Motores existentes ampliados: transmissão com torque, eficiência por estágio, força e velocidade no raio de acionamento, potência estimada. `rule.drive` opcional limita deslocamentos de plataformas simples e ciclos programados por força de carga e velocidade, usando massa do material quando disponível e massa do ocupante configurável; não altera mecanismos sem configuração. `rule.loadAware` opcional para objetos empurráveis exige massa/atrito ou resistência do material e apoio nivelado em centro e quatro cantos; comportamento legado preservado. Ciclo de ocupante registra progresso efetivo. Oficina mecânica permite estimar carga e aplicar configuração à seleção; manifesto indica capacidade e prévia alerta acionamento insuficiente/inválido. Unidades experimentais, sem calibração SI, motor cinemático, não simulação dinâmica completa; sem transporte de cargas em esteiras, tombamento ou massa anatômica medida.
+
+Evidência: 31 testes novos e 56 regressões de materiais/mecânica, 87/87 em V8 isolado. Testes `testes/mechanical-load-v1.test.cjs`, relatório `testes/mechanical-load-v1-result.json`. Interface somente sintática; nenhum catálogo ou mundo modificado. Sem homologação visual, jogo, instaladores ou suíte histórica integral.
+
+EN: optional rated drive and load-aware pushes; force/speed threshold and sampled support, not rigid-body dynamics. 87 isolated checks.
+
 # V1.0.25 — Navegação em duas resoluções: visão global e setor fino (12/12/2026)
 
 Runtime mantém grade global existente e acrescenta janela quadrada local em coordenadas do mundo, de 2–80 u, limitada a 160 células por eixo; recusa excesso em vez de aumentar silenciosamente o passo. Navegação avançada usa setor fixo centrado no nascimento validado, recortado nos limites do território, com BVH, disponibilidade, apoio, riscos, oclusão, memória e execução por comandos reais do runtime. Visão global aproximada independente para autoria, não alimenta a memória/rotas da criatura. Interface opcional de setor fino, lado configurável e mapa com enquadramento local, relatório de passo e cobertura, análise global separada. Padrão anterior preservado. Não há conexão automática entre setores, refinamento dinâmico, streaming ou grafo hierárquico global; trajetos ainda estáticos e nivelados.

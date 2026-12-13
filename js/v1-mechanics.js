@@ -8,6 +8,19 @@ function transmission(rpm,links){
  for(let l of links){assert(['gear','belt','crossed','shaft'].includes(l.kind),'Acoplamento inválido');if(l.kind!=='shaft'){assert(finite(l.driver,1,1000)&&finite(l.driven,1,1000),'Relação inválida');if(l.kind==='gear')assert(Number.isInteger(l.driver)&&Number.isInteger(l.driven),'Dentes inteiros');current*=l.driver/l.driven*(l.kind==='belt'?1:-1)}assert(Number.isFinite(current)&&Math.abs(current)<=1e8,'Rotação excessiva');result.push(current)}
  return result;
 }
+// Rated drive: ideal transmission with explicit per-stage efficiency and load estimate.
+function ratedDrive(c){
+ assert(c&&c.version===1&&finite(c.rpm,.01,10000)&&finite(c.torque,0,1e6)&&finite(c.radius,.001,100)&&finite(c.resistance,0,2)&&finite(c.riderMass,0,1e6)&&Array.isArray(c.links)&&c.links.length<=32,'Acionamento inválido');
+ const rpm=transmission(c.rpm,c.links);let torque=c.torque;
+ for(let i=0;i<c.links.length;i++){let l=c.links[i],eta=l.efficiency??1;assert(finite(eta,.001,1),'Eficiência inválida');torque*=Math.abs(rpm[i]/rpm[i+1])*eta;assert(Number.isFinite(torque)&&torque<=1e12,'Torque excessivo')}
+ const out=rpm.at(-1),omega=Math.abs(out)*Math.PI/30;
+ return {rpm:out,torque,force:torque/c.radius,speed:omega*c.radius,power:torque*omega,inputPower:c.torque*c.rpm*Math.PI/30};
+}
+function driveLoad(c,mass,riding=false,verticalFraction=0){
+ assert(finite(mass,0,1e12)&&typeof riding==='boolean'&&finite(verticalFraction,0,1),'Carga inválida');
+ const d=ratedDrive(c),total=mass+(riding?c.riderMass:0),required=total*9.8*(verticalFraction+c.resistance*Math.sqrt(Math.max(0,1-verticalFraction**2)));
+ return {...d,mass:total,required,allowed:d.force+1e-9>=required&&d.force>0};
+}
 function arm(a,b,x,y){
  assert(finite(a,.05,100)&&finite(b,.05,100)&&[x,y].every(Number.isFinite),'Braço inválido');
  let d=Math.hypot(x,y);if(d> a+b+1e-9||d<Math.abs(a-b)-1e-9||d<1e-10)return null;
@@ -50,5 +63,5 @@ function scene(c=defaults()){
  }
  return {version:1,name:'Estudo de duas esteiras',area,objects,textures:[],assets:[],plan:[],portal:null,terrain:null,machineStudy:{version:1,config:{...c}}};
 }
-return Object.freeze({transmission,arm,defaults,create,feed,sensor,choose,step,automatic,audit,scene,colors,palette});
+return Object.freeze({transmission,ratedDrive,driveLoad,arm,defaults,create,feed,sensor,choose,step,automatic,audit,scene,colors,palette});
 })();if(typeof module==='object'&&module.exports)module.exports=api;else root.XodoMechanics=api;})(globalThis);
