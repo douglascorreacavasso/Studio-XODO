@@ -1,0 +1,121 @@
+{
+  "version": "1.0.27-authoring",
+  "base": "7dd8550fb2073ceebe6ea9fcb8ca73f3cdc0ff0d",
+  "environment": "V8 isolated; actual factory data, native foundation and runtime export; UI syntax only",
+  "total": 25,
+  "passed": 25,
+  "results": [
+    {
+      "name": "complete factory unchanged",
+      "ok": true
+    },
+    {
+      "name": "all factory definitions generate valid native geometry",
+      "ok": true
+    },
+    {
+      "name": "stable origin and individual part index",
+      "ok": true
+    },
+    {
+      "name": "catalog price not automatic reward",
+      "ok": true
+    },
+    {
+      "name": "search by ID",
+      "ok": true
+    },
+    {
+      "name": "search by multiple unaccented words",
+      "ok": true
+    },
+    {
+      "name": "category and rarity intersect",
+      "ok": true
+    },
+    {
+      "name": "price ordering nonmutating",
+      "ok": true
+    },
+    {
+      "name": "unknown search returns empty",
+      "ok": true
+    },
+    {
+      "name": "batch updates and preserves unknown nested fields",
+      "ok": true
+    },
+    {
+      "name": "non-selected objects unchanged",
+      "ok": true
+    },
+    {
+      "name": "geometry and source metadata untouched",
+      "ok": true
+    },
+    {
+      "name": "explicit replacement clears previous rule",
+      "ok": true
+    },
+    {
+      "name": "empty section merge does not clear",
+      "ok": true
+    },
+    {
+      "name": "reject protected terrain",
+      "ok": true
+    },
+    {
+      "name": "reject missing selection without mutation",
+      "ok": true
+    },
+    {
+      "name": "reject geometry change",
+      "ok": true
+    },
+    {
+      "name": "reject duplicate selection",
+      "ok": true
+    },
+    {
+      "name": "reject invalid reward",
+      "ok": true
+    },
+    {
+      "name": "reject malformed rule",
+      "ok": true
+    },
+    {
+      "name": "reject dangerous key",
+      "ok": true
+    },
+    {
+      "name": "preserve explicit false and zero",
+      "ok": true
+    },
+    {
+      "name": "reject overwriting material-derived mass",
+      "ok": true
+    },
+    {
+      "name": "native roundtrip and runtime export origin",
+      "ok": true
+    },
+    {
+      "name": "real world edit preserves original",
+      "ok": true
+    }
+  ],
+  "metrics": [
+    {
+      "catalogItems": 5467,
+      "geometryParts": 65470
+    }
+  ],
+  "limitations": [
+    "No visual browser or real placement/undo test",
+    "No game behavior added or certified",
+    "No catalog geometry expansion; original data preserved",
+    "No whole historical regression suite"
+  ]
+}

@@ -1,0 +1,21 @@
+/* V1.0.27 — detailed authoring inspector, independent of simulation. */
+(function(){
+'use strict';
+const A=window.XodoAuthoring,host=document.getElementById('rules')||document.getElementById('territory');if(!A||!host)return;
+const mk=(t,s)=>{let e=document.createElement(t);if(s!==undefined)e.textContent=s;return e};
+const panel=mk('details');panel.id='v127author';panel.style.cssText='padding:8px;border:1px solid #69547e;border-radius:10px;margin:6px 0';
+const info=mk('p','Selecione uma ou várias peças. Campos vazios não são alterados.');info.setAttribute('aria-live','polite');
+const scope=mk('select');scope.add(new Option('Seleção atual','selection'));scope.add(new Option('Grupo inteiro da peça ativa','group'));
+const form={};
+function field(key,label,type='text'){const l=mk('label',label+' '),e=mk(type==='json'?'textarea':type==='shadow'?'select':'input');if(type==='json'){e.rows=5;e.placeholder='Deixe vazio para manter';e.spellcheck=false}else if(type==='shadow'){for(const [name,v] of [['Manter',''],['Sim','true'],['Não','false']])e.add(new Option(name,v))}else{e.type=type;e.placeholder='Manter';if(type==='number')e.step='any'}e.style.cssText='display:block;width:100%;box-sizing:border-box;margin-bottom:6px';l.append(e);panel.append(l);form[key]=e}
+function selectedIds(){let o=selected();if(scope.value==='group'){if(!o?.groupId)throw Error('Selecione uma peça de um grupo');return P.objects.filter(x=>x.groupId===o.groupId&&!x.terrainBase).map(x=>x.id)}let ids=window.XodoContext16?.selection()||[];return ids.length?ids.filter(id=>P.objects.some(o=>o.id===id&&!o.terrainBase)):o&&!o.terrainBase?[o.id]:[]}
+function button(t,f){let b=mk('button',t);b.type='button';b.onclick=()=>{try{f()}catch(e){info.textContent=e.message}};return b}
+function clear(){for(const e of Object.values(form))e.value='';replace.checked=false}
+function patch(){let p={};for(const [key,e] of Object.entries(form)){let v=e.value.trim();if(!v)continue;p[key]=e.tagName==='TEXTAREA'?JSON.parse(v):e.type==='number'?Number(v):key==='castShadow'?v==='true':v}return p}
+const replace=mk('input');replace.type='checkbox';const rl=mk('label',' Substituir seções JSON inteiras (em vez de mesclar)');rl.prepend(replace);
+panel.append(mk('summary','Inspetor detalhado · objetos e regras'),mk('p','Ferramenta de autoria. Regras personalizadas são dados; sua execução depende do jogo. A geometria não é alterada aqui.'),scope,info);
+field('name','Nome');field('color','Cor hexadecimal');field('mass','Massa de referência','number');field('friction','Atrito','number');field('durability','Durabilidade','number');field('castShadow','Projetar sombra','shadow');
+field('rule','Regras / ação / instruções (JSON)','json');field('availability','Disponibilidade e requisitos (JSON)','json');field('economy','Economia e recompensas (JSON)','json');field('knowledge','Conhecimento / livros (JSON)','json');
+panel.append(rl,button('Consultar seleção',()=>{let ids=selectedIds();if(!ids.length)throw Error('Selecione peças');let os=P.objects.filter(o=>ids.includes(o.id));clear();for(let [k,e] of Object.entries(form)){let v=os[0][k];if(v===undefined||!os.every(o=>JSON.stringify(o[k])===JSON.stringify(v)))continue;if(os[0].xodoMaterial&&['mass','friction'].includes(k))continue;e.value=e.tagName==='TEXTAREA'?JSON.stringify(v,null,2):String(v)}const src=os[0].catalogSource;info.textContent=ids.length+' peças. Valores divergentes ficam vazios. '+(src?'Origem da primeira: '+src.id+' · '+src.name+' · '+src.category:'Sem origem de catálogo na primeira peça.')}),button('Limpar campos',()=>{clear();info.textContent='Campos limpos; projeto não alterado.'}),button('Aplicar alterações à seleção',()=>{let ids=selectedIds(),p=patch(),r=A.plan(P.objects,ids,p,replace.checked);if(!confirm('Aplicar a '+r.changed+' peças? A operação pode ser desfeita.'))return;mutate(()=>P.objects=r.objects);info.textContent=r.changed+' peças atualizadas. Geometria preservada.';status(info.textContent)}),button('Exportar regras da primeira peça',()=>{let ids=selectedIds(),o=P.objects.find(x=>x.id===ids[0]);if(!o)throw Error('Selecione uma peça');let p={};for(let k of ['rule','availability','economy','knowledge'])if(o[k]!==undefined)p[k]=o[k];download(JSON.stringify(p,null,2),'xodo_regras_'+o.id+'.json')}));
+host.prepend(panel);
+})();

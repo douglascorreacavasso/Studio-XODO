@@ -1,5 +1,10 @@
 # XODÓ Studio V33
 
+## Escopo do Studio / Studio scope
+O Studio é o editor independente de mundos, objetos e regras do XODÓ. Prioridade: construção 3D, biblioteca, edição detalhada e exportação de dados. As bancadas de simulação são auxiliares experimentais; não constituem o jogo principal. Na branch experimental V1.0.27, a Fábrica oferece busca por ID e múltiplos termos, ordenação e origem por peça; o inspetor de autoria na aba Regras permite editar propriedades e regras em lote sem alterar geometria. Nenhum novo comportamento de jogo é exigido para editar os dados.
+
+EN: independent world/object/rule editor, not the game itself. Simulation workshops are optional experimental aids. See `documentos/foundation-v1.md` for branch-specific development and limitations.
+
 ## Abrir
 - Para publicação: envie a estrutura de pastas inteira para a hospedagem estática (por exemplo GitHub Pages), com index.html na raiz. O layout é detectado por largura e tipo de ponteiro. `?layout=desktop` ou `?layout=mobile` força a escolha.
 - Para uso offline, use os HTML autocontidos entregues separadamente. No ZIP, `offline/XODO_V33_Offline.html` contém a versão automática. Não necessita de scripts externos.
