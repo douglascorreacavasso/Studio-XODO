@@ -1,0 +1,250 @@
+{
+  "version": "1.0.29",
+  "base": "d7257ed94814827793d8bccc5726121a343efb4c",
+  "environment": "isolated V8, actual native foundation, geometry, construction, mesh editor and runtime export; UI syntax only",
+  "passed": 58,
+  "total": 58,
+  "results": [
+    {
+      "name": "conversion preserves physical geometry",
+      "ok": true
+    },
+    {
+      "name": "conversion preserves ID rules and catalog source",
+      "ok": true
+    },
+    {
+      "name": "conversion maps named texture to facet",
+      "ok": true
+    },
+    {
+      "name": "12 unique cube edges",
+      "ok": true
+    },
+    {
+      "name": "edge selection moves two vertices",
+      "ok": true
+    },
+    {
+      "name": "face selection deduplicates shared vertices",
+      "ok": true
+    },
+    {
+      "name": "vertex movement retains other world coordinates",
+      "ok": true
+    },
+    {
+      "name": "rotated local move transformed correctly",
+      "ok": true
+    },
+    {
+      "name": "face translation uses shared vertices",
+      "ok": true
+    },
+    {
+      "name": "extrusion adds cap vertices and side faces",
+      "ok": true
+    },
+    {
+      "name": "extruded manifold edges oriented consistently",
+      "ok": true
+    },
+    {
+      "name": "extrusion rejects open boundary",
+      "ok": true
+    },
+    {
+      "name": "reject negative extrusion",
+      "ok": true
+    },
+    {
+      "name": "mirror reverses face winding",
+      "ok": true
+    },
+    {
+      "name": "double mirror restores positions and faces",
+      "ok": true
+    },
+    {
+      "name": "triangulation maps texture to both triangles",
+      "ok": true
+    },
+    {
+      "name": "delete remaps facet texture",
+      "ok": true
+    },
+    {
+      "name": "all faces cannot be deleted",
+      "ok": true
+    },
+    {
+      "name": "degenerate edge rejected",
+      "ok": true
+    },
+    {
+      "name": "bad index rejected",
+      "ok": true
+    },
+    {
+      "name": "nonfinite displacement rejected",
+      "ok": true
+    },
+    {
+      "name": "terrain and special materials protected",
+      "ok": true
+    },
+    {
+      "name": "territory rejected",
+      "ok": true
+    },
+    {
+      "name": "below floor rejected",
+      "ok": true
+    },
+    {
+      "name": "expanded bounding collision rejected",
+      "ok": true
+    },
+    {
+      "name": "source not altered",
+      "ok": true
+    },
+    {
+      "name": "native and runtime export retain ordinary mesh",
+      "ok": true
+    },
+    {
+      "name": "stairs conversion refused",
+      "ok": true
+    }
+  ],
+  "regression": [
+    {
+      "name": "rotated box measurement",
+      "ok": true
+    },
+    {
+      "name": "measurement includes height",
+      "ok": true
+    },
+    {
+      "name": "align minima",
+      "ok": true
+    },
+    {
+      "name": "align centers",
+      "ok": true
+    },
+    {
+      "name": "align maxima",
+      "ok": true
+    },
+    {
+      "name": "align to active piece",
+      "ok": true
+    },
+    {
+      "name": "align absolute",
+      "ok": true
+    },
+    {
+      "name": "vertical center respects bottom anchor",
+      "ok": true
+    },
+    {
+      "name": "distribute unequal widths with equal gaps",
+      "ok": true
+    },
+    {
+      "name": "fixed gap",
+      "ok": true
+    },
+    {
+      "name": "snap whole selection without changing offsets",
+      "ok": true
+    },
+    {
+      "name": "translate maintains geometry and rule",
+      "ok": true
+    },
+    {
+      "name": "source unmodified",
+      "ok": true
+    },
+    {
+      "name": "collision with stationary piece rejected",
+      "ok": true
+    },
+    {
+      "name": "new internal collision rejected",
+      "ok": true
+    },
+    {
+      "name": "existing group overlap preserved on shared translation",
+      "ok": true
+    },
+    {
+      "name": "touching faces allowed",
+      "ok": true
+    },
+    {
+      "name": "territory crossing rejected",
+      "ok": true
+    },
+    {
+      "name": "below floor rejected",
+      "ok": true
+    },
+    {
+      "name": "protected geometry refused",
+      "ok": true
+    },
+    {
+      "name": "duplicate selection rejected",
+      "ok": true
+    },
+    {
+      "name": "unknown selection rejected",
+      "ok": true
+    },
+    {
+      "name": "invalid numeric input rejected",
+      "ok": true
+    },
+    {
+      "name": "zero grid rejected",
+      "ok": true
+    },
+    {
+      "name": "distribution needs three",
+      "ok": true
+    },
+    {
+      "name": "insufficient distribution span rejected",
+      "ok": true
+    },
+    {
+      "name": "no-op not counted",
+      "ok": true
+    },
+    {
+      "name": "nonselected record preserved",
+      "ok": true
+    },
+    {
+      "name": "native roundtrip",
+      "ok": true
+    },
+    {
+      "name": "real world measurement without edits",
+      "ok": true
+    }
+  ],
+  "limitations": [
+    "Indexed numeric selection and wireframe preview; not direct manipulation in main 3D canvas",
+    "Conservative bounding collisions; no self-intersection certification",
+    "Extrusion restricted to a convex planar face with consistently oriented closed contour",
+    "Facet textures preserved by index/remapped, UV reprojection not certified",
+    "No mesh booleans, automatic welding, browser interaction or offline rebuild"
+  ]
+}

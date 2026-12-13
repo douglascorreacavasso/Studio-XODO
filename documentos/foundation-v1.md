@@ -1,3 +1,11 @@
+# V1.0.29 — Edição de malhas para construção (13/12/2026)
+
+Painel de autoria na aba Peça: conversão de primitivas simples em malha, consulta de índices e prévia aramada independente, seleção numérica de vértices/arestas/faces, deslocamento local, espelhamento com inversão da ordem das faces, triangulação de faces convexas planares, remoção explícita de faces e extrusão positiva de uma face convexa planar com contorno fechado e orientação consistente. Recalcula caixa/posição local preservando rotação, ID, grupo e regras; texturas por face mantidas/remapeadas, sem homologação UV. Validação de limites, degeneração e colisões aproximadas; não certifica auto-interseção. Peças especiais protegidas. Exportação runtime agora inclui malhas ordinárias além do pacote de prévia. Nenhum motor de jogo acrescentado. Confirmação e histórico de desfazer existentes. Interface sintática, sem teste de navegador.
+
+Evidência: 28 novos testes e 30 regressões de construção, 58/58 em V8 isolado. `testes/mesh-author-v1.test.cjs`, relatório `testes/mesh-author-v1-result.json`. Sem união booleana, solda automática, manipulação direta no canvas principal ou reconstrução offline. Mundos e catálogo preservados.
+
+EN: editor-only mesh operations, numeric element selection, isolated wireframe preview, conservative validation and ordinary mesh export. No new game behavior.
+
 # V1.0.28 — Construção precisa: medidas, alinhamento e distribuição (13/12/2026)
 
 Painel na aba Peça/Objeto para medir seleção ou grupo, alinhar faces mínimas/máximas e centros nos eixos X/Y/Z à seleção, peça ativa ou coordenada, distribuir intervalos iguais ou fixos, transladar numericamente e encaixar o conjunto na grade. Consulta sem alteração, aplicação confirmada com histórico de desfazer existente. Validação prévia de limites, colisões com peças externas e internas, preservação de sobreposições existentes quando deslocamento relativo não muda. Índice espacial e orçamento explícito, sem alteração de forma, textura, regra ou metadados. Terrenos e estruturas geradas protegidos. Limites por caixas e colisão conservadora, não operações booleanas ou edição de vértices. Nenhuma nova lógica de jogo.
