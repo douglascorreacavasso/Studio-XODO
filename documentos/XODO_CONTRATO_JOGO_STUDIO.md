@@ -1,3 +1,13 @@
+## Edição 53 — planejamento com memória de obstáculos (13/12/2026)
+Documento Mestre: 355 páginas; 354 anteriores preservadas por prefixo original e comparação integral de texto. Geometria, motores Studio, controles e dados históricos preservados.
+
+- Memory53 indexa recusas Contact52 por origem, destino, perfil e configuração de apoio. Revalida evidência antes de cada busca; descarta registros inconsistentes ou incompatíveis. A* mantém checagem de posição inicial e demais arestas, Guard49/Support51 permanecem ativos na execução. Interface exibe referências efetivamente utilizadas. Opção marcada por padrão no planejador opcional, alteração cancela busca. Sem novo campo no save, schema 2, chave Ed.53 e fallback Ed.52. Sem recompensa, movimento ou evento por consulta.
+- 100.000 grafos sintéticos (semente 530013), 982.619 asserções, 96.825 rotas encontradas, 3.175 sem rota, 136.377 referências usadas, 200.000 registros inválidos ou incompatíveis descartados, zero falhas. Resultados idênticos com/sem memória usando o mesmo A*, não oráculo independente nem travessias físicas completas.
+- 64 verificações de interface (32 por resolução; 48 regressões Ed.52 e 16 novas), Chromium Linux desktop e móvel simulado, armazenamento simulado. Recusa real (129,132) a (129,133), base, 6/9 apoios, recuperada em busca limitada. Isolamento de perfil e apoio, adulteração, cancelamento e restauração Ed.52 verificados. Não executada rota alternativa completa com memória; outras bancadas não reexecutadas.
+- Entregas locais: HTML SHA-256 e2b8dc5d1eb27722854c16c40243dae4dd1a61e64558d947e7fbe096f7eb78cd; PDF SHA-256 17c673b0eacf1430de03a556ebf5827d685fba2cfa287782824557bab6ee21e6; ZIP SHA-256 c858faaa7f29ec0bb3540d9a90da6b73619eac44122efa0e3155eb155810a972 (418 arquivos, integridade validada, histórico conferido e rebuild HTML idêntico).
+- Próximo: validação visual GLB, auto-interseções, sustentação dinâmica e comparação de trajetórias completas. Sem ganho de velocidade aferido, generalização a outros contextos, aprendizagem automática, física articulada ou homologação nativa. Atualização Studio exclusivamente documental; código do jogo no pacote separado.
+- EN: contextual obstacle-memory pruning with geometric revalidation, 100,000 synthetic comparisons and 64 browser checks; no learned policy or native certification.
+
 ## Edição 52 — memória de obstáculos e proveniência (13/12/2026)
 Documento Mestre: 354 páginas, 353 anteriores preservadas por prefixo original e comparação integral de texto. HTML/PDF/ZIP Ed.51 conferidos pelos hashes publicados. Maquete e motores anteriores preservados.
 
