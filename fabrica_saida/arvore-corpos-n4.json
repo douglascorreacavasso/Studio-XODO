@@ -1,0 +1,1582 @@
+{
+  "schema": "xodo.body.tree/1",
+  "policy": "proposta técnica: variante deriva da base; demais priorizam fase anterior e locomoção",
+  "nodes": [
+    {
+      "id": "c_oscilante_0",
+      "parent": "c_ovo_0",
+      "phase": 0,
+      "branch": "balanço",
+      "name": "Corpo oscilante",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_oscilante_1",
+      "parent": "c_oscilante_0",
+      "phase": 0,
+      "branch": "balanço",
+      "name": "Corpo oscilante (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_ovo_0",
+      "parent": null,
+      "phase": 0,
+      "branch": "nenhuma",
+      "name": "Ovo sensorial",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_ovo_1",
+      "parent": "c_ovo_0",
+      "phase": 0,
+      "branch": "nenhuma",
+      "name": "Ovo sensorial (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_ovo_2",
+      "parent": "c_ovo_0",
+      "phase": 0,
+      "branch": "nenhuma",
+      "name": "Ovo sensorial (var. 3)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_ovo_3",
+      "parent": "c_ovo_0",
+      "phase": 0,
+      "branch": "nenhuma",
+      "name": "Ovo sensorial (var. 4)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "m_bola_sensor",
+      "parent": "c_ovo_0",
+      "phase": 0,
+      "branch": "rolar",
+      "name": "Bola rolante + Olho sensor",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas2_sensor",
+      "parent": "c_ovo_0",
+      "phase": 0,
+      "branch": "rodas",
+      "name": "Duas rodas + Olho sensor",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas4_sensor",
+      "parent": "c_ovo_0",
+      "phase": 0,
+      "branch": "rodas",
+      "name": "Quatro rodas + Olho sensor",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_trilho_sensor",
+      "parent": "c_ovo_0",
+      "phase": 0,
+      "branch": "trilho",
+      "name": "Trilho + Olho sensor",
+      "kind": "Modulares"
+    },
+    {
+      "id": "c_bola_rolante_0",
+      "parent": "c_oscilante_0",
+      "phase": 1,
+      "branch": "rolar",
+      "name": "Bola rolante",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_duas_rodas_0",
+      "parent": "c_oscilante_0",
+      "phase": 1,
+      "branch": "rodas",
+      "name": "Duas rodas",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_duas_rodas_1",
+      "parent": "c_duas_rodas_0",
+      "phase": 1,
+      "branch": "rodas",
+      "name": "Duas rodas (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_duas_rodas_2",
+      "parent": "c_duas_rodas_0",
+      "phase": 1,
+      "branch": "rodas",
+      "name": "Duas rodas (var. 3)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_duas_rodas_3",
+      "parent": "c_duas_rodas_0",
+      "phase": 1,
+      "branch": "rodas",
+      "name": "Duas rodas (var. 4)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_quatro_rodas_0",
+      "parent": "c_oscilante_0",
+      "phase": 1,
+      "branch": "rodas",
+      "name": "Quatro rodas",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_quatro_rodas_1",
+      "parent": "c_quatro_rodas_0",
+      "phase": 1,
+      "branch": "rodas",
+      "name": "Quatro rodas (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_quatro_rodas_2",
+      "parent": "c_quatro_rodas_0",
+      "phase": 1,
+      "branch": "rodas",
+      "name": "Quatro rodas (var. 3)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "m_bola_cabeca",
+      "parent": "c_oscilante_0",
+      "phase": 1,
+      "branch": "rolar",
+      "name": "Bola rolante + Cabeça",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_esteiras_sensor",
+      "parent": "c_oscilante_0",
+      "phase": 1,
+      "branch": "esteira",
+      "name": "Esteiras + Olho sensor",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_mola_sensor",
+      "parent": "c_oscilante_0",
+      "phase": 1,
+      "branch": "salto",
+      "name": "Mola saltadora + Olho sensor",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas2_cabeca",
+      "parent": "c_oscilante_0",
+      "phase": 1,
+      "branch": "rodas",
+      "name": "Duas rodas + Cabeça",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas4_cabeca",
+      "parent": "c_oscilante_0",
+      "phase": 1,
+      "branch": "rodas",
+      "name": "Quatro rodas + Cabeça",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas6_sensor",
+      "parent": "c_oscilante_0",
+      "phase": 1,
+      "branch": "rodas",
+      "name": "Seis rodas + Olho sensor",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_trilho_cabeca",
+      "parent": "c_oscilante_0",
+      "phase": 1,
+      "branch": "trilho",
+      "name": "Trilho + Cabeça",
+      "kind": "Modulares"
+    },
+    {
+      "id": "c_blocos_0",
+      "parent": "c_duas_rodas_0",
+      "phase": 2,
+      "branch": "rodas",
+      "name": "Corpo de blocos",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_cubo_saltador_0",
+      "parent": "c_bola_rolante_0",
+      "phase": 2,
+      "branch": "salto",
+      "name": "Cubo saltador",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_esteiras_0",
+      "parent": "c_bola_rolante_0",
+      "phase": 2,
+      "branch": "esteira",
+      "name": "Esteiras",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_esteiras_1",
+      "parent": "c_esteiras_0",
+      "phase": 2,
+      "branch": "esteira",
+      "name": "Esteiras (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_pogo_0",
+      "parent": "c_bola_rolante_0",
+      "phase": 2,
+      "branch": "salto",
+      "name": "Pogo saltador",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_seis_rodas_0",
+      "parent": "c_duas_rodas_0",
+      "phase": 2,
+      "branch": "rodas",
+      "name": "Seis rodas (rover)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_seis_rodas_1",
+      "parent": "c_seis_rodas_0",
+      "phase": 2,
+      "branch": "rodas",
+      "name": "Seis rodas (rover) (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "m_disco_sensor",
+      "parent": "c_bola_rolante_0",
+      "phase": 2,
+      "branch": "flutuar",
+      "name": "Disco flutuante + Olho sensor",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_esteiras_cabeca",
+      "parent": "c_bola_rolante_0",
+      "phase": 2,
+      "branch": "esteira",
+      "name": "Esteiras + Cabeça",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_mola_cabeca",
+      "parent": "c_bola_rolante_0",
+      "phase": 2,
+      "branch": "salto",
+      "name": "Mola saltadora + Cabeça",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas2_sensor",
+      "parent": "c_bola_rolante_0",
+      "phase": 2,
+      "branch": "pernas",
+      "name": "Duas pernas + Olho sensor",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas4_sensor",
+      "parent": "c_bola_rolante_0",
+      "phase": 2,
+      "branch": "pernas",
+      "name": "Quatro pernas + Olho sensor",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas6_cabeca",
+      "parent": "c_duas_rodas_0",
+      "phase": 2,
+      "branch": "rodas",
+      "name": "Seis rodas + Cabeça",
+      "kind": "Modulares"
+    },
+    {
+      "id": "c_bancada_0",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "fixo",
+      "name": "Bot-bancada",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_bracos_rodas_0",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "rodas",
+      "name": "Braços e rodas",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_bracos_rodas_1",
+      "parent": "c_bracos_rodas_0",
+      "phase": 3,
+      "branch": "rodas",
+      "name": "Braços e rodas (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_esteira_garra_0",
+      "parent": "c_esteiras_0",
+      "phase": 3,
+      "branch": "esteira",
+      "name": "Esteira com garra",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_guincho_0",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "rodas",
+      "name": "Guincho",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_lagarta_0",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "pernas",
+      "name": "Lagarta",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_lagarta_1",
+      "parent": "c_lagarta_0",
+      "phase": 3,
+      "branch": "pernas",
+      "name": "Lagarta (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_tartaruga_0",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "pernas",
+      "name": "Tartaruga",
+      "kind": "Formatos"
+    },
+    {
+      "id": "m_bola_garra",
+      "parent": "c_bola_rolante_0",
+      "phase": 3,
+      "branch": "rolar",
+      "name": "Bola rolante + Garra",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_disco_cabeca",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "flutuar",
+      "name": "Disco flutuante + Cabeça",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_helices_sensor",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "voo",
+      "name": "Hélices + Olho sensor",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas2_cabeca",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "pernas",
+      "name": "Duas pernas + Cabeça",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas4_cabeca",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "pernas",
+      "name": "Quatro pernas + Cabeça",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas6_sensor",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "pernas",
+      "name": "Seis pernas + Olho sensor",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas8_sensor",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "pernas",
+      "name": "Oito pernas + Olho sensor",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas2_garra",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "rodas",
+      "name": "Duas rodas + Garra",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas4_garra",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "rodas",
+      "name": "Quatro rodas + Garra",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_trilho_garra",
+      "parent": "c_blocos_0",
+      "phase": 3,
+      "branch": "trilho",
+      "name": "Trilho + Garra",
+      "kind": "Modulares"
+    },
+    {
+      "id": "c_bracos_articulados_0",
+      "parent": "c_bancada_0",
+      "phase": 4,
+      "branch": "fixo",
+      "name": "Braços articulados",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_bracos_garras_0",
+      "parent": "c_bracos_rodas_0",
+      "phase": 4,
+      "branch": "rodas",
+      "name": "Braços de garra",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_cobra_0",
+      "parent": "c_bancada_0",
+      "phase": 4,
+      "branch": "serpentear",
+      "name": "Cobra",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_cobra_1",
+      "parent": "c_cobra_0",
+      "phase": 4,
+      "branch": "serpentear",
+      "name": "Cobra (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_empilhadeira_0",
+      "parent": "c_bracos_rodas_0",
+      "phase": 4,
+      "branch": "rodas",
+      "name": "Empilhadeira",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_garras_caranguejo_0",
+      "parent": "c_lagarta_0",
+      "phase": 4,
+      "branch": "pernas",
+      "name": "Caranguejo",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_pernas_simples_0",
+      "parent": "c_lagarta_0",
+      "phase": 4,
+      "branch": "pernas",
+      "name": "Pernas simples",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_pernas_simples_1",
+      "parent": "c_pernas_simples_0",
+      "phase": 4,
+      "branch": "pernas",
+      "name": "Pernas simples (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_pernas_simples_2",
+      "parent": "c_pernas_simples_0",
+      "phase": 4,
+      "branch": "pernas",
+      "name": "Pernas simples (var. 3)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_tatu_0",
+      "parent": "c_lagarta_0",
+      "phase": 4,
+      "branch": "pernas",
+      "name": "Tatu",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_totem_0",
+      "parent": "c_bracos_rodas_0",
+      "phase": 4,
+      "branch": "rodas",
+      "name": "Totem de módulos",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_totem_1",
+      "parent": "c_totem_0",
+      "phase": 4,
+      "branch": "rodas",
+      "name": "Totem de módulos (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_totem_2",
+      "parent": "c_totem_0",
+      "phase": 4,
+      "branch": "rodas",
+      "name": "Totem de módulos (var. 3)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "m_bola_bracos",
+      "parent": "c_bola_rolante_0",
+      "phase": 4,
+      "branch": "rolar",
+      "name": "Bola rolante + Braços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_esteiras_garra",
+      "parent": "c_esteira_garra_0",
+      "phase": 4,
+      "branch": "esteira",
+      "name": "Esteiras + Garra",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_helices_cabeca",
+      "parent": "c_bancada_0",
+      "phase": 4,
+      "branch": "voo",
+      "name": "Hélices + Cabeça",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_mola_garra",
+      "parent": "c_cubo_saltador_0",
+      "phase": 4,
+      "branch": "salto",
+      "name": "Mola saltadora + Garra",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas6_cabeca",
+      "parent": "c_lagarta_0",
+      "phase": 4,
+      "branch": "pernas",
+      "name": "Seis pernas + Cabeça",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas8_cabeca",
+      "parent": "c_lagarta_0",
+      "phase": 4,
+      "branch": "pernas",
+      "name": "Oito pernas + Cabeça",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas2_bracos",
+      "parent": "c_bracos_rodas_0",
+      "phase": 4,
+      "branch": "rodas",
+      "name": "Duas rodas + Braços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas4_bracos",
+      "parent": "c_bracos_rodas_0",
+      "phase": 4,
+      "branch": "rodas",
+      "name": "Quatro rodas + Braços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas6_garra",
+      "parent": "c_bracos_rodas_0",
+      "phase": 4,
+      "branch": "rodas",
+      "name": "Seis rodas + Garra",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_trilho_bracos",
+      "parent": "c_bancada_0",
+      "phase": 4,
+      "branch": "trilho",
+      "name": "Trilho + Braços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "c_escavadeira_0",
+      "parent": "c_esteira_garra_0",
+      "phase": 5,
+      "branch": "esteira",
+      "name": "Escavadeira",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_escudo_0",
+      "parent": "c_bracos_garras_0",
+      "phase": 5,
+      "branch": "rodas",
+      "name": "Defensor com escudo",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_gato_0",
+      "parent": "c_garras_caranguejo_0",
+      "phase": 5,
+      "branch": "pernas",
+      "name": "Gato robô",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_guindaste_0",
+      "parent": "c_esteira_garra_0",
+      "phase": 5,
+      "branch": "esteira",
+      "name": "Guindaste",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_lancha_0",
+      "parent": "c_bracos_articulados_0",
+      "phase": 5,
+      "branch": "água",
+      "name": "Lancha",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_peixe_0",
+      "parent": "c_bracos_articulados_0",
+      "phase": 5,
+      "branch": "água",
+      "name": "Peixe",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_quatro_pernas_0",
+      "parent": "c_garras_caranguejo_0",
+      "phase": 5,
+      "branch": "pernas",
+      "name": "Quatro pernas",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_quatro_pernas_1",
+      "parent": "c_quatro_pernas_0",
+      "phase": 5,
+      "branch": "pernas",
+      "name": "Quatro pernas (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_quatro_pernas_2",
+      "parent": "c_quatro_pernas_0",
+      "phase": 5,
+      "branch": "pernas",
+      "name": "Quatro pernas (var. 3)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_seis_pernas_0",
+      "parent": "c_garras_caranguejo_0",
+      "phase": 5,
+      "branch": "pernas",
+      "name": "Seis pernas",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_tripe_0",
+      "parent": "c_garras_caranguejo_0",
+      "phase": 5,
+      "branch": "pernas",
+      "name": "Tripé",
+      "kind": "Formatos"
+    },
+    {
+      "id": "m_bola_garras2",
+      "parent": "c_bola_rolante_0",
+      "phase": 5,
+      "branch": "rolar",
+      "name": "Bola rolante + Duas garras",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_disco_garra",
+      "parent": "c_bracos_articulados_0",
+      "phase": 5,
+      "branch": "flutuar",
+      "name": "Disco flutuante + Garra",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_esteiras_bracos",
+      "parent": "c_esteira_garra_0",
+      "phase": 5,
+      "branch": "esteira",
+      "name": "Esteiras + Braços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_mola_bracos",
+      "parent": "c_cubo_saltador_0",
+      "phase": 5,
+      "branch": "salto",
+      "name": "Mola saltadora + Braços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas2_garra",
+      "parent": "c_garras_caranguejo_0",
+      "phase": 5,
+      "branch": "pernas",
+      "name": "Duas pernas + Garra",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas4_garra",
+      "parent": "c_garras_caranguejo_0",
+      "phase": 5,
+      "branch": "pernas",
+      "name": "Quatro pernas + Garra",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas2_garras2",
+      "parent": "c_bracos_garras_0",
+      "phase": 5,
+      "branch": "rodas",
+      "name": "Duas rodas + Duas garras",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas4_garras2",
+      "parent": "c_bracos_garras_0",
+      "phase": 5,
+      "branch": "rodas",
+      "name": "Quatro rodas + Duas garras",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas4_guindaste",
+      "parent": "c_bracos_garras_0",
+      "phase": 5,
+      "branch": "rodas",
+      "name": "Quatro rodas + Guindaste",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas6_bracos",
+      "parent": "c_bracos_garras_0",
+      "phase": 5,
+      "branch": "rodas",
+      "name": "Seis rodas + Braços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_trilho_garras2",
+      "parent": "c_bracos_articulados_0",
+      "phase": 5,
+      "branch": "trilho",
+      "name": "Trilho + Duas garras",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_trilho_guindaste",
+      "parent": "c_bracos_articulados_0",
+      "phase": 5,
+      "branch": "trilho",
+      "name": "Trilho + Guindaste",
+      "kind": "Modulares"
+    },
+    {
+      "id": "c_aranha_esfera_0",
+      "parent": "c_gato_0",
+      "phase": 6,
+      "branch": "pernas",
+      "name": "Aranha-esfera",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_cabeca_flutuante_0",
+      "parent": "c_escavadeira_0",
+      "phase": 6,
+      "branch": "flutuar",
+      "name": "Cabeça flutuante",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_disco_0",
+      "parent": "c_escavadeira_0",
+      "phase": 6,
+      "branch": "flutuar",
+      "name": "Disco flutuante",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_humanoide_inicial_0",
+      "parent": "c_gato_0",
+      "phase": 6,
+      "branch": "pernas",
+      "name": "Humanoide inicial",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_humanoide_inicial_1",
+      "parent": "c_humanoide_inicial_0",
+      "phase": 6,
+      "branch": "pernas",
+      "name": "Humanoide inicial (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_oito_pernas_0",
+      "parent": "c_gato_0",
+      "phase": 6,
+      "branch": "pernas",
+      "name": "Oito pernas (aranha)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_passaro_0",
+      "parent": "c_gato_0",
+      "phase": 6,
+      "branch": "pernas",
+      "name": "Pássaro",
+      "kind": "Formatos"
+    },
+    {
+      "id": "m_bola_asas",
+      "parent": "c_bola_rolante_0",
+      "phase": 6,
+      "branch": "rolar",
+      "name": "Bola rolante + Asas",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_disco_bracos",
+      "parent": "c_escavadeira_0",
+      "phase": 6,
+      "branch": "flutuar",
+      "name": "Disco flutuante + Braços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_esteiras_garras2",
+      "parent": "c_escavadeira_0",
+      "phase": 6,
+      "branch": "esteira",
+      "name": "Esteiras + Duas garras",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_esteiras_guindaste",
+      "parent": "c_escavadeira_0",
+      "phase": 6,
+      "branch": "esteira",
+      "name": "Esteiras + Guindaste",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_helices_garra",
+      "parent": "c_escavadeira_0",
+      "phase": 6,
+      "branch": "voo",
+      "name": "Hélices + Garra",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_mola_garras2",
+      "parent": "c_cubo_saltador_0",
+      "phase": 6,
+      "branch": "salto",
+      "name": "Mola saltadora + Duas garras",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas2_bracos",
+      "parent": "c_gato_0",
+      "phase": 6,
+      "branch": "pernas",
+      "name": "Duas pernas + Braços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas4_bracos",
+      "parent": "c_gato_0",
+      "phase": 6,
+      "branch": "pernas",
+      "name": "Quatro pernas + Braços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas6_garra",
+      "parent": "c_gato_0",
+      "phase": 6,
+      "branch": "pernas",
+      "name": "Seis pernas + Garra",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas8_garra",
+      "parent": "c_gato_0",
+      "phase": 6,
+      "branch": "pernas",
+      "name": "Oito pernas + Garra",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas2_asas",
+      "parent": "c_escudo_0",
+      "phase": 6,
+      "branch": "rodas",
+      "name": "Duas rodas + Asas",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas2_canhao",
+      "parent": "c_escudo_0",
+      "phase": 6,
+      "branch": "rodas",
+      "name": "Duas rodas + Canhões",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas4_asas",
+      "parent": "c_escudo_0",
+      "phase": 6,
+      "branch": "rodas",
+      "name": "Quatro rodas + Asas",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas4_canhao",
+      "parent": "c_escudo_0",
+      "phase": 6,
+      "branch": "rodas",
+      "name": "Quatro rodas + Canhões",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas6_garras2",
+      "parent": "c_escudo_0",
+      "phase": 6,
+      "branch": "rodas",
+      "name": "Seis rodas + Duas garras",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas6_guindaste",
+      "parent": "c_escudo_0",
+      "phase": 6,
+      "branch": "rodas",
+      "name": "Seis rodas + Guindaste",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_trilho_canhao",
+      "parent": "c_escavadeira_0",
+      "phase": 6,
+      "branch": "trilho",
+      "name": "Trilho + Canhões",
+      "kind": "Modulares"
+    },
+    {
+      "id": "c_drone_0",
+      "parent": "c_aranha_esfera_0",
+      "phase": 7,
+      "branch": "voo",
+      "name": "Drone",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_drone_1",
+      "parent": "c_drone_0",
+      "phase": 7,
+      "branch": "voo",
+      "name": "Drone (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_drone_2",
+      "parent": "c_drone_0",
+      "phase": 7,
+      "branch": "voo",
+      "name": "Drone (var. 3)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_escorpiao_0",
+      "parent": "c_aranha_esfera_0",
+      "phase": 7,
+      "branch": "pernas",
+      "name": "Escorpião",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_libelula_0",
+      "parent": "c_aranha_esfera_0",
+      "phase": 7,
+      "branch": "voo",
+      "name": "Libélula",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_multi_manipulador_0",
+      "parent": "c_bracos_articulados_0",
+      "phase": 7,
+      "branch": "fixo",
+      "name": "Manipulador múltiplo",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_multi_manipulador_1",
+      "parent": "c_multi_manipulador_0",
+      "phase": 7,
+      "branch": "fixo",
+      "name": "Manipulador múltiplo (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_multi_manipulador_2",
+      "parent": "c_multi_manipulador_0",
+      "phase": 7,
+      "branch": "fixo",
+      "name": "Manipulador múltiplo (var. 3)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_polvo_0",
+      "parent": "c_aranha_esfera_0",
+      "phase": 7,
+      "branch": "pernas",
+      "name": "Polvo",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_polvo_1",
+      "parent": "c_polvo_0",
+      "phase": 7,
+      "branch": "pernas",
+      "name": "Polvo (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_polvo_2",
+      "parent": "c_polvo_0",
+      "phase": 7,
+      "branch": "pernas",
+      "name": "Polvo (var. 3)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "m_bola_torso",
+      "parent": "c_bola_rolante_0",
+      "phase": 7,
+      "branch": "rolar",
+      "name": "Bola rolante + Torso",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_disco_garras2",
+      "parent": "c_cabeca_flutuante_0",
+      "phase": 7,
+      "branch": "flutuar",
+      "name": "Disco flutuante + Duas garras",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_esteiras_asas",
+      "parent": "c_escavadeira_0",
+      "phase": 7,
+      "branch": "esteira",
+      "name": "Esteiras + Asas",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_esteiras_canhao",
+      "parent": "c_escavadeira_0",
+      "phase": 7,
+      "branch": "esteira",
+      "name": "Esteiras + Canhões",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_helices_bracos",
+      "parent": "c_aranha_esfera_0",
+      "phase": 7,
+      "branch": "voo",
+      "name": "Hélices + Braços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_mola_asas",
+      "parent": "c_cubo_saltador_0",
+      "phase": 7,
+      "branch": "salto",
+      "name": "Mola saltadora + Asas",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_mola_canhao",
+      "parent": "c_cubo_saltador_0",
+      "phase": 7,
+      "branch": "salto",
+      "name": "Mola saltadora + Canhões",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas2_garras2",
+      "parent": "c_aranha_esfera_0",
+      "phase": 7,
+      "branch": "pernas",
+      "name": "Duas pernas + Duas garras",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas2_guindaste",
+      "parent": "c_aranha_esfera_0",
+      "phase": 7,
+      "branch": "pernas",
+      "name": "Duas pernas + Guindaste",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas4_garras2",
+      "parent": "c_aranha_esfera_0",
+      "phase": 7,
+      "branch": "pernas",
+      "name": "Quatro pernas + Duas garras",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas4_guindaste",
+      "parent": "c_aranha_esfera_0",
+      "phase": 7,
+      "branch": "pernas",
+      "name": "Quatro pernas + Guindaste",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas6_bracos",
+      "parent": "c_aranha_esfera_0",
+      "phase": 7,
+      "branch": "pernas",
+      "name": "Seis pernas + Braços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas8_bracos",
+      "parent": "c_aranha_esfera_0",
+      "phase": 7,
+      "branch": "pernas",
+      "name": "Oito pernas + Braços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas2_torso",
+      "parent": "c_escudo_0",
+      "phase": 7,
+      "branch": "rodas",
+      "name": "Duas rodas + Torso",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas4_multi",
+      "parent": "c_escudo_0",
+      "phase": 7,
+      "branch": "rodas",
+      "name": "Quatro rodas + Multibraços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas4_torso",
+      "parent": "c_escudo_0",
+      "phase": 7,
+      "branch": "rodas",
+      "name": "Quatro rodas + Torso",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas6_asas",
+      "parent": "c_escudo_0",
+      "phase": 7,
+      "branch": "rodas",
+      "name": "Seis rodas + Asas",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas6_canhao",
+      "parent": "c_escudo_0",
+      "phase": 7,
+      "branch": "rodas",
+      "name": "Seis rodas + Canhões",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_trilho_multi",
+      "parent": "c_aranha_esfera_0",
+      "phase": 7,
+      "branch": "trilho",
+      "name": "Trilho + Multibraços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "c_hibrido_0",
+      "parent": "c_escorpiao_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Híbrido centauro",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_hibrido_1",
+      "parent": "c_hibrido_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Híbrido centauro (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_humanoide_completo_0",
+      "parent": "c_escorpiao_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Humanoide completo",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_humanoide_completo_1",
+      "parent": "c_humanoide_completo_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Humanoide completo (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_humanoide_completo_2",
+      "parent": "c_humanoide_completo_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Humanoide completo (var. 3)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_humanoide_completo_3",
+      "parent": "c_humanoide_completo_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Humanoide completo (var. 4)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "m_disco_asas",
+      "parent": "c_cabeca_flutuante_0",
+      "phase": 8,
+      "branch": "flutuar",
+      "name": "Disco flutuante + Asas",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_disco_canhao",
+      "parent": "c_cabeca_flutuante_0",
+      "phase": 8,
+      "branch": "flutuar",
+      "name": "Disco flutuante + Canhões",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_esteiras_multi",
+      "parent": "c_escavadeira_0",
+      "phase": 8,
+      "branch": "esteira",
+      "name": "Esteiras + Multibraços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_esteiras_torso",
+      "parent": "c_escavadeira_0",
+      "phase": 8,
+      "branch": "esteira",
+      "name": "Esteiras + Torso",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_helices_garras2",
+      "parent": "c_drone_0",
+      "phase": 8,
+      "branch": "voo",
+      "name": "Hélices + Duas garras",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas2_asas",
+      "parent": "c_escorpiao_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Duas pernas + Asas",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas2_canhao",
+      "parent": "c_escorpiao_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Duas pernas + Canhões",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas4_asas",
+      "parent": "c_escorpiao_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Quatro pernas + Asas",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas4_canhao",
+      "parent": "c_escorpiao_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Quatro pernas + Canhões",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas6_garras2",
+      "parent": "c_escorpiao_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Seis pernas + Duas garras",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas6_guindaste",
+      "parent": "c_escorpiao_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Seis pernas + Guindaste",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas8_garras2",
+      "parent": "c_escorpiao_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Oito pernas + Duas garras",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas8_guindaste",
+      "parent": "c_escorpiao_0",
+      "phase": 8,
+      "branch": "pernas",
+      "name": "Oito pernas + Guindaste",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas6_multi",
+      "parent": "c_escudo_0",
+      "phase": 8,
+      "branch": "rodas",
+      "name": "Seis rodas + Multibraços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_rodas6_torso",
+      "parent": "c_escudo_0",
+      "phase": 8,
+      "branch": "rodas",
+      "name": "Seis rodas + Torso",
+      "kind": "Modulares"
+    },
+    {
+      "id": "c_mecha_0",
+      "parent": "c_hibrido_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Mecha pesado",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_mecha_1",
+      "parent": "c_mecha_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Mecha pesado (var. 2)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "c_mecha_2",
+      "parent": "c_mecha_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Mecha pesado (var. 3)",
+      "kind": "Formatos"
+    },
+    {
+      "id": "m_disco_multi",
+      "parent": "c_cabeca_flutuante_0",
+      "phase": 9,
+      "branch": "flutuar",
+      "name": "Disco flutuante + Multibraços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_disco_torso",
+      "parent": "c_cabeca_flutuante_0",
+      "phase": 9,
+      "branch": "flutuar",
+      "name": "Disco flutuante + Torso",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_helices_asas",
+      "parent": "c_drone_0",
+      "phase": 9,
+      "branch": "voo",
+      "name": "Hélices + Asas",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_helices_canhao",
+      "parent": "c_drone_0",
+      "phase": 9,
+      "branch": "voo",
+      "name": "Hélices + Canhões",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_helices_multi",
+      "parent": "c_drone_0",
+      "phase": 9,
+      "branch": "voo",
+      "name": "Hélices + Multibraços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas2_multi",
+      "parent": "c_hibrido_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Duas pernas + Multibraços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas2_torso",
+      "parent": "c_hibrido_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Duas pernas + Torso",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas4_multi",
+      "parent": "c_hibrido_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Quatro pernas + Multibraços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas4_torso",
+      "parent": "c_hibrido_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Quatro pernas + Torso",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas6_asas",
+      "parent": "c_hibrido_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Seis pernas + Asas",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas6_canhao",
+      "parent": "c_hibrido_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Seis pernas + Canhões",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas6_multi",
+      "parent": "c_hibrido_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Seis pernas + Multibraços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas6_torso",
+      "parent": "c_hibrido_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Seis pernas + Torso",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas8_asas",
+      "parent": "c_hibrido_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Oito pernas + Asas",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas8_canhao",
+      "parent": "c_hibrido_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Oito pernas + Canhões",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas8_multi",
+      "parent": "c_hibrido_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Oito pernas + Multibraços",
+      "kind": "Modulares"
+    },
+    {
+      "id": "m_pernas8_torso",
+      "parent": "c_hibrido_0",
+      "phase": 9,
+      "branch": "pernas",
+      "name": "Oito pernas + Torso",
+      "kind": "Modulares"
+    }
+  ]
+}
