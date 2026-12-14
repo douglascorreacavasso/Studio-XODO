@@ -26,3 +26,16 @@ Abra [Árvore de corpos N4](corpos-n4.html) pelo cabeçalho do Studio hospedado.
 
 ### Atualização N4 na simulação
 Os pontos de entrada index.html e index-local.html agora carregam o catálogo e o rig N4, com seleção dos 197 corpos, modo automático por perfil e opção legada. A geometria entra no renderizador de profundidade existente, sem alterar os colisores ou a regra de desbloqueio. O LOD leve tem 409.136 triângulos somando todo o catálogo (apenas um corpo é desenhado por vez). As 725 juntas de grupo existentes recebem movimentos rígidos conforme a distância percorrida: rodas, pernas, braços e garras. Corpos sem grupos continuam estáticos; não há cinemática inversa, contato individual dos pés ou motores físicos de voo/água. Verificações computacionais: 1.576 poses e 1.707.104 vértices transformados dentro do envelope de teste, 100 passos de simulação e ligação de geometria com o renderizador em ambiente simulado. Repetir: `node testes/corpos-rig-n4.cjs`. A execução WebGL no navegador, FPS real, dispositivos móveis e recompilação dos HTML autocontidos permanecem pendentes.
+
+### XODÓ V3 — reconstrução integral PLAYER N4
+A revisão reconstrói sob demanda todos os 197 corpos originais, 4.582 peças, 13 famílias de locomoção; nenhum ID, grupo, paleta ou fase foi removido. O núcleo foi conferido com o blob oficial do PLAYER `37f6ba8a9a7eac514f580e36aef97574cd8bff93`. N4 padrão usa 24 segmentos nas formas radiais e subdivisão adicional de esferas e caixas; o detalhado usa 40 segmentos. LOD leve anterior preservado. Perfis de superfície para carcaças, metal, aderência, visores e sensores; a oficina aplica micro-relevo de normais procedural em espaço do objeto por fragmento, brilho e emissão. Isso não equivale a normal maps assados ou PBR completo. Os JSONs de corpo e peça carregam os parâmetros da superfície.
+ 
+| Detalhe | Corpos | Peças | Triângulos |
+|---|---:|---:|---:|
+| Leve | 197 | 4582 | 409136 |
+| N4 padrão | 197 | 4582 | 2282752 |
+| N4 detalhado | 197 | 4582 | 6850560 |
+ 
+Todos os três detalhes foram gerados e conferidos com o motor PLAYER em execução JavaScript: 591 reconstruções, topologia fechada, normais unitárias, grupos e quantidade de peças preservados. Auditoria adicional: 394 poses no detalhe padrão, 2.300.392 vértices transformados dentro do envelope; catálogo embutido e árvore iguais aos dados oficiais. Inventário por corpo: [auditoria N4 V3](fabrica_saida/auditoria-n4-v3.json). Repetir topologia: `node testes/corpos-n4.cjs`.
+ 
+O simulador hospedado e index-local usam o detalhe padrão por default, com LOD leve e representação anterior selecionáveis. O renderizador da simulação ainda não usa o shader de micro-relevo da oficina. Não houve teste WebGL real, captura visual, medição de FPS, validação de importação no PLAYER nem recompilação dos HTML autocontidos. As estatísticas anteriores acima são históricas; não correspondem à nova densidade.
