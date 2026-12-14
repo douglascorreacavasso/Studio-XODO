@@ -1,0 +1,1792 @@
+{
+  "schema": "xodo.n4.audit/2",
+  "source": "PLAYER---criar-jogos/PROGRAMA_V1/web/malhas_core.js",
+  "sourceBlob": "37f6ba8a9a7eac514f580e36aef97574cd8bff93",
+  "catalogBlob": "e1ee23bc98bd4cc7d46ecc48ce921b1011ceaaa9",
+  "meshBlob": "dcc91adb61498c628a812112b4b2ebae08330268",
+  "bodyCount": 197,
+  "detail": 2,
+  "poses": 394,
+  "transformedVertices": 2300392,
+  "checks": [
+    "catalog equality",
+    "tree equality",
+    "finite pose",
+    "collision-envelope bounds"
+  ],
+  "bodies": [
+    {
+      "id": "c_ovo_0",
+      "name": "Ovo sensorial",
+      "family": "nenhuma",
+      "phase": 0,
+      "parts": 7,
+      "triangles": 3648,
+      "groups": 0
+    },
+    {
+      "id": "c_ovo_1",
+      "name": "Ovo sensorial (var. 2)",
+      "family": "nenhuma",
+      "phase": 0,
+      "parts": 9,
+      "triangles": 4544,
+      "groups": 0
+    },
+    {
+      "id": "c_ovo_2",
+      "name": "Ovo sensorial (var. 3)",
+      "family": "nenhuma",
+      "phase": 0,
+      "parts": 9,
+      "triangles": 4672,
+      "groups": 0
+    },
+    {
+      "id": "c_ovo_3",
+      "name": "Ovo sensorial (var. 4)",
+      "family": "nenhuma",
+      "phase": 0,
+      "parts": 11,
+      "triangles": 5568,
+      "groups": 0
+    },
+    {
+      "id": "c_oscilante_0",
+      "name": "Corpo oscilante",
+      "family": "balanço",
+      "phase": 0,
+      "parts": 7,
+      "triangles": 3776,
+      "groups": 0
+    },
+    {
+      "id": "c_oscilante_1",
+      "name": "Corpo oscilante (var. 2)",
+      "family": "balanço",
+      "phase": 0,
+      "parts": 11,
+      "triangles": 6080,
+      "groups": 0
+    },
+    {
+      "id": "c_duas_rodas_0",
+      "name": "Duas rodas",
+      "family": "rodas",
+      "phase": 1,
+      "parts": 13,
+      "triangles": 6784,
+      "groups": 2
+    },
+    {
+      "id": "c_duas_rodas_1",
+      "name": "Duas rodas (var. 2)",
+      "family": "rodas",
+      "phase": 1,
+      "parts": 17,
+      "triangles": 8576,
+      "groups": 2
+    },
+    {
+      "id": "c_duas_rodas_2",
+      "name": "Duas rodas (var. 3)",
+      "family": "rodas",
+      "phase": 1,
+      "parts": 13,
+      "triangles": 6784,
+      "groups": 2
+    },
+    {
+      "id": "c_duas_rodas_3",
+      "name": "Duas rodas (var. 4)",
+      "family": "rodas",
+      "phase": 1,
+      "parts": 11,
+      "triangles": 5888,
+      "groups": 2
+    },
+    {
+      "id": "c_quatro_rodas_0",
+      "name": "Quatro rodas",
+      "family": "rodas",
+      "phase": 1,
+      "parts": 20,
+      "triangles": 9728,
+      "groups": 4
+    },
+    {
+      "id": "c_quatro_rodas_1",
+      "name": "Quatro rodas (var. 2)",
+      "family": "rodas",
+      "phase": 1,
+      "parts": 25,
+      "triangles": 12160,
+      "groups": 4
+    },
+    {
+      "id": "c_quatro_rodas_2",
+      "name": "Quatro rodas (var. 3)",
+      "family": "rodas",
+      "phase": 1,
+      "parts": 18,
+      "triangles": 8832,
+      "groups": 4
+    },
+    {
+      "id": "c_seis_rodas_0",
+      "name": "Seis rodas (rover)",
+      "family": "rodas",
+      "phase": 2,
+      "parts": 29,
+      "triangles": 12800,
+      "groups": 6
+    },
+    {
+      "id": "c_seis_rodas_1",
+      "name": "Seis rodas (rover) (var. 2)",
+      "family": "rodas",
+      "phase": 2,
+      "parts": 34,
+      "triangles": 15232,
+      "groups": 6
+    },
+    {
+      "id": "c_esteiras_0",
+      "name": "Esteiras",
+      "family": "esteira",
+      "phase": 2,
+      "parts": 18,
+      "triangles": 9344,
+      "groups": 0
+    },
+    {
+      "id": "c_esteiras_1",
+      "name": "Esteiras (var. 2)",
+      "family": "esteira",
+      "phase": 2,
+      "parts": 20,
+      "triangles": 10240,
+      "groups": 0
+    },
+    {
+      "id": "c_esteira_garra_0",
+      "name": "Esteira com garra",
+      "family": "esteira",
+      "phase": 3,
+      "parts": 24,
+      "triangles": 11904,
+      "groups": 2
+    },
+    {
+      "id": "c_bracos_rodas_0",
+      "name": "Braços e rodas",
+      "family": "rodas",
+      "phase": 3,
+      "parts": 29,
+      "triangles": 13696,
+      "groups": 4
+    },
+    {
+      "id": "c_bracos_rodas_1",
+      "name": "Braços e rodas (var. 2)",
+      "family": "rodas",
+      "phase": 3,
+      "parts": 29,
+      "triangles": 14464,
+      "groups": 4
+    },
+    {
+      "id": "c_bracos_garras_0",
+      "name": "Braços de garra",
+      "family": "rodas",
+      "phase": 4,
+      "parts": 29,
+      "triangles": 13952,
+      "groups": 4
+    },
+    {
+      "id": "c_bracos_articulados_0",
+      "name": "Braços articulados",
+      "family": "fixo",
+      "phase": 4,
+      "parts": 22,
+      "triangles": 11328,
+      "groups": 2
+    },
+    {
+      "id": "c_pernas_simples_0",
+      "name": "Pernas simples",
+      "family": "pernas",
+      "phase": 4,
+      "parts": 14,
+      "triangles": 7936,
+      "groups": 2
+    },
+    {
+      "id": "c_pernas_simples_1",
+      "name": "Pernas simples (var. 2)",
+      "family": "pernas",
+      "phase": 4,
+      "parts": 17,
+      "triangles": 9856,
+      "groups": 2
+    },
+    {
+      "id": "c_pernas_simples_2",
+      "name": "Pernas simples (var. 3)",
+      "family": "pernas",
+      "phase": 4,
+      "parts": 16,
+      "triangles": 8832,
+      "groups": 2
+    },
+    {
+      "id": "c_quatro_pernas_0",
+      "name": "Quatro pernas",
+      "family": "pernas",
+      "phase": 5,
+      "parts": 23,
+      "triangles": 12160,
+      "groups": 4
+    },
+    {
+      "id": "c_quatro_pernas_1",
+      "name": "Quatro pernas (var. 2)",
+      "family": "pernas",
+      "phase": 5,
+      "parts": 23,
+      "triangles": 11520,
+      "groups": 4
+    },
+    {
+      "id": "c_quatro_pernas_2",
+      "name": "Quatro pernas (var. 3)",
+      "family": "pernas",
+      "phase": 5,
+      "parts": 24,
+      "triangles": 12928,
+      "groups": 4
+    },
+    {
+      "id": "c_seis_pernas_0",
+      "name": "Seis pernas",
+      "family": "pernas",
+      "phase": 5,
+      "parts": 24,
+      "triangles": 11648,
+      "groups": 6
+    },
+    {
+      "id": "c_oito_pernas_0",
+      "name": "Oito pernas (aranha)",
+      "family": "pernas",
+      "phase": 6,
+      "parts": 29,
+      "triangles": 13376,
+      "groups": 8
+    },
+    {
+      "id": "c_tripe_0",
+      "name": "Tripé",
+      "family": "pernas",
+      "phase": 5,
+      "parts": 17,
+      "triangles": 8320,
+      "groups": 3
+    },
+    {
+      "id": "c_humanoide_inicial_0",
+      "name": "Humanoide inicial",
+      "family": "pernas",
+      "phase": 6,
+      "parts": 16,
+      "triangles": 9088,
+      "groups": 4
+    },
+    {
+      "id": "c_humanoide_inicial_1",
+      "name": "Humanoide inicial (var. 2)",
+      "family": "pernas",
+      "phase": 6,
+      "parts": 18,
+      "triangles": 9984,
+      "groups": 4
+    },
+    {
+      "id": "c_humanoide_completo_0",
+      "name": "Humanoide completo",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 34,
+      "triangles": 17856,
+      "groups": 4
+    },
+    {
+      "id": "c_humanoide_completo_1",
+      "name": "Humanoide completo (var. 2)",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 36,
+      "triangles": 18752,
+      "groups": 4
+    },
+    {
+      "id": "c_humanoide_completo_2",
+      "name": "Humanoide completo (var. 3)",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 35,
+      "triangles": 18432,
+      "groups": 4
+    },
+    {
+      "id": "c_humanoide_completo_3",
+      "name": "Humanoide completo (var. 4)",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 34,
+      "triangles": 18048,
+      "groups": 4
+    },
+    {
+      "id": "c_multi_manipulador_0",
+      "name": "Manipulador múltiplo",
+      "family": "fixo",
+      "phase": 7,
+      "parts": 37,
+      "triangles": 17600,
+      "groups": 6
+    },
+    {
+      "id": "c_multi_manipulador_1",
+      "name": "Manipulador múltiplo (var. 2)",
+      "family": "fixo",
+      "phase": 7,
+      "parts": 26,
+      "triangles": 12480,
+      "groups": 4
+    },
+    {
+      "id": "c_multi_manipulador_2",
+      "name": "Manipulador múltiplo (var. 3)",
+      "family": "fixo",
+      "phase": 7,
+      "parts": 48,
+      "triangles": 22720,
+      "groups": 8
+    },
+    {
+      "id": "c_hibrido_0",
+      "name": "Híbrido centauro",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 35,
+      "triangles": 16768,
+      "groups": 6
+    },
+    {
+      "id": "c_hibrido_1",
+      "name": "Híbrido centauro (var. 2)",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 35,
+      "triangles": 17536,
+      "groups": 6
+    },
+    {
+      "id": "c_mecha_0",
+      "name": "Mecha pesado",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 25,
+      "triangles": 13184,
+      "groups": 4
+    },
+    {
+      "id": "c_mecha_1",
+      "name": "Mecha pesado (var. 2)",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 33,
+      "triangles": 17024,
+      "groups": 4
+    },
+    {
+      "id": "c_mecha_2",
+      "name": "Mecha pesado (var. 3)",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 23,
+      "triangles": 12416,
+      "groups": 4
+    },
+    {
+      "id": "c_garras_caranguejo_0",
+      "name": "Caranguejo",
+      "family": "pernas",
+      "phase": 4,
+      "parts": 32,
+      "triangles": 14080,
+      "groups": 8
+    },
+    {
+      "id": "c_bola_rolante_0",
+      "name": "Bola rolante",
+      "family": "rolar",
+      "phase": 1,
+      "parts": 7,
+      "triangles": 3840,
+      "groups": 0
+    },
+    {
+      "id": "c_cubo_saltador_0",
+      "name": "Cubo saltador",
+      "family": "salto",
+      "phase": 2,
+      "parts": 21,
+      "triangles": 11648,
+      "groups": 0
+    },
+    {
+      "id": "c_drone_0",
+      "name": "Drone",
+      "family": "voo",
+      "phase": 7,
+      "parts": 21,
+      "triangles": 11008,
+      "groups": 0
+    },
+    {
+      "id": "c_drone_1",
+      "name": "Drone (var. 2)",
+      "family": "voo",
+      "phase": 7,
+      "parts": 29,
+      "triangles": 15232,
+      "groups": 0
+    },
+    {
+      "id": "c_drone_2",
+      "name": "Drone (var. 3)",
+      "family": "voo",
+      "phase": 7,
+      "parts": 17,
+      "triangles": 8896,
+      "groups": 0
+    },
+    {
+      "id": "c_disco_0",
+      "name": "Disco flutuante",
+      "family": "flutuar",
+      "phase": 6,
+      "parts": 11,
+      "triangles": 5824,
+      "groups": 0
+    },
+    {
+      "id": "c_lagarta_0",
+      "name": "Lagarta",
+      "family": "pernas",
+      "phase": 3,
+      "parts": 23,
+      "triangles": 10624,
+      "groups": 10
+    },
+    {
+      "id": "c_lagarta_1",
+      "name": "Lagarta (var. 2)",
+      "family": "pernas",
+      "phase": 3,
+      "parts": 29,
+      "triangles": 13184,
+      "groups": 14
+    },
+    {
+      "id": "c_cobra_0",
+      "name": "Cobra",
+      "family": "serpentear",
+      "phase": 4,
+      "parts": 12,
+      "triangles": 6912,
+      "groups": 0
+    },
+    {
+      "id": "c_cobra_1",
+      "name": "Cobra (var. 2)",
+      "family": "serpentear",
+      "phase": 4,
+      "parts": 15,
+      "triangles": 8448,
+      "groups": 0
+    },
+    {
+      "id": "c_polvo_0",
+      "name": "Polvo",
+      "family": "pernas",
+      "phase": 7,
+      "parts": 26,
+      "triangles": 11520,
+      "groups": 8
+    },
+    {
+      "id": "c_polvo_1",
+      "name": "Polvo (var. 2)",
+      "family": "pernas",
+      "phase": 7,
+      "parts": 20,
+      "triangles": 8960,
+      "groups": 6
+    },
+    {
+      "id": "c_polvo_2",
+      "name": "Polvo (var. 3)",
+      "family": "pernas",
+      "phase": 7,
+      "parts": 32,
+      "triangles": 14080,
+      "groups": 10
+    },
+    {
+      "id": "c_tartaruga_0",
+      "name": "Tartaruga",
+      "family": "pernas",
+      "phase": 3,
+      "parts": 13,
+      "triangles": 6976,
+      "groups": 4
+    },
+    {
+      "id": "c_passaro_0",
+      "name": "Pássaro",
+      "family": "pernas",
+      "phase": 6,
+      "parts": 15,
+      "triangles": 8448,
+      "groups": 4
+    },
+    {
+      "id": "c_guindaste_0",
+      "name": "Guindaste",
+      "family": "esteira",
+      "phase": 5,
+      "parts": 25,
+      "triangles": 12544,
+      "groups": 0
+    },
+    {
+      "id": "c_escavadeira_0",
+      "name": "Escavadeira",
+      "family": "esteira",
+      "phase": 5,
+      "parts": 19,
+      "triangles": 9728,
+      "groups": 0
+    },
+    {
+      "id": "c_empilhadeira_0",
+      "name": "Empilhadeira",
+      "family": "rodas",
+      "phase": 4,
+      "parts": 20,
+      "triangles": 10112,
+      "groups": 4
+    },
+    {
+      "id": "c_pogo_0",
+      "name": "Pogo saltador",
+      "family": "salto",
+      "phase": 2,
+      "parts": 15,
+      "triangles": 7616,
+      "groups": 0
+    },
+    {
+      "id": "c_lancha_0",
+      "name": "Lancha",
+      "family": "água",
+      "phase": 5,
+      "parts": 10,
+      "triangles": 6208,
+      "groups": 0
+    },
+    {
+      "id": "c_peixe_0",
+      "name": "Peixe",
+      "family": "água",
+      "phase": 5,
+      "parts": 7,
+      "triangles": 4864,
+      "groups": 2
+    },
+    {
+      "id": "c_libelula_0",
+      "name": "Libélula",
+      "family": "voo",
+      "phase": 7,
+      "parts": 10,
+      "triangles": 6144,
+      "groups": 4
+    },
+    {
+      "id": "c_cabeca_flutuante_0",
+      "name": "Cabeça flutuante",
+      "family": "flutuar",
+      "phase": 6,
+      "parts": 13,
+      "triangles": 7360,
+      "groups": 2
+    },
+    {
+      "id": "c_totem_0",
+      "name": "Totem de módulos",
+      "family": "rodas",
+      "phase": 4,
+      "parts": 12,
+      "triangles": 7808,
+      "groups": 0
+    },
+    {
+      "id": "c_totem_1",
+      "name": "Totem de módulos (var. 2)",
+      "family": "rodas",
+      "phase": 4,
+      "parts": 14,
+      "triangles": 9344,
+      "groups": 0
+    },
+    {
+      "id": "c_totem_2",
+      "name": "Totem de módulos (var. 3)",
+      "family": "rodas",
+      "phase": 4,
+      "parts": 10,
+      "triangles": 6272,
+      "groups": 0
+    },
+    {
+      "id": "c_aranha_esfera_0",
+      "name": "Aranha-esfera",
+      "family": "pernas",
+      "phase": 6,
+      "parts": 19,
+      "triangles": 9024,
+      "groups": 4
+    },
+    {
+      "id": "c_escorpiao_0",
+      "name": "Escorpião",
+      "family": "pernas",
+      "phase": 7,
+      "parts": 23,
+      "triangles": 10752,
+      "groups": 6
+    },
+    {
+      "id": "c_blocos_0",
+      "name": "Corpo de blocos",
+      "family": "rodas",
+      "phase": 2,
+      "parts": 12,
+      "triangles": 7680,
+      "groups": 0
+    },
+    {
+      "id": "c_guincho_0",
+      "name": "Guincho",
+      "family": "rodas",
+      "phase": 3,
+      "parts": 13,
+      "triangles": 6464,
+      "groups": 2
+    },
+    {
+      "id": "c_gato_0",
+      "name": "Gato robô",
+      "family": "pernas",
+      "phase": 5,
+      "parts": 25,
+      "triangles": 12544,
+      "groups": 4
+    },
+    {
+      "id": "c_tatu_0",
+      "name": "Tatu",
+      "family": "pernas",
+      "phase": 4,
+      "parts": 14,
+      "triangles": 7680,
+      "groups": 4
+    },
+    {
+      "id": "c_escudo_0",
+      "name": "Defensor com escudo",
+      "family": "rodas",
+      "phase": 5,
+      "parts": 12,
+      "triangles": 6656,
+      "groups": 2
+    },
+    {
+      "id": "c_bancada_0",
+      "name": "Bot-bancada",
+      "family": "fixo",
+      "phase": 3,
+      "parts": 11,
+      "triangles": 6272,
+      "groups": 0
+    },
+    {
+      "id": "m_rodas2_cabeca",
+      "name": "Duas rodas + Cabeça",
+      "family": "rodas",
+      "phase": 1,
+      "parts": 12,
+      "triangles": 5888,
+      "groups": 2
+    },
+    {
+      "id": "m_rodas2_garra",
+      "name": "Duas rodas + Garra",
+      "family": "rodas",
+      "phase": 3,
+      "parts": 19,
+      "triangles": 9728,
+      "groups": 4
+    },
+    {
+      "id": "m_rodas2_bracos",
+      "name": "Duas rodas + Braços",
+      "family": "rodas",
+      "phase": 4,
+      "parts": 24,
+      "triangles": 11776,
+      "groups": 4
+    },
+    {
+      "id": "m_rodas2_garras2",
+      "name": "Duas rodas + Duas garras",
+      "family": "rodas",
+      "phase": 5,
+      "parts": 26,
+      "triangles": 12928,
+      "groups": 4
+    },
+    {
+      "id": "m_rodas2_torso",
+      "name": "Duas rodas + Torso",
+      "family": "rodas",
+      "phase": 7,
+      "parts": 29,
+      "triangles": 13952,
+      "groups": 4
+    },
+    {
+      "id": "m_rodas2_canhao",
+      "name": "Duas rodas + Canhões",
+      "family": "rodas",
+      "phase": 6,
+      "parts": 17,
+      "triangles": 8704,
+      "groups": 2
+    },
+    {
+      "id": "m_rodas2_asas",
+      "name": "Duas rodas + Asas",
+      "family": "rodas",
+      "phase": 6,
+      "parts": 14,
+      "triangles": 7808,
+      "groups": 4
+    },
+    {
+      "id": "m_rodas2_sensor",
+      "name": "Duas rodas + Olho sensor",
+      "family": "rodas",
+      "phase": 0,
+      "parts": 12,
+      "triangles": 5568,
+      "groups": 2
+    },
+    {
+      "id": "m_rodas4_cabeca",
+      "name": "Quatro rodas + Cabeça",
+      "family": "rodas",
+      "phase": 1,
+      "parts": 18,
+      "triangles": 8192,
+      "groups": 4
+    },
+    {
+      "id": "m_rodas4_garra",
+      "name": "Quatro rodas + Garra",
+      "family": "rodas",
+      "phase": 3,
+      "parts": 25,
+      "triangles": 12032,
+      "groups": 6
+    },
+    {
+      "id": "m_rodas4_bracos",
+      "name": "Quatro rodas + Braços",
+      "family": "rodas",
+      "phase": 4,
+      "parts": 30,
+      "triangles": 14080,
+      "groups": 6
+    },
+    {
+      "id": "m_rodas4_garras2",
+      "name": "Quatro rodas + Duas garras",
+      "family": "rodas",
+      "phase": 5,
+      "parts": 32,
+      "triangles": 15232,
+      "groups": 6
+    },
+    {
+      "id": "m_rodas4_torso",
+      "name": "Quatro rodas + Torso",
+      "family": "rodas",
+      "phase": 7,
+      "parts": 35,
+      "triangles": 16256,
+      "groups": 6
+    },
+    {
+      "id": "m_rodas4_multi",
+      "name": "Quatro rodas + Multibraços",
+      "family": "rodas",
+      "phase": 7,
+      "parts": 39,
+      "triangles": 17920,
+      "groups": 8
+    },
+    {
+      "id": "m_rodas4_canhao",
+      "name": "Quatro rodas + Canhões",
+      "family": "rodas",
+      "phase": 6,
+      "parts": 23,
+      "triangles": 11008,
+      "groups": 4
+    },
+    {
+      "id": "m_rodas4_guindaste",
+      "name": "Quatro rodas + Guindaste",
+      "family": "rodas",
+      "phase": 5,
+      "parts": 24,
+      "triangles": 11264,
+      "groups": 4
+    },
+    {
+      "id": "m_rodas4_asas",
+      "name": "Quatro rodas + Asas",
+      "family": "rodas",
+      "phase": 6,
+      "parts": 20,
+      "triangles": 10112,
+      "groups": 6
+    },
+    {
+      "id": "m_rodas4_sensor",
+      "name": "Quatro rodas + Olho sensor",
+      "family": "rodas",
+      "phase": 0,
+      "parts": 18,
+      "triangles": 7872,
+      "groups": 4
+    },
+    {
+      "id": "m_rodas6_cabeca",
+      "name": "Seis rodas + Cabeça",
+      "family": "rodas",
+      "phase": 2,
+      "parts": 24,
+      "triangles": 10496,
+      "groups": 6
+    },
+    {
+      "id": "m_rodas6_garra",
+      "name": "Seis rodas + Garra",
+      "family": "rodas",
+      "phase": 4,
+      "parts": 31,
+      "triangles": 14336,
+      "groups": 8
+    },
+    {
+      "id": "m_rodas6_bracos",
+      "name": "Seis rodas + Braços",
+      "family": "rodas",
+      "phase": 5,
+      "parts": 36,
+      "triangles": 16384,
+      "groups": 8
+    },
+    {
+      "id": "m_rodas6_garras2",
+      "name": "Seis rodas + Duas garras",
+      "family": "rodas",
+      "phase": 6,
+      "parts": 38,
+      "triangles": 17536,
+      "groups": 8
+    },
+    {
+      "id": "m_rodas6_torso",
+      "name": "Seis rodas + Torso",
+      "family": "rodas",
+      "phase": 8,
+      "parts": 41,
+      "triangles": 18560,
+      "groups": 8
+    },
+    {
+      "id": "m_rodas6_multi",
+      "name": "Seis rodas + Multibraços",
+      "family": "rodas",
+      "phase": 8,
+      "parts": 45,
+      "triangles": 20224,
+      "groups": 10
+    },
+    {
+      "id": "m_rodas6_canhao",
+      "name": "Seis rodas + Canhões",
+      "family": "rodas",
+      "phase": 7,
+      "parts": 29,
+      "triangles": 13312,
+      "groups": 6
+    },
+    {
+      "id": "m_rodas6_guindaste",
+      "name": "Seis rodas + Guindaste",
+      "family": "rodas",
+      "phase": 6,
+      "parts": 30,
+      "triangles": 13568,
+      "groups": 6
+    },
+    {
+      "id": "m_rodas6_asas",
+      "name": "Seis rodas + Asas",
+      "family": "rodas",
+      "phase": 7,
+      "parts": 26,
+      "triangles": 12416,
+      "groups": 8
+    },
+    {
+      "id": "m_rodas6_sensor",
+      "name": "Seis rodas + Olho sensor",
+      "family": "rodas",
+      "phase": 1,
+      "parts": 24,
+      "triangles": 10176,
+      "groups": 6
+    },
+    {
+      "id": "m_esteiras_cabeca",
+      "name": "Esteiras + Cabeça",
+      "family": "esteira",
+      "phase": 2,
+      "parts": 18,
+      "triangles": 8960,
+      "groups": 0
+    },
+    {
+      "id": "m_esteiras_garra",
+      "name": "Esteiras + Garra",
+      "family": "esteira",
+      "phase": 4,
+      "parts": 25,
+      "triangles": 12800,
+      "groups": 2
+    },
+    {
+      "id": "m_esteiras_bracos",
+      "name": "Esteiras + Braços",
+      "family": "esteira",
+      "phase": 5,
+      "parts": 30,
+      "triangles": 14848,
+      "groups": 2
+    },
+    {
+      "id": "m_esteiras_garras2",
+      "name": "Esteiras + Duas garras",
+      "family": "esteira",
+      "phase": 6,
+      "parts": 32,
+      "triangles": 16000,
+      "groups": 2
+    },
+    {
+      "id": "m_esteiras_torso",
+      "name": "Esteiras + Torso",
+      "family": "esteira",
+      "phase": 8,
+      "parts": 35,
+      "triangles": 17024,
+      "groups": 2
+    },
+    {
+      "id": "m_esteiras_multi",
+      "name": "Esteiras + Multibraços",
+      "family": "esteira",
+      "phase": 8,
+      "parts": 39,
+      "triangles": 18688,
+      "groups": 4
+    },
+    {
+      "id": "m_esteiras_canhao",
+      "name": "Esteiras + Canhões",
+      "family": "esteira",
+      "phase": 7,
+      "parts": 23,
+      "triangles": 11776,
+      "groups": 0
+    },
+    {
+      "id": "m_esteiras_guindaste",
+      "name": "Esteiras + Guindaste",
+      "family": "esteira",
+      "phase": 6,
+      "parts": 24,
+      "triangles": 12032,
+      "groups": 0
+    },
+    {
+      "id": "m_esteiras_asas",
+      "name": "Esteiras + Asas",
+      "family": "esteira",
+      "phase": 7,
+      "parts": 20,
+      "triangles": 10880,
+      "groups": 2
+    },
+    {
+      "id": "m_esteiras_sensor",
+      "name": "Esteiras + Olho sensor",
+      "family": "esteira",
+      "phase": 1,
+      "parts": 18,
+      "triangles": 8640,
+      "groups": 0
+    },
+    {
+      "id": "m_pernas2_cabeca",
+      "name": "Duas pernas + Cabeça",
+      "family": "pernas",
+      "phase": 3,
+      "parts": 14,
+      "triangles": 7680,
+      "groups": 2
+    },
+    {
+      "id": "m_pernas2_garra",
+      "name": "Duas pernas + Garra",
+      "family": "pernas",
+      "phase": 5,
+      "parts": 21,
+      "triangles": 11520,
+      "groups": 4
+    },
+    {
+      "id": "m_pernas2_bracos",
+      "name": "Duas pernas + Braços",
+      "family": "pernas",
+      "phase": 6,
+      "parts": 26,
+      "triangles": 13568,
+      "groups": 4
+    },
+    {
+      "id": "m_pernas2_garras2",
+      "name": "Duas pernas + Duas garras",
+      "family": "pernas",
+      "phase": 7,
+      "parts": 28,
+      "triangles": 14720,
+      "groups": 4
+    },
+    {
+      "id": "m_pernas2_torso",
+      "name": "Duas pernas + Torso",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 31,
+      "triangles": 15744,
+      "groups": 4
+    },
+    {
+      "id": "m_pernas2_multi",
+      "name": "Duas pernas + Multibraços",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 35,
+      "triangles": 17408,
+      "groups": 6
+    },
+    {
+      "id": "m_pernas2_canhao",
+      "name": "Duas pernas + Canhões",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 19,
+      "triangles": 10496,
+      "groups": 2
+    },
+    {
+      "id": "m_pernas2_guindaste",
+      "name": "Duas pernas + Guindaste",
+      "family": "pernas",
+      "phase": 7,
+      "parts": 20,
+      "triangles": 10752,
+      "groups": 2
+    },
+    {
+      "id": "m_pernas2_asas",
+      "name": "Duas pernas + Asas",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 16,
+      "triangles": 9600,
+      "groups": 4
+    },
+    {
+      "id": "m_pernas2_sensor",
+      "name": "Duas pernas + Olho sensor",
+      "family": "pernas",
+      "phase": 2,
+      "parts": 14,
+      "triangles": 7360,
+      "groups": 2
+    },
+    {
+      "id": "m_pernas4_cabeca",
+      "name": "Quatro pernas + Cabeça",
+      "family": "pernas",
+      "phase": 3,
+      "parts": 22,
+      "triangles": 10752,
+      "groups": 4
+    },
+    {
+      "id": "m_pernas4_garra",
+      "name": "Quatro pernas + Garra",
+      "family": "pernas",
+      "phase": 5,
+      "parts": 29,
+      "triangles": 14592,
+      "groups": 6
+    },
+    {
+      "id": "m_pernas4_bracos",
+      "name": "Quatro pernas + Braços",
+      "family": "pernas",
+      "phase": 6,
+      "parts": 34,
+      "triangles": 16640,
+      "groups": 6
+    },
+    {
+      "id": "m_pernas4_garras2",
+      "name": "Quatro pernas + Duas garras",
+      "family": "pernas",
+      "phase": 7,
+      "parts": 36,
+      "triangles": 17792,
+      "groups": 6
+    },
+    {
+      "id": "m_pernas4_torso",
+      "name": "Quatro pernas + Torso",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 39,
+      "triangles": 18816,
+      "groups": 6
+    },
+    {
+      "id": "m_pernas4_multi",
+      "name": "Quatro pernas + Multibraços",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 43,
+      "triangles": 20480,
+      "groups": 8
+    },
+    {
+      "id": "m_pernas4_canhao",
+      "name": "Quatro pernas + Canhões",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 27,
+      "triangles": 13568,
+      "groups": 4
+    },
+    {
+      "id": "m_pernas4_guindaste",
+      "name": "Quatro pernas + Guindaste",
+      "family": "pernas",
+      "phase": 7,
+      "parts": 28,
+      "triangles": 13824,
+      "groups": 4
+    },
+    {
+      "id": "m_pernas4_asas",
+      "name": "Quatro pernas + Asas",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 24,
+      "triangles": 12672,
+      "groups": 6
+    },
+    {
+      "id": "m_pernas4_sensor",
+      "name": "Quatro pernas + Olho sensor",
+      "family": "pernas",
+      "phase": 2,
+      "parts": 22,
+      "triangles": 10432,
+      "groups": 4
+    },
+    {
+      "id": "m_pernas6_cabeca",
+      "name": "Seis pernas + Cabeça",
+      "family": "pernas",
+      "phase": 4,
+      "parts": 24,
+      "triangles": 11264,
+      "groups": 6
+    },
+    {
+      "id": "m_pernas6_garra",
+      "name": "Seis pernas + Garra",
+      "family": "pernas",
+      "phase": 6,
+      "parts": 31,
+      "triangles": 15104,
+      "groups": 8
+    },
+    {
+      "id": "m_pernas6_bracos",
+      "name": "Seis pernas + Braços",
+      "family": "pernas",
+      "phase": 7,
+      "parts": 36,
+      "triangles": 17152,
+      "groups": 8
+    },
+    {
+      "id": "m_pernas6_garras2",
+      "name": "Seis pernas + Duas garras",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 38,
+      "triangles": 18304,
+      "groups": 8
+    },
+    {
+      "id": "m_pernas6_torso",
+      "name": "Seis pernas + Torso",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 41,
+      "triangles": 19328,
+      "groups": 8
+    },
+    {
+      "id": "m_pernas6_multi",
+      "name": "Seis pernas + Multibraços",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 45,
+      "triangles": 20992,
+      "groups": 10
+    },
+    {
+      "id": "m_pernas6_canhao",
+      "name": "Seis pernas + Canhões",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 29,
+      "triangles": 14080,
+      "groups": 6
+    },
+    {
+      "id": "m_pernas6_guindaste",
+      "name": "Seis pernas + Guindaste",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 30,
+      "triangles": 14336,
+      "groups": 6
+    },
+    {
+      "id": "m_pernas6_asas",
+      "name": "Seis pernas + Asas",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 26,
+      "triangles": 13184,
+      "groups": 8
+    },
+    {
+      "id": "m_pernas6_sensor",
+      "name": "Seis pernas + Olho sensor",
+      "family": "pernas",
+      "phase": 3,
+      "parts": 24,
+      "triangles": 10944,
+      "groups": 6
+    },
+    {
+      "id": "m_pernas8_cabeca",
+      "name": "Oito pernas + Cabeça",
+      "family": "pernas",
+      "phase": 4,
+      "parts": 30,
+      "triangles": 13568,
+      "groups": 8
+    },
+    {
+      "id": "m_pernas8_garra",
+      "name": "Oito pernas + Garra",
+      "family": "pernas",
+      "phase": 6,
+      "parts": 37,
+      "triangles": 17408,
+      "groups": 10
+    },
+    {
+      "id": "m_pernas8_bracos",
+      "name": "Oito pernas + Braços",
+      "family": "pernas",
+      "phase": 7,
+      "parts": 42,
+      "triangles": 19456,
+      "groups": 10
+    },
+    {
+      "id": "m_pernas8_garras2",
+      "name": "Oito pernas + Duas garras",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 44,
+      "triangles": 20608,
+      "groups": 10
+    },
+    {
+      "id": "m_pernas8_torso",
+      "name": "Oito pernas + Torso",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 47,
+      "triangles": 21632,
+      "groups": 10
+    },
+    {
+      "id": "m_pernas8_multi",
+      "name": "Oito pernas + Multibraços",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 51,
+      "triangles": 23296,
+      "groups": 12
+    },
+    {
+      "id": "m_pernas8_canhao",
+      "name": "Oito pernas + Canhões",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 35,
+      "triangles": 16384,
+      "groups": 8
+    },
+    {
+      "id": "m_pernas8_guindaste",
+      "name": "Oito pernas + Guindaste",
+      "family": "pernas",
+      "phase": 8,
+      "parts": 36,
+      "triangles": 16640,
+      "groups": 8
+    },
+    {
+      "id": "m_pernas8_asas",
+      "name": "Oito pernas + Asas",
+      "family": "pernas",
+      "phase": 9,
+      "parts": 32,
+      "triangles": 15488,
+      "groups": 10
+    },
+    {
+      "id": "m_pernas8_sensor",
+      "name": "Oito pernas + Olho sensor",
+      "family": "pernas",
+      "phase": 3,
+      "parts": 30,
+      "triangles": 13248,
+      "groups": 8
+    },
+    {
+      "id": "m_bola_cabeca",
+      "name": "Bola rolante + Cabeça",
+      "family": "rolar",
+      "phase": 1,
+      "parts": 8,
+      "triangles": 4480,
+      "groups": 0
+    },
+    {
+      "id": "m_bola_garra",
+      "name": "Bola rolante + Garra",
+      "family": "rolar",
+      "phase": 3,
+      "parts": 15,
+      "triangles": 8320,
+      "groups": 2
+    },
+    {
+      "id": "m_bola_bracos",
+      "name": "Bola rolante + Braços",
+      "family": "rolar",
+      "phase": 4,
+      "parts": 20,
+      "triangles": 10368,
+      "groups": 2
+    },
+    {
+      "id": "m_bola_garras2",
+      "name": "Bola rolante + Duas garras",
+      "family": "rolar",
+      "phase": 5,
+      "parts": 22,
+      "triangles": 11520,
+      "groups": 2
+    },
+    {
+      "id": "m_bola_torso",
+      "name": "Bola rolante + Torso",
+      "family": "rolar",
+      "phase": 7,
+      "parts": 25,
+      "triangles": 12544,
+      "groups": 2
+    },
+    {
+      "id": "m_bola_asas",
+      "name": "Bola rolante + Asas",
+      "family": "rolar",
+      "phase": 6,
+      "parts": 10,
+      "triangles": 6400,
+      "groups": 2
+    },
+    {
+      "id": "m_bola_sensor",
+      "name": "Bola rolante + Olho sensor",
+      "family": "rolar",
+      "phase": 0,
+      "parts": 8,
+      "triangles": 4160,
+      "groups": 0
+    },
+    {
+      "id": "m_disco_cabeca",
+      "name": "Disco flutuante + Cabeça",
+      "family": "flutuar",
+      "phase": 3,
+      "parts": 7,
+      "triangles": 3776,
+      "groups": 0
+    },
+    {
+      "id": "m_disco_garra",
+      "name": "Disco flutuante + Garra",
+      "family": "flutuar",
+      "phase": 5,
+      "parts": 14,
+      "triangles": 7616,
+      "groups": 2
+    },
+    {
+      "id": "m_disco_bracos",
+      "name": "Disco flutuante + Braços",
+      "family": "flutuar",
+      "phase": 6,
+      "parts": 19,
+      "triangles": 9664,
+      "groups": 2
+    },
+    {
+      "id": "m_disco_garras2",
+      "name": "Disco flutuante + Duas garras",
+      "family": "flutuar",
+      "phase": 7,
+      "parts": 21,
+      "triangles": 10816,
+      "groups": 2
+    },
+    {
+      "id": "m_disco_torso",
+      "name": "Disco flutuante + Torso",
+      "family": "flutuar",
+      "phase": 9,
+      "parts": 24,
+      "triangles": 11840,
+      "groups": 2
+    },
+    {
+      "id": "m_disco_multi",
+      "name": "Disco flutuante + Multibraços",
+      "family": "flutuar",
+      "phase": 9,
+      "parts": 28,
+      "triangles": 13504,
+      "groups": 4
+    },
+    {
+      "id": "m_disco_canhao",
+      "name": "Disco flutuante + Canhões",
+      "family": "flutuar",
+      "phase": 8,
+      "parts": 12,
+      "triangles": 6592,
+      "groups": 0
+    },
+    {
+      "id": "m_disco_asas",
+      "name": "Disco flutuante + Asas",
+      "family": "flutuar",
+      "phase": 8,
+      "parts": 9,
+      "triangles": 5696,
+      "groups": 2
+    },
+    {
+      "id": "m_disco_sensor",
+      "name": "Disco flutuante + Olho sensor",
+      "family": "flutuar",
+      "phase": 2,
+      "parts": 7,
+      "triangles": 3456,
+      "groups": 0
+    },
+    {
+      "id": "m_mola_cabeca",
+      "name": "Mola saltadora + Cabeça",
+      "family": "salto",
+      "phase": 2,
+      "parts": 12,
+      "triangles": 6464,
+      "groups": 0
+    },
+    {
+      "id": "m_mola_garra",
+      "name": "Mola saltadora + Garra",
+      "family": "salto",
+      "phase": 4,
+      "parts": 19,
+      "triangles": 10304,
+      "groups": 2
+    },
+    {
+      "id": "m_mola_bracos",
+      "name": "Mola saltadora + Braços",
+      "family": "salto",
+      "phase": 5,
+      "parts": 24,
+      "triangles": 12352,
+      "groups": 2
+    },
+    {
+      "id": "m_mola_garras2",
+      "name": "Mola saltadora + Duas garras",
+      "family": "salto",
+      "phase": 6,
+      "parts": 26,
+      "triangles": 13504,
+      "groups": 2
+    },
+    {
+      "id": "m_mola_canhao",
+      "name": "Mola saltadora + Canhões",
+      "family": "salto",
+      "phase": 7,
+      "parts": 17,
+      "triangles": 9280,
+      "groups": 0
+    },
+    {
+      "id": "m_mola_asas",
+      "name": "Mola saltadora + Asas",
+      "family": "salto",
+      "phase": 7,
+      "parts": 14,
+      "triangles": 8384,
+      "groups": 2
+    },
+    {
+      "id": "m_mola_sensor",
+      "name": "Mola saltadora + Olho sensor",
+      "family": "salto",
+      "phase": 1,
+      "parts": 12,
+      "triangles": 6144,
+      "groups": 0
+    },
+    {
+      "id": "m_helices_cabeca",
+      "name": "Hélices + Cabeça",
+      "family": "voo",
+      "phase": 4,
+      "parts": 18,
+      "triangles": 8576,
+      "groups": 0
+    },
+    {
+      "id": "m_helices_garra",
+      "name": "Hélices + Garra",
+      "family": "voo",
+      "phase": 6,
+      "parts": 25,
+      "triangles": 12416,
+      "groups": 2
+    },
+    {
+      "id": "m_helices_bracos",
+      "name": "Hélices + Braços",
+      "family": "voo",
+      "phase": 7,
+      "parts": 30,
+      "triangles": 14464,
+      "groups": 2
+    },
+    {
+      "id": "m_helices_garras2",
+      "name": "Hélices + Duas garras",
+      "family": "voo",
+      "phase": 8,
+      "parts": 32,
+      "triangles": 15616,
+      "groups": 2
+    },
+    {
+      "id": "m_helices_multi",
+      "name": "Hélices + Multibraços",
+      "family": "voo",
+      "phase": 9,
+      "parts": 39,
+      "triangles": 18304,
+      "groups": 4
+    },
+    {
+      "id": "m_helices_canhao",
+      "name": "Hélices + Canhões",
+      "family": "voo",
+      "phase": 9,
+      "parts": 23,
+      "triangles": 11392,
+      "groups": 0
+    },
+    {
+      "id": "m_helices_asas",
+      "name": "Hélices + Asas",
+      "family": "voo",
+      "phase": 9,
+      "parts": 20,
+      "triangles": 10496,
+      "groups": 2
+    },
+    {
+      "id": "m_helices_sensor",
+      "name": "Hélices + Olho sensor",
+      "family": "voo",
+      "phase": 3,
+      "parts": 18,
+      "triangles": 8256,
+      "groups": 0
+    },
+    {
+      "id": "m_trilho_cabeca",
+      "name": "Trilho + Cabeça",
+      "family": "trilho",
+      "phase": 1,
+      "parts": 8,
+      "triangles": 5120,
+      "groups": 0
+    },
+    {
+      "id": "m_trilho_garra",
+      "name": "Trilho + Garra",
+      "family": "trilho",
+      "phase": 3,
+      "parts": 15,
+      "triangles": 8960,
+      "groups": 2
+    },
+    {
+      "id": "m_trilho_bracos",
+      "name": "Trilho + Braços",
+      "family": "trilho",
+      "phase": 4,
+      "parts": 20,
+      "triangles": 11008,
+      "groups": 2
+    },
+    {
+      "id": "m_trilho_garras2",
+      "name": "Trilho + Duas garras",
+      "family": "trilho",
+      "phase": 5,
+      "parts": 22,
+      "triangles": 12160,
+      "groups": 2
+    },
+    {
+      "id": "m_trilho_multi",
+      "name": "Trilho + Multibraços",
+      "family": "trilho",
+      "phase": 7,
+      "parts": 29,
+      "triangles": 14848,
+      "groups": 4
+    },
+    {
+      "id": "m_trilho_canhao",
+      "name": "Trilho + Canhões",
+      "family": "trilho",
+      "phase": 6,
+      "parts": 13,
+      "triangles": 7936,
+      "groups": 0
+    },
+    {
+      "id": "m_trilho_guindaste",
+      "name": "Trilho + Guindaste",
+      "family": "trilho",
+      "phase": 5,
+      "parts": 14,
+      "triangles": 8192,
+      "groups": 0
+    },
+    {
+      "id": "m_trilho_sensor",
+      "name": "Trilho + Olho sensor",
+      "family": "trilho",
+      "phase": 0,
+      "parts": 8,
+      "triangles": 4800,
+      "groups": 0
+    }
+  ]
+}
