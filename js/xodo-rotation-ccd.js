@@ -1,9 +1,9 @@
 'use strict';
 function rotationCCD(){
  const finite=Number.isFinite,vec=p=>Array.isArray(p)&&p.length===3&&p.every(finite),sub=(a,b)=>a.map((v,i)=>v-b[i]),norm=v=>Math.hypot(...v),dist=(a,b)=>norm(sub(a,b)),assert=(x,m)=>{if(!x)throw Error(m)};
- function validate(m){assert(m&&vec(m.center)&&vec(m.pivot)&&['x','y','z'].includes(m.axis)&&[m.radius,m.start,m.end].every(finite)&&m.radius>0,'Proxy inválido')}
- function center(m,t){let [x,y,z]=sub(m.center,m.pivot),a=m.start+(m.end-m.start)*t,c=Math.cos(a),s=Math.sin(a);if(m.axis==='x')[y,z]=[y*c-z*s,y*s+z*c];else if(m.axis==='y')[x,z]=[x*c+z*s,-x*s+z*c];else [x,y]=[x*c-y*s,x*s+y*c];return [x+m.pivot[0],y+m.pivot[1],z+m.pivot[2]]}
- function speed(m){let i='xyz'.indexOf(m.axis),r=norm(sub(m.center,m.pivot).map((v,j)=>i===j?0:v));return r*Math.abs(m.end-m.start)}
+ function validate(m){assert(m&&vec(m.center)&&vec(m.pivot)&&['x','y','z'].includes(m.axis)&&[m.radius,m.start,m.end].every(finite)&&m.radius>0&&(!m.law||m.law==='linear'||(m.law==='sine'&&finite(m.amplitude))),'Proxy inválido')}
+ function center(m,t){let [x,y,z]=sub(m.center,m.pivot),u=m.start+(m.end-m.start)*t,a=m.law==='sine'?m.amplitude*Math.sin(u):u,c=Math.cos(a),s=Math.sin(a);if(m.axis==='x')[y,z]=[y*c-z*s,y*s+z*c];else if(m.axis==='y')[x,z]=[x*c+z*s,-x*s+z*c];else [x,y]=[x*c-y*s,x*s+y*c];return [x+m.pivot[0],y+m.pivot[1],z+m.pivot[2]]}
+ function speed(m){let i='xyz'.indexOf(m.axis),r=norm(sub(m.center,m.pivot).map((v,j)=>i===j?0:v));return r*Math.abs(m.end-m.start)*(m.law==='sine'?Math.abs(m.amplitude):1)}
  // Distance between centers is Lipschitz, with bound sum of speeds.
  // This certifies separation of enclosing spheres, not collision of the meshes.
  function sweep(a,b,{maxDepth=14,tolerance=1e-8,maxNodes=32768}={}){
