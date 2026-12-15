@@ -1,0 +1,162 @@
+[
+  {
+    "id": "c_passaro_0",
+    "name": "Pássaro",
+    "pixels": 17965,
+    "bytes": 62332,
+    "parts": 18,
+    "remaining": 0
+  },
+  {
+    "id": "c_guindaste_0",
+    "name": "Guindaste",
+    "pixels": 22102,
+    "bytes": 82632,
+    "parts": 29,
+    "remaining": 0
+  },
+  {
+    "id": "c_escavadeira_0",
+    "name": "Escavadeira",
+    "pixels": 17022,
+    "bytes": 72508,
+    "parts": 21,
+    "remaining": 0
+  },
+  {
+    "id": "c_empilhadeira_0",
+    "name": "Empilhadeira",
+    "pixels": 30537,
+    "bytes": 82574,
+    "parts": 28,
+    "remaining": 6
+  },
+  {
+    "id": "c_pogo_0",
+    "name": "Pogo saltador",
+    "pixels": 18410,
+    "bytes": 61779,
+    "parts": 21,
+    "remaining": 0
+  },
+  {
+    "id": "c_lancha_0",
+    "name": "Lancha",
+    "pixels": 23419,
+    "bytes": 63730,
+    "parts": 11,
+    "remaining": 0
+  },
+  {
+    "id": "c_peixe_0",
+    "name": "Peixe",
+    "pixels": 18336,
+    "bytes": 55344,
+    "parts": 7,
+    "remaining": 0
+  },
+  {
+    "id": "c_libelula_0",
+    "name": "Libélula",
+    "pixels": 4868,
+    "bytes": 41034,
+    "parts": 18,
+    "remaining": 0
+  },
+  {
+    "id": "c_cabeca_flutuante_0",
+    "name": "Cabeça flutuante",
+    "pixels": 27043,
+    "bytes": 72706,
+    "parts": 20,
+    "remaining": 0
+  },
+  {
+    "id": "c_totem_0",
+    "name": "Totem de módulos",
+    "pixels": 24703,
+    "bytes": 69495,
+    "parts": 12,
+    "remaining": 0
+  },
+  {
+    "id": "c_totem_1",
+    "name": "Totem de módulos (var. 2)",
+    "pixels": 20624,
+    "bytes": 67040,
+    "parts": 14,
+    "remaining": 0
+  },
+  {
+    "id": "c_totem_2",
+    "name": "Totem de módulos (var. 3)",
+    "pixels": 30331,
+    "bytes": 71168,
+    "parts": 10,
+    "remaining": 0
+  },
+  {
+    "id": "c_aranha_esfera_0",
+    "name": "Aranha-esfera",
+    "pixels": 15220,
+    "bytes": 66104,
+    "parts": 19,
+    "remaining": 4
+  },
+  {
+    "id": "c_escorpiao_0",
+    "name": "Escorpião",
+    "pixels": 13036,
+    "bytes": 61572,
+    "parts": 28,
+    "remaining": 0
+  },
+  {
+    "id": "c_blocos_0",
+    "name": "Corpo de blocos",
+    "pixels": 41739,
+    "bytes": 86823,
+    "parts": 14,
+    "remaining": 0
+  },
+  {
+    "id": "c_guincho_0",
+    "name": "Guincho",
+    "pixels": 31855,
+    "bytes": 77756,
+    "parts": 16,
+    "remaining": 2
+  },
+  {
+    "id": "c_gato_0",
+    "name": "Gato robô",
+    "pixels": 20672,
+    "bytes": 75523,
+    "parts": 29,
+    "remaining": 0
+  },
+  {
+    "id": "c_tatu_0",
+    "name": "Tatu",
+    "pixels": 26472,
+    "bytes": 78886,
+    "parts": 18,
+    "remaining": 0
+  },
+  {
+    "id": "c_escudo_0",
+    "name": "Defensor com escudo",
+    "pixels": 36236,
+    "bytes": 77455,
+    "parts": 15,
+    "remaining": 2
+  },
+  {
+    "id": "c_bancada_0",
+    "name": "Bot-bancada",
+    "pixels": 19798,
+    "bytes": 60860,
+    "parts": 11,
+    "remaining": 0
+  }
+]
