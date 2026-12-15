@@ -1,0 +1,744 @@
+{
+  "catalogBlob": "81367fafc24d8f418d731b8263acdd4473bb7ea7",
+  "method": "3 fatores, 13 poses seleção + 37 poses segunda malha temporal; conectividade/pivôs; candidato exige zero novos pares amostrados",
+  "summary": {
+    "bodies": 11,
+    "trials": 33,
+    "candidates": 9,
+    "holdout": {
+      "before": 570,
+      "after": 224,
+      "legBefore": 396,
+      "legAfter": 44,
+      "newPairs": 14,
+      "emergentBefore": 52,
+      "emergentAfter": 100
+    },
+    "accepted": {
+      "before": 466,
+      "after": 170,
+      "legBefore": 324,
+      "legAfter": 36,
+      "newPairs": 0,
+      "emergentBefore": 44,
+      "emergentAfter": 72
+    }
+  },
+  "result": [
+    {
+      "id": "c_oito_pernas_0",
+      "groups": [
+        "perna_0_-1",
+        "perna_1_-1",
+        "perna_0_1",
+        "perna_1_1",
+        "perna_2_-1",
+        "perna_3_-1",
+        "perna_2_1",
+        "perna_3_1"
+      ],
+      "trials": [
+        {
+          "factor": 0.8,
+          "metrics": {
+            "before": 48,
+            "after": 16,
+            "legBefore": 36,
+            "legAfter": 4,
+            "newPairs": 0,
+            "emergentBefore": 0,
+            "emergentAfter": 4
+          },
+          "structure": true
+        },
+        {
+          "factor": 1,
+          "metrics": {
+            "before": 48,
+            "after": 18,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 0,
+            "emergentAfter": 6
+          },
+          "structure": true
+        },
+        {
+          "factor": 1.2,
+          "metrics": {
+            "before": 48,
+            "after": 18,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 0,
+            "emergentAfter": 6
+          },
+          "structure": true
+        }
+      ],
+      "chosen": 0.8,
+      "holdout": {
+        "before": 48,
+        "after": 16,
+        "legBefore": 36,
+        "legAfter": 4,
+        "newPairs": 0,
+        "emergentBefore": 0,
+        "emergentAfter": 4
+      },
+      "status": "CANDIDATE_REDUCED_NO_NEW_SAMPLED_PAIRS"
+    },
+    {
+      "id": "m_pernas8_cabeca",
+      "groups": [
+        "perna_0_-1",
+        "perna_1_-1",
+        "perna_0_1",
+        "perna_1_1",
+        "perna_2_-1",
+        "perna_3_-1",
+        "perna_2_1",
+        "perna_3_1"
+      ],
+      "trials": [
+        {
+          "factor": 0.8,
+          "metrics": {
+            "before": 48,
+            "after": 16,
+            "legBefore": 36,
+            "legAfter": 4,
+            "newPairs": 0,
+            "emergentBefore": 4,
+            "emergentAfter": 8
+          },
+          "structure": true
+        },
+        {
+          "factor": 1,
+          "metrics": {
+            "before": 48,
+            "after": 18,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        },
+        {
+          "factor": 1.2,
+          "metrics": {
+            "before": 48,
+            "after": 18,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        }
+      ],
+      "chosen": 0.8,
+      "holdout": {
+        "before": 48,
+        "after": 16,
+        "legBefore": 36,
+        "legAfter": 4,
+        "newPairs": 0,
+        "emergentBefore": 4,
+        "emergentAfter": 8
+      },
+      "status": "CANDIDATE_REDUCED_NO_NEW_SAMPLED_PAIRS"
+    },
+    {
+      "id": "m_pernas8_garra",
+      "groups": [
+        "perna_0_-1",
+        "perna_1_-1",
+        "perna_0_1",
+        "perna_1_1",
+        "perna_2_-1",
+        "perna_3_-1",
+        "perna_2_1",
+        "perna_3_1"
+      ],
+      "trials": [
+        {
+          "factor": 0.8,
+          "metrics": {
+            "before": 54,
+            "after": 22,
+            "legBefore": 36,
+            "legAfter": 4,
+            "newPairs": 0,
+            "emergentBefore": 4,
+            "emergentAfter": 8
+          },
+          "structure": true
+        },
+        {
+          "factor": 1,
+          "metrics": {
+            "before": 54,
+            "after": 24,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        },
+        {
+          "factor": 1.2,
+          "metrics": {
+            "before": 54,
+            "after": 24,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        }
+      ],
+      "chosen": 0.8,
+      "holdout": {
+        "before": 54,
+        "after": 22,
+        "legBefore": 36,
+        "legAfter": 4,
+        "newPairs": 0,
+        "emergentBefore": 4,
+        "emergentAfter": 8
+      },
+      "status": "CANDIDATE_REDUCED_NO_NEW_SAMPLED_PAIRS"
+    },
+    {
+      "id": "m_pernas8_bracos",
+      "groups": [
+        "perna_0_-1",
+        "perna_1_-1",
+        "perna_0_1",
+        "perna_1_1",
+        "perna_2_-1",
+        "perna_3_-1",
+        "perna_2_1",
+        "perna_3_1"
+      ],
+      "trials": [
+        {
+          "factor": 0.8,
+          "metrics": {
+            "before": 52,
+            "after": 24,
+            "legBefore": 36,
+            "legAfter": 4,
+            "newPairs": 4,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        },
+        {
+          "factor": 1,
+          "metrics": {
+            "before": 52,
+            "after": 26,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 6,
+            "emergentBefore": 4,
+            "emergentAfter": 12
+          },
+          "structure": true
+        },
+        {
+          "factor": 1.2,
+          "metrics": {
+            "before": 52,
+            "after": 26,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 6,
+            "emergentBefore": 4,
+            "emergentAfter": 14
+          },
+          "structure": true
+        }
+      ],
+      "chosen": 0.8,
+      "holdout": {
+        "before": 52,
+        "after": 24,
+        "legBefore": 36,
+        "legAfter": 4,
+        "newPairs": 4,
+        "emergentBefore": 4,
+        "emergentAfter": 10
+      },
+      "status": "REJECTED_NEW_OR_UNREDUCED_PAIRS"
+    },
+    {
+      "id": "m_pernas8_garras2",
+      "groups": [
+        "perna_0_-1",
+        "perna_1_-1",
+        "perna_0_1",
+        "perna_1_1",
+        "perna_2_-1",
+        "perna_3_-1",
+        "perna_2_1",
+        "perna_3_1"
+      ],
+      "trials": [
+        {
+          "factor": 0.8,
+          "metrics": {
+            "before": 52,
+            "after": 30,
+            "legBefore": 36,
+            "legAfter": 4,
+            "newPairs": 10,
+            "emergentBefore": 4,
+            "emergentAfter": 18
+          },
+          "structure": true
+        },
+        {
+          "factor": 1,
+          "metrics": {
+            "before": 52,
+            "after": 32,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 12,
+            "emergentBefore": 4,
+            "emergentAfter": 20
+          },
+          "structure": true
+        },
+        {
+          "factor": 1.2,
+          "metrics": {
+            "before": 52,
+            "after": 32,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 12,
+            "emergentBefore": 4,
+            "emergentAfter": 20
+          },
+          "structure": true
+        }
+      ],
+      "chosen": 0.8,
+      "holdout": {
+        "before": 52,
+        "after": 30,
+        "legBefore": 36,
+        "legAfter": 4,
+        "newPairs": 10,
+        "emergentBefore": 4,
+        "emergentAfter": 18
+      },
+      "status": "REJECTED_NEW_OR_UNREDUCED_PAIRS"
+    },
+    {
+      "id": "m_pernas8_torso",
+      "groups": [
+        "perna_0_-1",
+        "perna_1_-1",
+        "perna_0_1",
+        "perna_1_1",
+        "perna_2_-1",
+        "perna_3_-1",
+        "perna_2_1",
+        "perna_3_1"
+      ],
+      "trials": [
+        {
+          "factor": 0.8,
+          "metrics": {
+            "before": 70,
+            "after": 30,
+            "legBefore": 36,
+            "legAfter": 4,
+            "newPairs": 0,
+            "emergentBefore": 16,
+            "emergentAfter": 12
+          },
+          "structure": true
+        },
+        {
+          "factor": 1,
+          "metrics": {
+            "before": 70,
+            "after": 30,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 16,
+            "emergentAfter": 12
+          },
+          "structure": true
+        },
+        {
+          "factor": 1.2,
+          "metrics": {
+            "before": 70,
+            "after": 30,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 16,
+            "emergentAfter": 12
+          },
+          "structure": true
+        }
+      ],
+      "chosen": 0.8,
+      "holdout": {
+        "before": 70,
+        "after": 30,
+        "legBefore": 36,
+        "legAfter": 4,
+        "newPairs": 0,
+        "emergentBefore": 16,
+        "emergentAfter": 12
+      },
+      "status": "CANDIDATE_REDUCED_NO_NEW_SAMPLED_PAIRS"
+    },
+    {
+      "id": "m_pernas8_multi",
+      "groups": [
+        "perna_0_-1",
+        "perna_1_-1",
+        "perna_0_1",
+        "perna_1_1",
+        "perna_2_-1",
+        "perna_3_-1",
+        "perna_2_1",
+        "perna_3_1"
+      ],
+      "trials": [
+        {
+          "factor": 0.8,
+          "metrics": {
+            "before": 52,
+            "after": 20,
+            "legBefore": 36,
+            "legAfter": 4,
+            "newPairs": 0,
+            "emergentBefore": 4,
+            "emergentAfter": 8
+          },
+          "structure": true
+        },
+        {
+          "factor": 1,
+          "metrics": {
+            "before": 52,
+            "after": 22,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        },
+        {
+          "factor": 1.2,
+          "metrics": {
+            "before": 52,
+            "after": 22,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        }
+      ],
+      "chosen": 0.8,
+      "holdout": {
+        "before": 52,
+        "after": 20,
+        "legBefore": 36,
+        "legAfter": 4,
+        "newPairs": 0,
+        "emergentBefore": 4,
+        "emergentAfter": 8
+      },
+      "status": "CANDIDATE_REDUCED_NO_NEW_SAMPLED_PAIRS"
+    },
+    {
+      "id": "m_pernas8_canhao",
+      "groups": [
+        "perna_0_-1",
+        "perna_1_-1",
+        "perna_0_1",
+        "perna_1_1",
+        "perna_2_-1",
+        "perna_3_-1",
+        "perna_2_1",
+        "perna_3_1"
+      ],
+      "trials": [
+        {
+          "factor": 0.8,
+          "metrics": {
+            "before": 48,
+            "after": 16,
+            "legBefore": 36,
+            "legAfter": 4,
+            "newPairs": 0,
+            "emergentBefore": 4,
+            "emergentAfter": 8
+          },
+          "structure": true
+        },
+        {
+          "factor": 1,
+          "metrics": {
+            "before": 48,
+            "after": 18,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        },
+        {
+          "factor": 1.2,
+          "metrics": {
+            "before": 48,
+            "after": 18,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        }
+      ],
+      "chosen": 0.8,
+      "holdout": {
+        "before": 48,
+        "after": 16,
+        "legBefore": 36,
+        "legAfter": 4,
+        "newPairs": 0,
+        "emergentBefore": 4,
+        "emergentAfter": 8
+      },
+      "status": "CANDIDATE_REDUCED_NO_NEW_SAMPLED_PAIRS"
+    },
+    {
+      "id": "m_pernas8_guindaste",
+      "groups": [
+        "perna_0_-1",
+        "perna_1_-1",
+        "perna_0_1",
+        "perna_1_1",
+        "perna_2_-1",
+        "perna_3_-1",
+        "perna_2_1",
+        "perna_3_1"
+      ],
+      "trials": [
+        {
+          "factor": 0.8,
+          "metrics": {
+            "before": 48,
+            "after": 16,
+            "legBefore": 36,
+            "legAfter": 4,
+            "newPairs": 0,
+            "emergentBefore": 4,
+            "emergentAfter": 8
+          },
+          "structure": true
+        },
+        {
+          "factor": 1,
+          "metrics": {
+            "before": 48,
+            "after": 18,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        },
+        {
+          "factor": 1.2,
+          "metrics": {
+            "before": 48,
+            "after": 18,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        }
+      ],
+      "chosen": 0.8,
+      "holdout": {
+        "before": 48,
+        "after": 16,
+        "legBefore": 36,
+        "legAfter": 4,
+        "newPairs": 0,
+        "emergentBefore": 4,
+        "emergentAfter": 8
+      },
+      "status": "CANDIDATE_REDUCED_NO_NEW_SAMPLED_PAIRS"
+    },
+    {
+      "id": "m_pernas8_asas",
+      "groups": [
+        "perna_0_-1",
+        "perna_1_-1",
+        "perna_0_1",
+        "perna_1_1",
+        "perna_2_-1",
+        "perna_3_-1",
+        "perna_2_1",
+        "perna_3_1"
+      ],
+      "trials": [
+        {
+          "factor": 0.8,
+          "metrics": {
+            "before": 50,
+            "after": 18,
+            "legBefore": 36,
+            "legAfter": 4,
+            "newPairs": 0,
+            "emergentBefore": 4,
+            "emergentAfter": 8
+          },
+          "structure": true
+        },
+        {
+          "factor": 1,
+          "metrics": {
+            "before": 50,
+            "after": 20,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        },
+        {
+          "factor": 1.2,
+          "metrics": {
+            "before": 50,
+            "after": 20,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        }
+      ],
+      "chosen": 0.8,
+      "holdout": {
+        "before": 50,
+        "after": 18,
+        "legBefore": 36,
+        "legAfter": 4,
+        "newPairs": 0,
+        "emergentBefore": 4,
+        "emergentAfter": 8
+      },
+      "status": "CANDIDATE_REDUCED_NO_NEW_SAMPLED_PAIRS"
+    },
+    {
+      "id": "m_pernas8_sensor",
+      "groups": [
+        "perna_0_-1",
+        "perna_1_-1",
+        "perna_0_1",
+        "perna_1_1",
+        "perna_2_-1",
+        "perna_3_-1",
+        "perna_2_1",
+        "perna_3_1"
+      ],
+      "trials": [
+        {
+          "factor": 0.8,
+          "metrics": {
+            "before": 48,
+            "after": 16,
+            "legBefore": 36,
+            "legAfter": 4,
+            "newPairs": 0,
+            "emergentBefore": 4,
+            "emergentAfter": 8
+          },
+          "structure": true
+        },
+        {
+          "factor": 1,
+          "metrics": {
+            "before": 48,
+            "after": 18,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        },
+        {
+          "factor": 1.2,
+          "metrics": {
+            "before": 48,
+            "after": 18,
+            "legBefore": 36,
+            "legAfter": 6,
+            "newPairs": 2,
+            "emergentBefore": 4,
+            "emergentAfter": 10
+          },
+          "structure": true
+        }
+      ],
+      "chosen": 0.8,
+      "holdout": {
+        "before": 48,
+        "after": 16,
+        "legBefore": 36,
+        "legAfter": 4,
+        "newPairs": 0,
+        "emergentBefore": 4,
+        "emergentAfter": 8
+      },
+      "status": "CANDIDATE_REDUCED_NO_NEW_SAMPLED_PAIRS"
+    }
+  ]
+}
