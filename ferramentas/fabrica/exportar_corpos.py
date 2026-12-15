@@ -27,14 +27,19 @@ def montar():
         for v in range(nv):
             m = C.construir(ch, v); pal = PALETAS[n % len(PALETAS)]; n += 1
             sufixo = '' if v == 0 else f' (var. {v + 1})'
-            lst.append(dict(id=f'c_{ch}_{v}', nome=nome + sufixo, grupo='Formatos', fase=fase, desc=desc, loco=loco, pal=list(pal), pecas=r3(m.pecas), grupos=r3(m.grupos)))
+            lst.append(dict(id=f'c_{ch}_{v}', nome=nome + sufixo, grupo='Formatos', fase=fase, desc=desc, loco=loco, pal=list(pal), pecas=r3(m.pecas), grupos=r3(m.grupos), assemblyVersion=5))
     for b, c in M.todas():
         m = M.combinar(b, c); pal = PALETAS[n % len(PALETAS)]; n += 1
-        lst.append(dict(id=f'm_{b}_{c}', nome=m.nome, grupo='Modulares', fase=m.meta['fase'], desc=m.meta['desc'], loco=m.meta['loco'], pal=list(pal), pecas=r3(m.pecas), grupos=r3(m.grupos)))
+        lst.append(dict(id=f'm_{b}_{c}', nome=m.nome, grupo='Modulares', fase=m.meta['fase'], desc=m.meta['desc'], loco=m.meta['loco'], pal=list(pal), pecas=r3(m.pecas), grupos=r3(m.grupos), assemblyVersion=5))
     return lst
 
 if __name__ == '__main__':
     t = time.time(); lst = montar(); print(len(lst), 'corpos')
+    # A saída precisa passar pela auditoria de encaixes N5 antes de publicar.
+    import subprocess
+    script = os.path.join(os.path.dirname(__file__), '..', '..', 'testes', 'reconstruir-corpos-n5.cjs')
+    proc = subprocess.run(['node', script], input=json.dumps(lst, ensure_ascii=False), text=True, encoding='utf-8', capture_output=True, check=True)
+    lst = json.loads(proc.stdout)
     os.makedirs(SAIDA, exist_ok=True)
     json.dump(lst, open(os.path.join(SAIDA, 'corpos.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     js = '// corpos_v2.js — GERADO por fabrica/exportar_corpos.py (Claude, 06/12/2026). Não edite à mão: mude a fábrica e gere de novo.\n// Cada corpo = lista de peças geométricas (rbox, cyl, tcyl, sph, cap, tor, tela) + grupos de animação. Lido por corpos_modelos.js.\nexport const CORPOS_V2 = ' + json.dumps(lst, ensure_ascii=False, separators=(',', ':')) + ';\n'
