@@ -64,6 +64,14 @@ def tronco_rb(m, x, y, z, w, h, d, c='$1', j=None, luz=True, cinto=True):
 
 # ------------------------------------------------------------------ 1-3: sensor, ovo, oscilante
 def b_ovo(m, v):
+    if not v:
+        import math
+        def pos(x, y): return [x, y, .32 * math.sqrt(max(0, 1 - (x/.32)**2 - ((y-.48)/.46)**2))]
+        m.sph(0, .48, 0, .32, .46, .32, c='#fcfcff', n='casca branca')
+        for x in (-.082, .082): m.sph(*pos(x,.56), .017, .021, .013, c='#35334a', n='olho')
+        xy = [(-.062,.48),(-.035,.455),(0,.448),(.035,.455),(.062,.48)]
+        for a,b in zip(xy,xy[1:]): m.cap(pos(*a), pos(*b), .009, '#35334a', n='sorriso')
+        return
     m.cyl(0, 0, 0, 0.3, 0.05, '$2', r=0.02)
     m.sph(0, 0.5, 0, 0.32, 0.46, 0.32, c='$1', n='casca')
     for k, y in enumerate((0.3, 0.45, 0.6)): m.tor(0, y, 0, 0.3 - abs(y - 0.45) * 0.28, 0.012, '$2', g=0.9 if k == 1 else 0)
