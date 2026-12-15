@@ -6,16 +6,16 @@ from modelo import *
 
 # ------------------------------------------------------------------ peças comuns
 def cabeca(m, x, y, z, w=0.5, h=0.38, d=0.4, j=None, antena=False, orelhas=False, visor=False, chifres=False):
-    m.rbox(x, y, z, w, h, d, '$1', r=min(w, h) * 0.3, j=j, n='cabeca')
+    m.rbox(x, y, z, w, h, d, '$1', r=min(w, h) * 0.3, j=j, n='cabeca', centro_xz=True)
     m.tela(x, y + h * 0.5, z + d / 2 + 0.002, w * 0.8, h * 0.62, j=j)
     if antena:
         m.cyl(x, y + h - 0.01, z, 0.012, 0.13, METAL, j=j); m.sph(x, y + h + 0.15, z, 0.035, c=NEON, g=1, j=j)
     if orelhas:
-        for s in (-1, 1): m.rbox(x + s * w * 0.42, y + h - 0.04, z, 0.1, 0.17, 0.07, '$2', r=0.03, j=j)
+        for s in (-1, 1): m.rbox(x + s * w * 0.42, y + h - 0.04, z, 0.1, 0.17, 0.07, '$2', r=0.03, j=j, centro_xz=True)
     if chifres:
         for s in (-1, 1): m.cap([x + s * w * 0.3, y + h, z], [x + s * w * 0.45, y + h + 0.16, z], 0.025, AMARELO, j=j)
     if visor:
-        m.rbox(x, y + h * 0.3, z + d / 2 - 0.01, w * 0.86, h * 0.5, 0.02, '#26233a', r=0.02, j=j)
+        m.rbox(x, y + h * 0.3, z + d / 2 - 0.01, w * 0.86, h * 0.5, 0.02, '#26233a', r=0.02, j=j, centro_xz=True)
 
 def roda(m, x, y, z, r, w=0.1, j=None, nome=None, giro=True):
     lado = 1 if x >= 0 else -1
@@ -27,7 +27,7 @@ def roda(m, x, y, z, r, w=0.1, j=None, nome=None, giro=True):
 def esteira_lado(m, x, z0, z1, y0, y1, w=0.14, j=None):
     """Esteira: corpo arredondado escuro + rodas + dentes."""
     cz = (z0 + z1) / 2; L = abs(z1 - z0); h = y1 - y0
-    m.rbox(x, y0, cz, w, h, L, PRETO, r=h * 0.48, j=j, n='esteira')
+    m.rbox(x, y0, cz, w, h, L, PRETO, r=h * 0.48, j=j, n='esteira', centro_xz=True)
     for k in range(5):
         zz = z0 + (k + 0.5) * (z1 - z0) / 5
         m.cyl(x + (1 if x > 0 else -1) * (w / 2 + 0.002), y0 + h / 2, zz, h * 0.3, 0.012, METAL2, r=0.004, rot=[0, 0, 90], j=j, yc=True)
@@ -36,7 +36,7 @@ def membro(m, a, b, c_, r=0.04, col='$2', j=None, junta=True, pe=None):
     m.cap(a, b, r, col, j=j); m.cap(b, c_, r * 0.9, col, j=j)
     if junta: m.sph(b[0], b[1], b[2], r * 1.25, c=METAL, j=j)
     if pe == 'bola': m.sph(c_[0], c_[1], c_[2], r * 1.3, c=PRETO, j=j)
-    elif pe == 'pe': m.rbox(c_[0], c_[1] - r * 1.1, c_[2] + r * 0.5, r * 2.6, r * 1.3, r * 4, PRETO, r=r * 0.5, j=j)
+    elif pe == 'pe': m.rbox(c_[0], c_[1] - r * 1.1, c_[2] + r * 0.5, r * 2.6, r * 1.3, r * 4, PRETO, r=r * 0.5, j=j, centro_xz=True)
 
 def mao_garra(m, x, y, z, r=0.07, dirz=0, j=None, col='$1', dedos=2, aberta=0.5):
     """Garra/pinça apontando para baixo-frente. y = pulso."""
@@ -556,6 +556,6 @@ VARIANTES = {  # nome -> lista de dicts (opções do construtor); a primeira é 
 def construir(chave, variante=0):
     nome, fn, fase, desc, loco = CORPOS[chave]
     opts = (VARIANTES.get(chave) or [{}])[variante] if variante < len(VARIANTES.get(chave) or [{}]) else {}
-    m = Modelo(nome, 'corpo'); fn(m, dict(opts))
+    m = ModeloCorpo(nome, 'corpo'); fn(m, dict(opts))
     m.meta = dict(chave=chave, fase=fase, desc=desc, loco=loco, variante=variante, opts=opts)
     return m
