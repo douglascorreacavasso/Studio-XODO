@@ -1,0 +1,162 @@
+[
+  {
+    "id": "m_bola_bracos",
+    "name": "Bola rolante + Braços",
+    "pixels": 25529,
+    "bytes": 77180,
+    "parts": 23,
+    "remaining": 0
+  },
+  {
+    "id": "m_bola_garras2",
+    "name": "Bola rolante + Duas garras",
+    "pixels": 21980,
+    "bytes": 73250,
+    "parts": 29,
+    "remaining": 0
+  },
+  {
+    "id": "m_bola_torso",
+    "name": "Bola rolante + Torso",
+    "pixels": 25477,
+    "bytes": 79830,
+    "parts": 27,
+    "remaining": 0
+  },
+  {
+    "id": "m_bola_asas",
+    "name": "Bola rolante + Asas",
+    "pixels": 20326,
+    "bytes": 66312,
+    "parts": 15,
+    "remaining": 0
+  },
+  {
+    "id": "m_bola_sensor",
+    "name": "Bola rolante + Olho sensor",
+    "pixels": 28597,
+    "bytes": 75089,
+    "parts": 8,
+    "remaining": 0
+  },
+  {
+    "id": "m_disco_cabeca",
+    "name": "Disco flutuante + Cabeça",
+    "pixels": 28831,
+    "bytes": 64032,
+    "parts": 7,
+    "remaining": 0
+  },
+  {
+    "id": "m_disco_garra",
+    "name": "Disco flutuante + Garra",
+    "pixels": 27230,
+    "bytes": 69586,
+    "parts": 16,
+    "remaining": 1
+  },
+  {
+    "id": "m_disco_bracos",
+    "name": "Disco flutuante + Braços",
+    "pixels": 39598,
+    "bytes": 90444,
+    "parts": 22,
+    "remaining": 6
+  },
+  {
+    "id": "m_disco_garras2",
+    "name": "Disco flutuante + Duas garras",
+    "pixels": 22297,
+    "bytes": 67746,
+    "parts": 28,
+    "remaining": 0
+  },
+  {
+    "id": "m_disco_torso",
+    "name": "Disco flutuante + Torso",
+    "pixels": 37922,
+    "bytes": 91014,
+    "parts": 26,
+    "remaining": 12
+  },
+  {
+    "id": "m_disco_multi",
+    "name": "Disco flutuante + Multibraços",
+    "pixels": 19128,
+    "bytes": 68692,
+    "parts": 28,
+    "remaining": 0
+  },
+  {
+    "id": "m_disco_canhao",
+    "name": "Disco flutuante + Canhões",
+    "pixels": 30801,
+    "bytes": 74333,
+    "parts": 15,
+    "remaining": 0
+  },
+  {
+    "id": "m_disco_asas",
+    "name": "Disco flutuante + Asas",
+    "pixels": 18338,
+    "bytes": 58352,
+    "parts": 14,
+    "remaining": 0
+  },
+  {
+    "id": "m_disco_sensor",
+    "name": "Disco flutuante + Olho sensor",
+    "pixels": 21726,
+    "bytes": 61809,
+    "parts": 7,
+    "remaining": 0
+  },
+  {
+    "id": "m_mola_cabeca",
+    "name": "Mola saltadora + Cabeça",
+    "pixels": 17844,
+    "bytes": 57614,
+    "parts": 18,
+    "remaining": 0
+  },
+  {
+    "id": "m_mola_garra",
+    "name": "Mola saltadora + Garra",
+    "pixels": 15973,
+    "bytes": 63200,
+    "parts": 27,
+    "remaining": 0
+  },
+  {
+    "id": "m_mola_bracos",
+    "name": "Mola saltadora + Braços",
+    "pixels": 24187,
+    "bytes": 72966,
+    "parts": 33,
+    "remaining": 0
+  },
+  {
+    "id": "m_mola_garras2",
+    "name": "Mola saltadora + Duas garras",
+    "pixels": 19764,
+    "bytes": 71064,
+    "parts": 39,
+    "remaining": 0
+  },
+  {
+    "id": "m_mola_canhao",
+    "name": "Mola saltadora + Canhões",
+    "pixels": 18199,
+    "bytes": 63171,
+    "parts": 26,
+    "remaining": 0
+  },
+  {
+    "id": "m_mola_asas",
+    "name": "Mola saltadora + Asas",
+    "pixels": 14476,
+    "bytes": 57650,
+    "parts": 25,
+    "remaining": 0
+  }
+]
