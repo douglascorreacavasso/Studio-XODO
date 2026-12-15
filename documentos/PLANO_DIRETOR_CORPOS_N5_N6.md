@@ -1,5 +1,7 @@
 # XODÓ — Plano diretor de engenharia de corpos N5/N6
 Data: 15/12/2026. Base: catálogo N5 de 197 IDs. N6 é uma meta, não um nível implementado.
+> **Revisão de produto:** aplicar mecânica detalhada somente conforme a [diretriz de complexidade evolutiva](DIRETRIZ_COMPLEXIDADE_EVOLUTIVA.md). Esteiras abstratas são válidas nos estágios iniciais; N4/N5/N6 visual não determina a complexidade funcional. Os critérios abaixo devem ser interpretados por estágio, e os módulos mecânicos detalhados são candidatos a desbloqueios posteriores.
+
 ## Objetivo
 Construir uma biblioteca de corpos evolutivos utilizáveis no jogo, com aparência consistente, conexões justificadas, movimento mecanicamente plausível e custo computacional controlado. O Studio é a oficina; PLAYER fornece geometria/materiais; Studio Games fornece receitas gráficas e renderização; o XODÓ consome os ativos e controla progressão. Não substituir o catálogo aprovado sem evidência.
 ## Diagnóstico
