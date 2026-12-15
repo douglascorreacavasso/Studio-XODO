@@ -26,9 +26,9 @@ function scan(b,A,M){let sets=trackSets(b),track=new Map();sets.forEach((s,i)=>s
  return {hits,maxDepth:+maxDepth.toFixed(5),track:hits.filter(x=>x.kind==='track').length,articulation:hits.filter(x=>x.kind==='articulation').length};
 }
 function repairTracks(raw,A,M){let b=clone(raw),sets=trackSets(b),allTrack=new Set(sets.flatMap(s=>s.ids)),shifted=0;
- for(const s of sets){const t=b.pecas[s.i],old=t.p.slice(),box=bounds(vertices(t,M));let edge=s.sign>0?box.lo[0]:-box.hi[0],required=edge,base=null;
-  for(let j=0;j<b.pecas.length;j++){const p=b.pecas[j];if(allTrack.has(j)||p.j||p.n==='eixo de montagem N4')continue;let q=bounds(vertices(p,M));if(q.hi[1]<=box.lo[1]+EPS||q.lo[1]>=box.hi[1]-EPS||q.hi[2]<=box.lo[2]+EPS||q.lo[2]>=box.hi[2]-EPS)continue;
-   let outer=s.sign>0?q.hi[0]:-q.lo[0];if(outer+CLEAR>required){required=outer+CLEAR;base=p;}}
+ for(const s of sets){const t=b.pecas[s.i],old=t.p.slice(),box=bounds(vertices(t,M));let edge=s.sign>0?box.lo[0]:-box.hi[0],required=edge,base=null,baseOuter=-Infinity;
+  for(let j=0;j<b.pecas.length;j++){const p=b.pecas[j];if(allTrack.has(j)||p.n==='eixo de montagem N4')continue;let q=bounds(vertices(p,M));if(q.hi[1]<=box.lo[1]+EPS||q.lo[1]>=box.hi[1]-EPS||q.hi[2]<=box.lo[2]+EPS||q.lo[2]>=box.hi[2]-EPS)continue;
+   let outer=s.sign>0?q.hi[0]:-q.lo[0];if(outer+CLEAR>required)required=outer+CLEAR;if(!p.j&&outer>baseOuter){baseOuter=outer;base=p;}}
   const dx=Math.max(0,required-edge);if(dx<=EPS)continue;shifted++;
   for(let j of s.ids){const p=b.pecas[j];p.p[0]+=s.sign*dx;}
   // Dedicated axle: overlap is intentional at the hub and chassis mounting surface only.

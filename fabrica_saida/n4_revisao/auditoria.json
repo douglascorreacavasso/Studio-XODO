@@ -3,10 +3,11 @@
   "bodies": 197,
   "shifted": 30,
   "trackBefore": 40,
-  "trackAfter": 10,
+  "trackAfter": 0,
   "jointBefore": 515,
   "jointAfter": 515,
-  "connected": 197
+  "connected": 197,
+  "withRemainingArticulation": 48
  },
  "report": [
   {
@@ -4135,66 +4136,6 @@
    "after": {
     "hits": [
      {
-      "i": 0,
-      "j": 22,
-      "kind": "track",
-      "depth": 0.0279
-     },
-     {
-      "i": 0,
-      "j": 23,
-      "kind": "track",
-      "depth": 0.07098
-     },
-     {
-      "i": 0,
-      "j": 24,
-      "kind": "track",
-      "depth": 0.08199
-     },
-     {
-      "i": 0,
-      "j": 25,
-      "kind": "track",
-      "depth": 0.052
-     },
-     {
-      "i": 0,
-      "j": 26,
-      "kind": "track",
-      "depth": 0.02199
-     },
-     {
-      "i": 6,
-      "j": 30,
-      "kind": "track",
-      "depth": 0.0279
-     },
-     {
-      "i": 6,
-      "j": 31,
-      "kind": "track",
-      "depth": 0.07098
-     },
-     {
-      "i": 6,
-      "j": 32,
-      "kind": "track",
-      "depth": 0.02199
-     },
-     {
-      "i": 6,
-      "j": 33,
-      "kind": "track",
-      "depth": 0.052
-     },
-     {
-      "i": 6,
-      "j": 34,
-      "kind": "track",
-      "depth": 0.08199
-     },
-     {
       "i": 19,
       "j": 35,
       "kind": "articulation",
@@ -4207,8 +4148,8 @@
       "depth": 0.01572
      }
     ],
-    "maxDepth": 0.08199,
-    "track": 10,
+    "maxDepth": 0.01572,
+    "track": 0,
     "articulation": 2
    },
    "shifted": 2,
