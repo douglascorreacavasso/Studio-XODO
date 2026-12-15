@@ -1,0 +1,138 @@
+[
+  {
+    "id": "m_mola_sensor",
+    "name": "Mola saltadora + Olho sensor",
+    "pixels": 20356,
+    "bytes": 69867,
+    "parts": 18,
+    "remaining": 0
+  },
+  {
+    "id": "m_helices_cabeca",
+    "name": "Hélices + Cabeça",
+    "pixels": 19027,
+    "bytes": 61126,
+    "parts": 23,
+    "remaining": 0
+  },
+  {
+    "id": "m_helices_garra",
+    "name": "Hélices + Garra",
+    "pixels": 22864,
+    "bytes": 74752,
+    "parts": 32,
+    "remaining": 0
+  },
+  {
+    "id": "m_helices_bracos",
+    "name": "Hélices + Braços",
+    "pixels": 30978,
+    "bytes": 89558,
+    "parts": 38,
+    "remaining": 0
+  },
+  {
+    "id": "m_helices_garras2",
+    "name": "Hélices + Duas garras",
+    "pixels": 19902,
+    "bytes": 71672,
+    "parts": 44,
+    "remaining": 0
+  },
+  {
+    "id": "m_helices_multi",
+    "name": "Hélices + Multibraços",
+    "pixels": 15726,
+    "bytes": 72230,
+    "parts": 44,
+    "remaining": 0
+  },
+  {
+    "id": "m_helices_canhao",
+    "name": "Hélices + Canhões",
+    "pixels": 26310,
+    "bytes": 75371,
+    "parts": 31,
+    "remaining": 0
+  },
+  {
+    "id": "m_helices_asas",
+    "name": "Hélices + Asas",
+    "pixels": 15642,
+    "bytes": 61114,
+    "parts": 30,
+    "remaining": 0
+  },
+  {
+    "id": "m_helices_sensor",
+    "name": "Hélices + Olho sensor",
+    "pixels": 13430,
+    "bytes": 59431,
+    "parts": 23,
+    "remaining": 0
+  },
+  {
+    "id": "m_trilho_cabeca",
+    "name": "Trilho + Cabeça",
+    "pixels": 27630,
+    "bytes": 63944,
+    "parts": 8,
+    "remaining": 0
+  },
+  {
+    "id": "m_trilho_garra",
+    "name": "Trilho + Garra",
+    "pixels": 24615,
+    "bytes": 71546,
+    "parts": 17,
+    "remaining": 0
+  },
+  {
+    "id": "m_trilho_bracos",
+    "name": "Trilho + Braços",
+    "pixels": 33592,
+    "bytes": 85576,
+    "parts": 23,
+    "remaining": 0
+  },
+  {
+    "id": "m_trilho_garras2",
+    "name": "Trilho + Duas garras",
+    "pixels": 27058,
+    "bytes": 77042,
+    "parts": 29,
+    "remaining": 0
+  },
+  {
+    "id": "m_trilho_multi",
+    "name": "Trilho + Multibraços",
+    "pixels": 19596,
+    "bytes": 71968,
+    "parts": 29,
+    "remaining": 0
+  },
+  {
+    "id": "m_trilho_canhao",
+    "name": "Trilho + Canhões",
+    "pixels": 27142,
+    "bytes": 72489,
+    "parts": 16,
+    "remaining": 0
+  },
+  {
+    "id": "m_trilho_guindaste",
+    "name": "Trilho + Guindaste",
+    "pixels": 22235,
+    "bytes": 72070,
+    "parts": 16,
+    "remaining": 0
+  },
+  {
+    "id": "m_trilho_sensor",
+    "name": "Trilho + Olho sensor",
+    "pixels": 22490,
+    "bytes": 62673,
+    "parts": 8,
+    "remaining": 0
+  }
+]
