@@ -89,3 +89,12 @@ def deslocar(m, desde, dx=0, dy=0, dz=0):
     for n in nomes:
         if n in m.grupos and not m.grupos[n].get('_mov'):
             pv = m.grupos[n]['pv']; m.grupos[n]['pv'] = [pv[0] + dx, pv[1] + dy, pv[2] + dz]; m.grupos[n]['_mov'] = True
+
+class ModeloCorpo(Modelo):
+    """Somente corpos: caixas recebem canto inferior X/Z, salvo centro_xz explícito.
+    A fábrica de móveis preserva sua convenção anterior."""
+    def rbox(s, x, y, z, w, h, d, c='$1', r=None, rot=None, j=None, n=None, g=0, yc=False, centro_xz=False):
+        if not centro_xz:
+            x += w / 2
+            z += d / 2
+        return super().rbox(x, y, z, w, h, d, c, r, rot, j, n, g, yc)
