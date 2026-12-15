@@ -125,7 +125,7 @@ INCOMPAT = {('trilho', 'asas'), ('trilho', 'torso'), ('helices', 'guindaste'), (
             ('disco', 'guindaste'), ('helices', 'torso'), ('mola', 'multi'), ('bola', 'multi'), ('rodas2', 'guindaste'), ('rodas2', 'multi')}
 
 def combinar(baixo, cima):
-    m = Modelo(f'{BAIXO[baixo][0]} + {CIMA[cima][0]}', 'corpo')
+    m = ModeloCorpo(f'{BAIXO[baixo][0]} + {CIMA[cima][0]}', 'corpo')
     h = BAIXO[baixo][1](m, {}); n0 = len(m.pecas)
     CIMA[cima][1](m, {}); deslocar(m, n0, 0, h, 0)
     fase = {'cabeca': 1, 'sensor': 0, 'garra': 3, 'bracos': 4, 'garras2': 5, 'torso': 7, 'multi': 7, 'canhao': 6, 'guindaste': 5, 'asas': 6}[cima]
