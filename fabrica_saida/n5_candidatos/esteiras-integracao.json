@@ -1,0 +1,1893 @@
+{
+  "catalogBlob": "81367fafc24d8f418d731b8263acdd4473bb7ea7",
+  "method": "same rest body parts; old track solid vs new hollow belt, sampled vertices+valid center for primitive, analytic belt SDF; new internal rollers tested separately; no continuous proof or approval",
+  "eps": 0.003,
+  "totals": {
+    "bodies": 15,
+    "modules": 30,
+    "checks": 434,
+    "before": 40,
+    "after": 34,
+    "newPairs": 0,
+    "removedPairs": 6,
+    "worsened": 6,
+    "unchangedOrReduced": 428,
+    "oldDiscsExcluded": 150,
+    "rollerVsBody": 158
+  },
+  "rows": [
+    {
+      "id": "c_esteiras_0",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.035484
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.032918
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.021987
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.021987
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.035484
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.032918
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.021987
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.021987
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "c_esteiras_1",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.035484
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.032918
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.021987
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.021987
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.035484
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.032918
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.021987
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "chassi",
+              "depth": 0.021987
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "c_esteira_garra_0",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.035097
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.04
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.021918
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.035097
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.04
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.021918
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "c_guindaste_0",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.0383
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.045858
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033671
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033743
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033743
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033743
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033671
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.0383
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.045858
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033671
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033743
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033743
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033743
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033671
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "c_escavadeira_0",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.039219
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.05
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.036146
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.03782
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.03782
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.03782
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.036146
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.039219
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.05
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.036146
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.03782
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.03782
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.03782
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.036146
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "m_esteiras_cabeca",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "m_esteiras_garra",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "m_esteiras_bracos",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "m_esteiras_garras2",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "m_esteiras_torso",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            },
+            {
+              "part": 22,
+              "name": "cap",
+              "depth": 0.044958
+            },
+            {
+              "part": 23,
+              "name": "sph",
+              "depth": 0.095
+            },
+            {
+              "part": 24,
+              "name": "cap",
+              "depth": 0.081994
+            },
+            {
+              "part": 25,
+              "name": "cap",
+              "depth": 0.1
+            },
+            {
+              "part": 26,
+              "name": "cap",
+              "depth": 0.081994
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            },
+            {
+              "part": 22,
+              "name": "cap",
+              "depth": 0.008572
+            },
+            {
+              "part": 23,
+              "name": "sph",
+              "depth": 0.008489
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 23,
+              "name": "sph",
+              "depth": 0.034165
+            },
+            {
+              "roller": 3,
+              "part": 24,
+              "name": "cap",
+              "depth": 0.059685
+            },
+            {
+              "roller": 3,
+              "part": 25,
+              "name": "cap",
+              "depth": 0.063273
+            },
+            {
+              "roller": 3,
+              "part": 26,
+              "name": "cap",
+              "depth": 0.059685
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            },
+            {
+              "part": 30,
+              "name": "cap",
+              "depth": 0.044958
+            },
+            {
+              "part": 31,
+              "name": "sph",
+              "depth": 0.095
+            },
+            {
+              "part": 32,
+              "name": "cap",
+              "depth": 0.081994
+            },
+            {
+              "part": 33,
+              "name": "cap",
+              "depth": 0.1
+            },
+            {
+              "part": 34,
+              "name": "cap",
+              "depth": 0.081994
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            },
+            {
+              "part": 30,
+              "name": "cap",
+              "depth": 0.008572
+            },
+            {
+              "part": 31,
+              "name": "sph",
+              "depth": 0.008489
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 31,
+              "name": "sph",
+              "depth": 0.034165
+            },
+            {
+              "roller": 3,
+              "part": 32,
+              "name": "cap",
+              "depth": 0.059685
+            },
+            {
+              "roller": 3,
+              "part": 33,
+              "name": "cap",
+              "depth": 0.063273
+            },
+            {
+              "roller": 3,
+              "part": 34,
+              "name": "cap",
+              "depth": 0.059685
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "m_esteiras_multi",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "m_esteiras_canhao",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "m_esteiras_guindaste",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "m_esteiras_asas",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    },
+    {
+      "id": "m_esteiras_sensor",
+      "oldDiscsExcluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sets": [
+        {
+          "sourceIndex": 0,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        },
+        {
+          "sourceIndex": 6,
+          "before": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.038407
+            }
+          ],
+          "after": [
+            {
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.033361
+            }
+          ],
+          "rollerHits": [
+            {
+              "roller": 0,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 1,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 2,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 3,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            },
+            {
+              "roller": 4,
+              "part": 12,
+              "name": "rbox",
+              "depth": 0.022
+            }
+          ],
+          "status": "INTEGRATION_INTERFERENCE_REVIEW"
+        }
+      ]
+    }
+  ]
+}
