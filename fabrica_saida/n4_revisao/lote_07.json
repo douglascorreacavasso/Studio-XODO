@@ -1,0 +1,162 @@
+[
+  {
+    "id": "m_pernas2_bracos",
+    "name": "Duas pernas + Braços",
+    "pixels": 22140,
+    "bytes": 76106,
+    "parts": 29,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas2_garras2",
+    "name": "Duas pernas + Duas garras",
+    "pixels": 18640,
+    "bytes": 71588,
+    "parts": 35,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas2_torso",
+    "name": "Duas pernas + Torso",
+    "pixels": 22387,
+    "bytes": 78792,
+    "parts": 33,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas2_multi",
+    "name": "Duas pernas + Multibraços",
+    "pixels": 18108,
+    "bytes": 76570,
+    "parts": 35,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas2_canhao",
+    "name": "Duas pernas + Canhões",
+    "pixels": 17498,
+    "bytes": 66279,
+    "parts": 22,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas2_guindaste",
+    "name": "Duas pernas + Guindaste",
+    "pixels": 17519,
+    "bytes": 73096,
+    "parts": 22,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas2_asas",
+    "name": "Duas pernas + Asas",
+    "pixels": 16817,
+    "bytes": 62122,
+    "parts": 21,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas2_sensor",
+    "name": "Duas pernas + Olho sensor",
+    "pixels": 20087,
+    "bytes": 73675,
+    "parts": 14,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas4_cabeca",
+    "name": "Quatro pernas + Cabeça",
+    "pixels": 19043,
+    "bytes": 66716,
+    "parts": 26,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas4_garra",
+    "name": "Quatro pernas + Garra",
+    "pixels": 17049,
+    "bytes": 69650,
+    "parts": 35,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas4_bracos",
+    "name": "Quatro pernas + Braços",
+    "pixels": 22925,
+    "bytes": 80204,
+    "parts": 41,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas4_garras2",
+    "name": "Quatro pernas + Duas garras",
+    "pixels": 19044,
+    "bytes": 74646,
+    "parts": 47,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas4_torso",
+    "name": "Quatro pernas + Torso",
+    "pixels": 22758,
+    "bytes": 81742,
+    "parts": 45,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas4_multi",
+    "name": "Quatro pernas + Multibraços",
+    "pixels": 21367,
+    "bytes": 84936,
+    "parts": 47,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas4_canhao",
+    "name": "Quatro pernas + Canhões",
+    "pixels": 18595,
+    "bytes": 70605,
+    "parts": 34,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas4_guindaste",
+    "name": "Quatro pernas + Guindaste",
+    "pixels": 19785,
+    "bytes": 79414,
+    "parts": 34,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas4_asas",
+    "name": "Quatro pernas + Asas",
+    "pixels": 18324,
+    "bytes": 67032,
+    "parts": 33,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas4_sensor",
+    "name": "Quatro pernas + Olho sensor",
+    "pixels": 23014,
+    "bytes": 81561,
+    "parts": 26,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas6_cabeca",
+    "name": "Seis pernas + Cabeça",
+    "pixels": 14603,
+    "bytes": 63842,
+    "parts": 30,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas6_garra",
+    "name": "Seis pernas + Garra",
+    "pixels": 16901,
+    "bytes": 73364,
+    "parts": 39,
+    "remaining": 0
+  }
+]
