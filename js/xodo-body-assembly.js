@@ -8,6 +8,7 @@ const centered=p.n==='cabeca'||p.n==='esteira'||(p.c==='#26233a'&&eq(s[2],.01)&&
 (p.c==='$2'&&eq(s[0],.05)&&eq(s[1],.085)&&eq(s[2],.035)&&b.pecas.some(q=>q.n==='cabeca'&&eq(Math.abs(q.p[0]-a[0]),q.s[0]*.84)&&eq(q.p[2],a[2])))||
 (p.c==='#3b3f4d'&&b.pecas.some(q=>q.k==='cap'&&q.j===p.j&&eq(q.b[0],a[0])&&eq(q.b[2]+q.s[0]/.9*.5,a[2])&&eq(s[0],q.s[0]/.9*1.3)&&eq(s[1],q.s[0]/.9*.65)));
 if(!centered){p.p=[+(a[0]+s[0]).toFixed(4),a[1],+(a[2]+s[2]).toFixed(4)];changed++}}
+if(b.id==='c_ovo_0'){const p=(x,y)=>[x,y,.32*Math.sqrt(Math.max(0,1-(x/.32)**2-((y-.48)/.46)**2))];b.pal=['#fcfcff','#e8edf4'];b.pecas=[{k:'sph',p:[0,.48,0],s:[.32,.46,.32],c:'#fcfcff',n:'casca branca'}];for(let x of [-.082,.082])b.pecas.push({k:'sph',p:p(x,.56),s:[.017,.021,.013],c:'#35334a',n:'olho'});let xy=[[-.062,.48],[-.035,.455],[0,.448],[.035,.455],[.062,.48]];for(let i=1;i<xy.length;i++){let a=p(...xy[i-1]),z=p(...xy[i]);b.pecas.push({k:'cap',a,b:z,p:a.map((v,j)=>(v+z[j])/2),s:[.009],c:'#35334a',n:'sorriso'})}}
 b.assemblyVersion=5;b.assemblyShiftCount=changed;return b}
 
 const sub=(a,b)=>a.map((v,i)=>v-b[i]),dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
