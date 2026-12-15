@@ -1,0 +1,3492 @@
+{
+  "catalogBlob": "81367fafc24d8f418d731b8263acdd4473bb7ea7",
+  "summary": {
+    "bodies": 43,
+    "trials": 172,
+    "accepted": 14,
+    "holdout": {
+      "before": 257,
+      "after": 208,
+      "emergentBefore": 77,
+      "emergentAfter": 28,
+      "newPairs": 0,
+      "worsened": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "c_duas_rodas_1",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 10,
+            "after": 10,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 10,
+            "after": 10,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 10,
+            "after": 10,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 10,
+            "after": 10,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "c_esteira_garra_0",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 21,
+            "after": 21,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 21,
+            "after": 20,
+            "emergentBefore": 2,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 21,
+            "after": 20,
+            "emergentBefore": 2,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 21,
+            "after": 21,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 21,
+        "after": 20,
+        "emergentBefore": 2,
+        "emergentAfter": 1,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "c_bracos_rodas_0",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 19,
+            "after": 18,
+            "emergentBefore": 9,
+            "emergentAfter": 8,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 19,
+            "after": 14,
+            "emergentBefore": 9,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 19,
+            "after": 14,
+            "emergentBefore": 9,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 19,
+            "after": 19,
+            "emergentBefore": 9,
+            "emergentAfter": 9,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 20,
+        "after": 14,
+        "emergentBefore": 10,
+        "emergentAfter": 4,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "c_bracos_rodas_1",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 20,
+            "after": 20,
+            "emergentBefore": 10,
+            "emergentAfter": 10,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 20,
+            "after": 18,
+            "emergentBefore": 10,
+            "emergentAfter": 8,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 20,
+            "after": 18,
+            "emergentBefore": 10,
+            "emergentAfter": 8,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 20,
+            "after": 20,
+            "emergentBefore": 10,
+            "emergentAfter": 10,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 20,
+        "after": 18,
+        "emergentBefore": 10,
+        "emergentAfter": 8,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "c_seis_pernas_0",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "c_bola_rolante_0",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 5,
+            "after": 5,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 5,
+            "after": 5,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 5,
+            "after": 5,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 5,
+            "after": 5,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_rodas2_bracos",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 10,
+            "after": 8,
+            "emergentBefore": 4,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 10,
+            "after": 8,
+            "emergentBefore": 4,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 10,
+            "after": 8,
+            "emergentBefore": 4,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 10,
+            "after": 10,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.75,
+        "arm": 0.75,
+        "claw": 0.75,
+        "wing": 0.75,
+        "fin": 0.75,
+        "tail": 0.75
+      },
+      "holdout": {
+        "before": 10,
+        "after": 8,
+        "emergentBefore": 4,
+        "emergentAfter": 2,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_rodas2_torso",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 28,
+            "after": 22,
+            "emergentBefore": 10,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 28,
+            "after": 20,
+            "emergentBefore": 10,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 28,
+            "after": 20,
+            "emergentBefore": 10,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 28,
+            "after": 28,
+            "emergentBefore": 10,
+            "emergentAfter": 10,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_rodas4_garra",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 13,
+            "after": 13,
+            "emergentBefore": 3,
+            "emergentAfter": 3,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 13,
+            "after": 11,
+            "emergentBefore": 3,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 13,
+            "after": 11,
+            "emergentBefore": 3,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 13,
+            "after": 13,
+            "emergentBefore": 3,
+            "emergentAfter": 3,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 13,
+        "after": 11,
+        "emergentBefore": 3,
+        "emergentAfter": 1,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_rodas4_garras2",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 10,
+            "after": 8,
+            "emergentBefore": 2,
+            "emergentAfter": 0,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 10,
+            "after": 8,
+            "emergentBefore": 2,
+            "emergentAfter": 0,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 10,
+            "after": 8,
+            "emergentBefore": 2,
+            "emergentAfter": 0,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 10,
+            "after": 10,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.75,
+        "arm": 0.75,
+        "claw": 0.75,
+        "wing": 0.75,
+        "fin": 0.75,
+        "tail": 0.75
+      },
+      "holdout": {
+        "before": 10,
+        "after": 8,
+        "emergentBefore": 2,
+        "emergentAfter": 0,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_rodas4_torso",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 20,
+            "after": 20,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 20,
+            "after": 20,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 20,
+            "after": 20,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 20,
+            "after": 20,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_rodas6_garra",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_rodas6_torso",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 30,
+            "after": 24,
+            "emergentBefore": 12,
+            "emergentAfter": 6,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 30,
+            "after": 20,
+            "emergentBefore": 12,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 30,
+            "after": 20,
+            "emergentBefore": 12,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 30,
+            "after": 30,
+            "emergentBefore": 12,
+            "emergentAfter": 12,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 30,
+        "after": 20,
+        "emergentBefore": 12,
+        "emergentAfter": 2,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_esteiras_garra",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 19,
+            "after": 19,
+            "emergentBefore": 3,
+            "emergentAfter": 3,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 19,
+            "after": 17,
+            "emergentBefore": 3,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 19,
+            "after": 17,
+            "emergentBefore": 3,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 19,
+            "after": 19,
+            "emergentBefore": 3,
+            "emergentAfter": 3,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 19,
+        "after": 17,
+        "emergentBefore": 3,
+        "emergentAfter": 1,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_pernas6_cabeca",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas6_garra",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 22,
+            "after": 20,
+            "emergentBefore": 4,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 22,
+            "after": 20,
+            "emergentBefore": 4,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 22,
+            "after": 20,
+            "emergentBefore": 4,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 22,
+            "after": 22,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 22,
+        "after": 20,
+        "emergentBefore": 4,
+        "emergentAfter": 2,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_pernas6_bracos",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 22,
+            "after": 20,
+            "emergentBefore": 6,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 22,
+            "after": 18,
+            "emergentBefore": 6,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 22,
+            "after": 18,
+            "emergentBefore": 6,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 22,
+            "after": 22,
+            "emergentBefore": 6,
+            "emergentAfter": 6,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 22,
+        "after": 18,
+        "emergentBefore": 6,
+        "emergentAfter": 2,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_pernas6_garras2",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 26,
+            "after": 20,
+            "emergentBefore": 10,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 26,
+            "after": 18,
+            "emergentBefore": 10,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 26,
+            "after": 20,
+            "emergentBefore": 10,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 26,
+            "after": 22,
+            "emergentBefore": 10,
+            "emergentAfter": 6,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 26,
+        "after": 18,
+        "emergentBefore": 10,
+        "emergentAfter": 2,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_pernas6_torso",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 28,
+            "after": 24,
+            "emergentBefore": 6,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 28,
+            "after": 24,
+            "emergentBefore": 6,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 28,
+            "after": 24,
+            "emergentBefore": 6,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 28,
+            "after": 26,
+            "emergentBefore": 6,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 28,
+        "after": 24,
+        "emergentBefore": 6,
+        "emergentAfter": 2,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_pernas6_multi",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 18,
+            "after": 18,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 18,
+            "after": 18,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 18,
+            "after": 18,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 18,
+            "after": 18,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas6_canhao",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas6_guindaste",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas6_asas",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 16,
+            "after": 16,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 16,
+            "after": 16,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 16,
+            "after": 16,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 16,
+            "after": 16,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas6_sensor",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 2
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 14,
+            "after": 14,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas8_cabeca",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas8_garra",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 54,
+            "after": 54,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 54,
+            "after": 54,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 54,
+            "after": 54,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 54,
+            "after": 54,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas8_bracos",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 52,
+            "after": 52,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 52,
+            "after": 52,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 52,
+            "after": 52,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 52,
+            "after": 52,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas8_garras2",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 52,
+            "after": 52,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 52,
+            "after": 52,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 52,
+            "after": 52,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 52,
+            "after": 52,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas8_torso",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 70,
+            "after": 70,
+            "emergentBefore": 16,
+            "emergentAfter": 16,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 70,
+            "after": 64,
+            "emergentBefore": 16,
+            "emergentAfter": 10,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 70,
+            "after": 68,
+            "emergentBefore": 16,
+            "emergentAfter": 14,
+            "newPairs": 4,
+            "worsened": 4
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 70,
+            "after": 68,
+            "emergentBefore": 16,
+            "emergentAfter": 14,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas8_multi",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 52,
+            "after": 52,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 52,
+            "after": 52,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 52,
+            "after": 52,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 52,
+            "after": 52,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas8_canhao",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas8_guindaste",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas8_asas",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 50,
+            "after": 50,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 50,
+            "after": 50,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 50,
+            "after": 50,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 50,
+            "after": 50,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_pernas8_sensor",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 48,
+            "after": 48,
+            "emergentBefore": 4,
+            "emergentAfter": 4,
+            "newPairs": 0,
+            "worsened": 24
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_bola_cabeca",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 3,
+            "after": 3,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 3,
+            "after": 3,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 3,
+            "after": 3,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 3,
+            "after": 3,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_bola_garra",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 9,
+            "after": 9,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 9,
+            "after": 9,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 9,
+            "after": 9,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 9,
+            "after": 9,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_bola_bracos",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 7,
+            "after": 7,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 7,
+            "after": 7,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 7,
+            "after": 7,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 7,
+            "after": 7,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_bola_garras2",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 7,
+            "after": 7,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 7,
+            "after": 7,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 7,
+            "after": 7,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 7,
+            "after": 7,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_bola_torso",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 9,
+            "after": 9,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 9,
+            "after": 9,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 9,
+            "after": 9,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 9,
+            "after": 9,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_bola_asas",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 5,
+            "after": 5,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 5,
+            "after": 5,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 5,
+            "after": 5,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 5,
+            "after": 5,
+            "emergentBefore": 1,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_bola_sensor",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 5,
+            "after": 5,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 5,
+            "after": 5,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 5,
+            "after": 5,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 5,
+            "after": 5,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": null,
+      "holdout": null
+    },
+    {
+      "id": "m_disco_garra",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 9,
+            "after": 9,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 1,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 9,
+            "after": 8,
+            "emergentBefore": 2,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 9,
+            "after": 8,
+            "emergentBefore": 2,
+            "emergentAfter": 1,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 9,
+            "after": 9,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 10,
+        "after": 8,
+        "emergentBefore": 3,
+        "emergentAfter": 1,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_disco_garras2",
+      "trials": [
+        {
+          "limits": {
+            "leg": 0.75,
+            "arm": 0.75,
+            "claw": 0.75,
+            "wing": 0.75,
+            "fin": 0.75,
+            "tail": 0.75
+          },
+          "metrics": {
+            "before": 6,
+            "after": 6,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5,
+            "arm": 0.5,
+            "claw": 0.5,
+            "wing": 0.5,
+            "fin": 0.5,
+            "tail": 0.5
+          },
+          "metrics": {
+            "before": 6,
+            "after": 4,
+            "emergentBefore": 2,
+            "emergentAfter": 0,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "arm": 0.5,
+            "claw": 0.5
+          },
+          "metrics": {
+            "before": 6,
+            "after": 4,
+            "emergentBefore": 2,
+            "emergentAfter": 0,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        },
+        {
+          "limits": {
+            "leg": 0.5
+          },
+          "metrics": {
+            "before": 6,
+            "after": 6,
+            "emergentBefore": 2,
+            "emergentAfter": 2,
+            "newPairs": 0,
+            "worsened": 0
+          }
+        }
+      ],
+      "selected": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 6,
+        "after": 4,
+        "emergentBefore": 2,
+        "emergentAfter": 0,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    }
+  ],
+  "accepted": [
+    {
+      "id": "c_esteira_garra_0",
+      "limits": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 21,
+        "after": 20,
+        "emergentBefore": 2,
+        "emergentAfter": 1,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "c_bracos_rodas_0",
+      "limits": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 20,
+        "after": 14,
+        "emergentBefore": 10,
+        "emergentAfter": 4,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "c_bracos_rodas_1",
+      "limits": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 20,
+        "after": 18,
+        "emergentBefore": 10,
+        "emergentAfter": 8,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_rodas2_bracos",
+      "limits": {
+        "leg": 0.75,
+        "arm": 0.75,
+        "claw": 0.75,
+        "wing": 0.75,
+        "fin": 0.75,
+        "tail": 0.75
+      },
+      "holdout": {
+        "before": 10,
+        "after": 8,
+        "emergentBefore": 4,
+        "emergentAfter": 2,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_rodas4_garra",
+      "limits": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 13,
+        "after": 11,
+        "emergentBefore": 3,
+        "emergentAfter": 1,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_rodas4_garras2",
+      "limits": {
+        "leg": 0.75,
+        "arm": 0.75,
+        "claw": 0.75,
+        "wing": 0.75,
+        "fin": 0.75,
+        "tail": 0.75
+      },
+      "holdout": {
+        "before": 10,
+        "after": 8,
+        "emergentBefore": 2,
+        "emergentAfter": 0,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_rodas6_torso",
+      "limits": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 30,
+        "after": 20,
+        "emergentBefore": 12,
+        "emergentAfter": 2,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_esteiras_garra",
+      "limits": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 19,
+        "after": 17,
+        "emergentBefore": 3,
+        "emergentAfter": 1,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_pernas6_garra",
+      "limits": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 22,
+        "after": 20,
+        "emergentBefore": 4,
+        "emergentAfter": 2,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_pernas6_bracos",
+      "limits": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 22,
+        "after": 18,
+        "emergentBefore": 6,
+        "emergentAfter": 2,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_pernas6_garras2",
+      "limits": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 26,
+        "after": 18,
+        "emergentBefore": 10,
+        "emergentAfter": 2,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_pernas6_torso",
+      "limits": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 28,
+        "after": 24,
+        "emergentBefore": 6,
+        "emergentAfter": 2,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_disco_garra",
+      "limits": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 10,
+        "after": 8,
+        "emergentBefore": 3,
+        "emergentAfter": 1,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    },
+    {
+      "id": "m_disco_garras2",
+      "limits": {
+        "leg": 0.5,
+        "arm": 0.5,
+        "claw": 0.5,
+        "wing": 0.5,
+        "fin": 0.5,
+        "tail": 0.5
+      },
+      "holdout": {
+        "before": 6,
+        "after": 4,
+        "emergentBefore": 2,
+        "emergentAfter": 0,
+        "newPairs": 0,
+        "worsened": 0
+      }
+    }
+  ]
+}
