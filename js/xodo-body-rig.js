@@ -1,8 +1,8 @@
 (function(G){'use strict';
 const TAU=Math.PI*2,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),finite=Number.isFinite;
 const defaults={ovo:'c_ovo_0',base:'c_oscilante_0',pernas:'c_pernas_simples_0',avancado:'c_humanoide_completo_0',rodas2:'c_duas_rodas_0',rodas4:'c_quatro_rodas_0',esteiras:'c_esteiras_0',rodas_garras:'c_bracos_garras_0',quadrupede:'c_quatro_pernas_0',hexapode:'c_seis_pernas_0',bipede_bracos:'c_humanoide_inicial_0',garra_escalada:'c_garras_caranguejo_0',humanoide:'c_humanoide_completo_0',hibrido:'c_hibrido_0'};
-function state(){return {distance:0,gain:0,heading:0,time:0}}
-function advance(m,dx,dz,dt,active,speed=1){if(![dx,dz,dt,speed].every(finite)||dt<=0)return m;let dist=active?Math.hypot(dx,dz):0,target=clamp(dist/dt/Math.max(.1,speed),0,1);m.gain+=(target-m.gain)*(1-Math.exp(-dt*12));m.distance+=dist;m.time=(m.time||0)+dt;if(dist>1e-7)m.heading=Math.atan2(dx,dz);return m}
+function state(){return {distance:0,gain:0,heading:0,time:0,rotorPhase:0}}
+function advance(m,dx,dz,dt,active,speed=1){if(![dx,dz,dt,speed].every(finite)||dt<=0)return m;let dist=active?Math.hypot(dx,dz):0,target=clamp(dist/dt/Math.max(.1,speed),0,1);m.gain+=(target-m.gain)*(1-Math.exp(-dt*12));m.distance+=dist;m.time=(m.time||0)+dt;m.rotorPhase=((m.rotorPhase||0)+18*m.gain*dt)%TAU;if(dist>1e-7)m.heading=Math.atan2(dx,dz);return m}
 function rotate(v,p,axis,angle){let x=v[0]-p[0],y=v[1]-p[1],z=v[2]-p[2],c=Math.cos(angle),s=Math.sin(angle);if(axis==='x')[y,z]=[y*c-z*s,y*s+z*c];else if(axis==='y')[x,z]=[x*c+z*s,-x*s+z*c];else [x,y]=[x*c-y*s,x*s+y*c];return [x+p[0],y+p[1],z+p[2]]}
 function bounds(vertices){let lo=[Infinity,Infinity,Infinity],hi=[-Infinity,-Infinity,-Infinity];for(const v of vertices)for(let i=0;i<3;i++){lo[i]=Math.min(lo[i],v[i]);hi[i]=Math.max(hi[i],v[i])}return {lo,hi}}
 function radial(v,p,axis){let i='xyz'.indexOf(axis);return Math.hypot(...v.map((x,j)=>j===i?0:x-p[j]))}
@@ -31,7 +31,7 @@ return {model,groups,cx,cz,radius,restHeight:hi-lo,motors,root}}
 function pose(rig,m,profile,actor={x:0,y:0,z:0}){let a=m.heading||0,c=Math.cos(a),s=Math.sin(a),gain=clamp(m.gain||0,0,1),phase=(m.distance||0)/Math.max(.12,profile.diameter*.85)*TAU,time=m.time||0,scale=Math.min(profile.height/Math.max(.001,rig.restHeight),profile.diameter*.5/Math.max(.001,rig.radius)),verts=[],minY=Infinity;
 for(let i=0;i<rig.model.parts.length;i++){let part=rig.model.parts[i],d=rig.motors[i],angle=0,shift=0;
 if(['wheel','track-roller','base-wheel','ball'].includes(d.type))angle=(m.distance||0)/Math.max(.001,d.radius*scale);
-else if(d.type==='rotor')angle=time*18*gain*d.side;
+else if(d.type==='rotor')angle=(finite(m.rotorPhase)?m.rotorPhase:time*18*gain)*d.side;
 else if(d.type==='wing')angle=d.max*gain*Math.sin(time*TAU*4)*d.side;
 else if(d.type==='fin'||d.type==='tail')angle=d.max*gain*Math.sin(phase)* (d.side||1);
 else if(d.pivot)angle=d.max*gain*Math.sin(phase)*d.side;
