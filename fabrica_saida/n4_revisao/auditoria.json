@@ -1,0 +1,9951 @@
+{
+ "total": {
+  "bodies": 197,
+  "shifted": 30,
+  "trackBefore": 40,
+  "trackAfter": 10,
+  "jointBefore": 515,
+  "jointAfter": 515,
+  "connected": 197
+ },
+ "report": [
+  {
+   "id": "c_ovo_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_ovo_1",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_ovo_2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_ovo_3",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_oscilante_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_oscilante_1",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_duas_rodas_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_duas_rodas_1",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.05871
+     },
+     {
+      "i": 0,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.04464
+     },
+     {
+      "i": 0,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.05898
+     },
+     {
+      "i": 1,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.00396
+     },
+     {
+      "i": 3,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.05871
+     },
+     {
+      "i": 3,
+      "j": 16,
+      "kind": "articulation",
+      "depth": 0.04464
+     },
+     {
+      "i": 3,
+      "j": 18,
+      "kind": "articulation",
+      "depth": 0.05898
+     },
+     {
+      "i": 4,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.00396
+     }
+    ],
+    "maxDepth": 0.05898,
+    "track": 0,
+    "articulation": 8
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.05871
+     },
+     {
+      "i": 0,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.04464
+     },
+     {
+      "i": 0,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.05898
+     },
+     {
+      "i": 1,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.00396
+     },
+     {
+      "i": 3,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.05871
+     },
+     {
+      "i": 3,
+      "j": 16,
+      "kind": "articulation",
+      "depth": 0.04464
+     },
+     {
+      "i": 3,
+      "j": 18,
+      "kind": "articulation",
+      "depth": 0.05898
+     },
+     {
+      "i": 4,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.00396
+     }
+    ],
+    "maxDepth": 0.05898,
+    "track": 0,
+    "articulation": 8
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_duas_rodas_2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_duas_rodas_3",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_quatro_rodas_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_quatro_rodas_1",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_quatro_rodas_2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_seis_rodas_0",
+   "before": {
+    "hits": [
+     {
+      "i": 7,
+      "j": 30,
+      "kind": "articulation",
+      "depth": 0.0313
+     },
+     {
+      "i": 18,
+      "j": 33,
+      "kind": "articulation",
+      "depth": 0.0313
+     }
+    ],
+    "maxDepth": 0.0313,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 7,
+      "j": 30,
+      "kind": "articulation",
+      "depth": 0.0313
+     },
+     {
+      "i": 18,
+      "j": 33,
+      "kind": "articulation",
+      "depth": 0.0313
+     }
+    ],
+    "maxDepth": 0.0313,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_seis_rodas_1",
+   "before": {
+    "hits": [
+     {
+      "i": 7,
+      "j": 35,
+      "kind": "articulation",
+      "depth": 0.0313
+     },
+     {
+      "i": 18,
+      "j": 38,
+      "kind": "articulation",
+      "depth": 0.0313
+     }
+    ],
+    "maxDepth": 0.0313,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 7,
+      "j": 35,
+      "kind": "articulation",
+      "depth": 0.0313
+     },
+     {
+      "i": 18,
+      "j": 38,
+      "kind": "articulation",
+      "depth": 0.0313
+     }
+    ],
+    "maxDepth": 0.0313,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_esteiras_0",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.0113
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.0113
+     }
+    ],
+    "maxDepth": 0.0113,
+    "track": 2,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "c_esteiras_1",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.0113
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.0113
+     }
+    ],
+    "maxDepth": 0.0113,
+    "track": 2,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "c_esteira_garra_0",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.0113
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.0113
+     },
+     {
+      "i": 13,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.02989
+     },
+     {
+      "i": 13,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.03
+     },
+     {
+      "i": 14,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.00819
+     },
+     {
+      "i": 15,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.02819
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.03951
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.0286
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.007
+     }
+    ],
+    "maxDepth": 0.03951,
+    "track": 2,
+    "articulation": 7
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 13,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.02989
+     },
+     {
+      "i": 13,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.03
+     },
+     {
+      "i": 14,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.00819
+     },
+     {
+      "i": 15,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.02819
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.03951
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.0286
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.007
+     }
+    ],
+    "maxDepth": 0.03951,
+    "track": 0,
+    "articulation": 7
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "c_bracos_rodas_0",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 6,
+      "kind": "articulation",
+      "depth": 0.01
+     },
+     {
+      "i": 0,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00796
+     },
+     {
+      "i": 0,
+      "j": 29,
+      "kind": "articulation",
+      "depth": 0.01273
+     },
+     {
+      "i": 3,
+      "j": 6,
+      "kind": "articulation",
+      "depth": 0.01
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00796
+     },
+     {
+      "i": 3,
+      "j": 30,
+      "kind": "articulation",
+      "depth": 0.01273
+     }
+    ],
+    "maxDepth": 0.01273,
+    "track": 0,
+    "articulation": 6
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 6,
+      "kind": "articulation",
+      "depth": 0.01
+     },
+     {
+      "i": 0,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00796
+     },
+     {
+      "i": 0,
+      "j": 29,
+      "kind": "articulation",
+      "depth": 0.01273
+     },
+     {
+      "i": 3,
+      "j": 6,
+      "kind": "articulation",
+      "depth": 0.01
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00796
+     },
+     {
+      "i": 3,
+      "j": 30,
+      "kind": "articulation",
+      "depth": 0.01273
+     }
+    ],
+    "maxDepth": 0.01273,
+    "track": 0,
+    "articulation": 6
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_bracos_rodas_1",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 6,
+      "kind": "articulation",
+      "depth": 0.01
+     },
+     {
+      "i": 0,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00796
+     },
+     {
+      "i": 0,
+      "j": 29,
+      "kind": "articulation",
+      "depth": 0.01273
+     },
+     {
+      "i": 3,
+      "j": 6,
+      "kind": "articulation",
+      "depth": 0.01
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00796
+     },
+     {
+      "i": 3,
+      "j": 30,
+      "kind": "articulation",
+      "depth": 0.01273
+     }
+    ],
+    "maxDepth": 0.01273,
+    "track": 0,
+    "articulation": 6
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 6,
+      "kind": "articulation",
+      "depth": 0.01
+     },
+     {
+      "i": 0,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00796
+     },
+     {
+      "i": 0,
+      "j": 29,
+      "kind": "articulation",
+      "depth": 0.01273
+     },
+     {
+      "i": 3,
+      "j": 6,
+      "kind": "articulation",
+      "depth": 0.01
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00796
+     },
+     {
+      "i": 3,
+      "j": 30,
+      "kind": "articulation",
+      "depth": 0.01273
+     }
+    ],
+    "maxDepth": 0.01273,
+    "track": 0,
+    "articulation": 6
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_bracos_garras_0",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 1,
+      "kind": "articulation",
+      "depth": 0.02209
+     },
+     {
+      "i": 0,
+      "j": 4,
+      "kind": "articulation",
+      "depth": 0.02209
+     }
+    ],
+    "maxDepth": 0.02209,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 1,
+      "kind": "articulation",
+      "depth": 0.02209
+     },
+     {
+      "i": 0,
+      "j": 4,
+      "kind": "articulation",
+      "depth": 0.02209
+     }
+    ],
+    "maxDepth": 0.02209,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_bracos_articulados_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_pernas_simples_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_pernas_simples_1",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_pernas_simples_2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_quatro_pernas_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_quatro_pernas_1",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_quatro_pernas_2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_seis_pernas_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_oito_pernas_0",
+   "before": {
+    "hits": [
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 5,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 6,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 7,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 7,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 8,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 8,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 8,
+      "j": 16,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 9,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 9,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 9,
+      "j": 16,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 10,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 10,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 17,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 18,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 18,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 19,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 19,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 20,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 20,
+      "j": 27,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 20,
+      "j": 28,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 21,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 21,
+      "j": 27,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 21,
+      "j": 28,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 22,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 22,
+      "j": 27,
+      "kind": "articulation",
+      "depth": 0.01841
+     }
+    ],
+    "maxDepth": 0.02042,
+    "track": 0,
+    "articulation": 32
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 5,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 6,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 7,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 7,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 8,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 8,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 8,
+      "j": 16,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 9,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 9,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 9,
+      "j": 16,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 10,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 10,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 17,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 18,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 18,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 19,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 19,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 20,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 20,
+      "j": 27,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 20,
+      "j": 28,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 21,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 21,
+      "j": 27,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 21,
+      "j": 28,
+      "kind": "articulation",
+      "depth": 0.01841
+     },
+     {
+      "i": 22,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 22,
+      "j": 27,
+      "kind": "articulation",
+      "depth": 0.01841
+     }
+    ],
+    "maxDepth": 0.02042,
+    "track": 0,
+    "articulation": 32
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_tripe_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_humanoide_inicial_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_humanoide_inicial_1",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_humanoide_completo_0",
+   "before": {
+    "hits": [
+     {
+      "i": 6,
+      "j": 34,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 19,
+      "j": 36,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.01572,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 6,
+      "j": 34,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 19,
+      "j": 36,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.01572,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_humanoide_completo_1",
+   "before": {
+    "hits": [
+     {
+      "i": 8,
+      "j": 36,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 21,
+      "j": 38,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.01572,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 8,
+      "j": 36,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 21,
+      "j": 38,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.01572,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_humanoide_completo_2",
+   "before": {
+    "hits": [
+     {
+      "i": 6,
+      "j": 35,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 19,
+      "j": 37,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.01572,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 6,
+      "j": 35,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 19,
+      "j": 37,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.01572,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_humanoide_completo_3",
+   "before": {
+    "hits": [
+     {
+      "i": 8,
+      "j": 34,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 21,
+      "j": 36,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.01572,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 8,
+      "j": 34,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 21,
+      "j": 36,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.01572,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_multi_manipulador_0",
+   "before": {
+    "hits": [
+     {
+      "i": 2,
+      "j": 4,
+      "kind": "articulation",
+      "depth": 0.01449
+     },
+     {
+      "i": 2,
+      "j": 33,
+      "kind": "articulation",
+      "depth": 0.01449
+     }
+    ],
+    "maxDepth": 0.01449,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 2,
+      "j": 4,
+      "kind": "articulation",
+      "depth": 0.01449
+     },
+     {
+      "i": 2,
+      "j": 33,
+      "kind": "articulation",
+      "depth": 0.01449
+     }
+    ],
+    "maxDepth": 0.01449,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_multi_manipulador_1",
+   "before": {
+    "hits": [
+     {
+      "i": 2,
+      "j": 4,
+      "kind": "articulation",
+      "depth": 0.01449
+     }
+    ],
+    "maxDepth": 0.01449,
+    "track": 0,
+    "articulation": 1
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 2,
+      "j": 4,
+      "kind": "articulation",
+      "depth": 0.01449
+     }
+    ],
+    "maxDepth": 0.01449,
+    "track": 0,
+    "articulation": 1
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_multi_manipulador_2",
+   "before": {
+    "hits": [
+     {
+      "i": 2,
+      "j": 4,
+      "kind": "articulation",
+      "depth": 0.01449
+     }
+    ],
+    "maxDepth": 0.01449,
+    "track": 0,
+    "articulation": 1
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 2,
+      "j": 4,
+      "kind": "articulation",
+      "depth": 0.01449
+     }
+    ],
+    "maxDepth": 0.01449,
+    "track": 0,
+    "articulation": 1
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_hibrido_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_hibrido_1",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_mecha_0",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.10949
+     },
+     {
+      "i": 0,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.00949
+     },
+     {
+      "i": 4,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.10949
+     },
+     {
+      "i": 4,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.00949
+     },
+     {
+      "i": 8,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.01834
+     },
+     {
+      "i": 8,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01834
+     },
+     {
+      "i": 17,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.0344
+     },
+     {
+      "i": 21,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.0344
+     }
+    ],
+    "maxDepth": 0.10949,
+    "track": 0,
+    "articulation": 8
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.10949
+     },
+     {
+      "i": 0,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.00949
+     },
+     {
+      "i": 4,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.10949
+     },
+     {
+      "i": 4,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.00949
+     },
+     {
+      "i": 8,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.01834
+     },
+     {
+      "i": 8,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01834
+     },
+     {
+      "i": 17,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.0344
+     },
+     {
+      "i": 21,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.0344
+     }
+    ],
+    "maxDepth": 0.10949,
+    "track": 0,
+    "articulation": 8
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_mecha_1",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.10949
+     },
+     {
+      "i": 0,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.00949
+     },
+     {
+      "i": 4,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.10949
+     },
+     {
+      "i": 4,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.00949
+     },
+     {
+      "i": 8,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.01834
+     },
+     {
+      "i": 8,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.01834
+     },
+     {
+      "i": 17,
+      "j": 33,
+      "kind": "articulation",
+      "depth": 0.0344
+     },
+     {
+      "i": 25,
+      "j": 34,
+      "kind": "articulation",
+      "depth": 0.0344
+     }
+    ],
+    "maxDepth": 0.10949,
+    "track": 0,
+    "articulation": 8
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.10949
+     },
+     {
+      "i": 0,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.00949
+     },
+     {
+      "i": 4,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.10949
+     },
+     {
+      "i": 4,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.00949
+     },
+     {
+      "i": 8,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.01834
+     },
+     {
+      "i": 8,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.01834
+     },
+     {
+      "i": 17,
+      "j": 33,
+      "kind": "articulation",
+      "depth": 0.0344
+     },
+     {
+      "i": 25,
+      "j": 34,
+      "kind": "articulation",
+      "depth": 0.0344
+     }
+    ],
+    "maxDepth": 0.10949,
+    "track": 0,
+    "articulation": 8
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_mecha_2",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.10949
+     },
+     {
+      "i": 0,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.00949
+     },
+     {
+      "i": 4,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.10949
+     },
+     {
+      "i": 4,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.00949
+     },
+     {
+      "i": 8,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.01834
+     },
+     {
+      "i": 8,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01834
+     },
+     {
+      "i": 15,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.0344
+     },
+     {
+      "i": 19,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.0344
+     }
+    ],
+    "maxDepth": 0.10949,
+    "track": 0,
+    "articulation": 8
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.10949
+     },
+     {
+      "i": 0,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.00949
+     },
+     {
+      "i": 4,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.10949
+     },
+     {
+      "i": 4,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.00949
+     },
+     {
+      "i": 8,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.01834
+     },
+     {
+      "i": 8,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01834
+     },
+     {
+      "i": 15,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.0344
+     },
+     {
+      "i": 19,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.0344
+     }
+    ],
+    "maxDepth": 0.10949,
+    "track": 0,
+    "articulation": 8
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_garras_caranguejo_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_bola_rolante_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_cubo_saltador_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_drone_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_drone_1",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_drone_2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_disco_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_lagarta_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_lagarta_1",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_cobra_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_cobra_1",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_polvo_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_polvo_1",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_polvo_2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_tartaruga_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_passaro_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_guindaste_0",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.03213
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.03213
+     }
+    ],
+    "maxDepth": 0.03213,
+    "track": 2,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "c_escavadeira_0",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.03075
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.03075
+     }
+    ],
+    "maxDepth": 0.03075,
+    "track": 2,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "c_empilhadeira_0",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.00998
+     },
+     {
+      "i": 3,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.00998
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.00998
+     },
+     {
+      "i": 6,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01109
+     },
+     {
+      "i": 9,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.00998
+     },
+     {
+      "i": 9,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01109
+     }
+    ],
+    "maxDepth": 0.01109,
+    "track": 0,
+    "articulation": 6
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.00998
+     },
+     {
+      "i": 3,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.00998
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.00998
+     },
+     {
+      "i": 6,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01109
+     },
+     {
+      "i": 9,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.00998
+     },
+     {
+      "i": 9,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01109
+     }
+    ],
+    "maxDepth": 0.01109,
+    "track": 0,
+    "articulation": 6
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_pogo_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_lancha_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_peixe_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_libelula_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_cabeca_flutuante_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_totem_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_totem_1",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_totem_2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_aranha_esfera_0",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 3,
+      "kind": "articulation",
+      "depth": 0.0299
+     },
+     {
+      "i": 0,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.0299
+     },
+     {
+      "i": 0,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.0299
+     },
+     {
+      "i": 0,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.0299
+     }
+    ],
+    "maxDepth": 0.0299,
+    "track": 0,
+    "articulation": 4
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 3,
+      "kind": "articulation",
+      "depth": 0.0299
+     },
+     {
+      "i": 0,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.0299
+     },
+     {
+      "i": 0,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.0299
+     },
+     {
+      "i": 0,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.0299
+     }
+    ],
+    "maxDepth": 0.0299,
+    "track": 0,
+    "articulation": 4
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_escorpiao_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_blocos_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_guincho_0",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 6,
+      "kind": "articulation",
+      "depth": 0.01
+     },
+     {
+      "i": 3,
+      "j": 6,
+      "kind": "articulation",
+      "depth": 0.01
+     }
+    ],
+    "maxDepth": 0.01,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 6,
+      "kind": "articulation",
+      "depth": 0.01
+     },
+     {
+      "i": 3,
+      "j": 6,
+      "kind": "articulation",
+      "depth": 0.01
+     }
+    ],
+    "maxDepth": 0.01,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_gato_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_tatu_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_escudo_0",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 1,
+      "kind": "articulation",
+      "depth": 0.02248
+     },
+     {
+      "i": 0,
+      "j": 4,
+      "kind": "articulation",
+      "depth": 0.02248
+     }
+    ],
+    "maxDepth": 0.02248,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 1,
+      "kind": "articulation",
+      "depth": 0.02248
+     },
+     {
+      "i": 0,
+      "j": 4,
+      "kind": "articulation",
+      "depth": 0.02248
+     }
+    ],
+    "maxDepth": 0.02248,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "c_bancada_0",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas2_cabeca",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas2_garra",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas2_bracos",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas2_garras2",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 27,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 27,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas2_torso",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 16,
+      "kind": "articulation",
+      "depth": 0.03069
+     },
+     {
+      "i": 0,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.0438
+     },
+     {
+      "i": 0,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.012
+     },
+     {
+      "i": 0,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.04199
+     },
+     {
+      "i": 0,
+      "j": 29,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 1,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.00729
+     },
+     {
+      "i": 3,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.03069
+     },
+     {
+      "i": 3,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.0438
+     },
+     {
+      "i": 3,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.04199
+     },
+     {
+      "i": 3,
+      "j": 27,
+      "kind": "articulation",
+      "depth": 0.012
+     },
+     {
+      "i": 3,
+      "j": 30,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 4,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.00729
+     },
+     {
+      "i": 13,
+      "j": 31,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 21,
+      "j": 32,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.0438,
+    "track": 0,
+    "articulation": 14
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 16,
+      "kind": "articulation",
+      "depth": 0.03069
+     },
+     {
+      "i": 0,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.0438
+     },
+     {
+      "i": 0,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.012
+     },
+     {
+      "i": 0,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.04199
+     },
+     {
+      "i": 0,
+      "j": 29,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 1,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.00729
+     },
+     {
+      "i": 3,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.03069
+     },
+     {
+      "i": 3,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.0438
+     },
+     {
+      "i": 3,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.04199
+     },
+     {
+      "i": 3,
+      "j": 27,
+      "kind": "articulation",
+      "depth": 0.012
+     },
+     {
+      "i": 3,
+      "j": 30,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 4,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.00729
+     },
+     {
+      "i": 13,
+      "j": 31,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 21,
+      "j": 32,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.0438,
+    "track": 0,
+    "articulation": 14
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas2_canhao",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 18,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 18,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas2_asas",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas2_sensor",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.0033
+     },
+     {
+      "i": 3,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.0033
+     }
+    ],
+    "maxDepth": 0.0033,
+    "track": 0,
+    "articulation": 2
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas4_cabeca",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas4_garra",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas4_bracos",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas4_garras2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas4_torso",
+   "before": {
+    "hits": [
+     {
+      "i": 4,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01855
+     },
+     {
+      "i": 4,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01334
+     },
+     {
+      "i": 4,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.01862
+     },
+     {
+      "i": 4,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.01334
+     },
+     {
+      "i": 10,
+      "j": 31,
+      "kind": "articulation",
+      "depth": 0.01855
+     },
+     {
+      "i": 10,
+      "j": 32,
+      "kind": "articulation",
+      "depth": 0.01334
+     },
+     {
+      "i": 10,
+      "j": 33,
+      "kind": "articulation",
+      "depth": 0.01862
+     },
+     {
+      "i": 10,
+      "j": 34,
+      "kind": "articulation",
+      "depth": 0.01334
+     },
+     {
+      "i": 19,
+      "j": 39,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 27,
+      "j": 40,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.01862,
+    "track": 0,
+    "articulation": 10
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 4,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01855
+     },
+     {
+      "i": 4,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01334
+     },
+     {
+      "i": 4,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.01862
+     },
+     {
+      "i": 4,
+      "j": 26,
+      "kind": "articulation",
+      "depth": 0.01334
+     },
+     {
+      "i": 10,
+      "j": 31,
+      "kind": "articulation",
+      "depth": 0.01855
+     },
+     {
+      "i": 10,
+      "j": 32,
+      "kind": "articulation",
+      "depth": 0.01334
+     },
+     {
+      "i": 10,
+      "j": 33,
+      "kind": "articulation",
+      "depth": 0.01862
+     },
+     {
+      "i": 10,
+      "j": 34,
+      "kind": "articulation",
+      "depth": 0.01334
+     },
+     {
+      "i": 19,
+      "j": 39,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 27,
+      "j": 40,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.01862,
+    "track": 0,
+    "articulation": 10
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas4_multi",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas4_canhao",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas4_guindaste",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas4_asas",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas4_sensor",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas6_cabeca",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas6_garra",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 29,
+      "kind": "articulation",
+      "depth": 0.03383
+     }
+    ],
+    "maxDepth": 0.03383,
+    "track": 0,
+    "articulation": 1
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 29,
+      "kind": "articulation",
+      "depth": 0.03383
+     }
+    ],
+    "maxDepth": 0.03383,
+    "track": 0,
+    "articulation": 1
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas6_bracos",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas6_garras2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas6_torso",
+   "before": {
+    "hits": [
+     {
+      "i": 4,
+      "j": 29,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 4,
+      "j": 30,
+      "kind": "articulation",
+      "depth": 0.01699
+     },
+     {
+      "i": 4,
+      "j": 31,
+      "kind": "articulation",
+      "depth": 0.00757
+     },
+     {
+      "i": 13,
+      "j": 37,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 13,
+      "j": 39,
+      "kind": "articulation",
+      "depth": 0.00757
+     },
+     {
+      "i": 13,
+      "j": 40,
+      "kind": "articulation",
+      "depth": 0.01699
+     },
+     {
+      "i": 25,
+      "j": 47,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 33,
+      "j": 48,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.02042,
+    "track": 0,
+    "articulation": 8
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 4,
+      "j": 29,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 4,
+      "j": 30,
+      "kind": "articulation",
+      "depth": 0.01699
+     },
+     {
+      "i": 4,
+      "j": 31,
+      "kind": "articulation",
+      "depth": 0.00757
+     },
+     {
+      "i": 13,
+      "j": 37,
+      "kind": "articulation",
+      "depth": 0.02042
+     },
+     {
+      "i": 13,
+      "j": 39,
+      "kind": "articulation",
+      "depth": 0.00757
+     },
+     {
+      "i": 13,
+      "j": 40,
+      "kind": "articulation",
+      "depth": 0.01699
+     },
+     {
+      "i": 25,
+      "j": 47,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 33,
+      "j": 48,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.02042,
+    "track": 0,
+    "articulation": 8
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas6_multi",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas6_canhao",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas6_guindaste",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas6_asas",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_rodas6_sensor",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_esteiras_cabeca",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     }
+    ],
+    "maxDepth": 0.02866,
+    "track": 2,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "m_esteiras_garra",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     }
+    ],
+    "maxDepth": 0.02866,
+    "track": 2,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "m_esteiras_bracos",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     }
+    ],
+    "maxDepth": 0.02866,
+    "track": 2,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "m_esteiras_garras2",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     }
+    ],
+    "maxDepth": 0.02866,
+    "track": 2,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "m_esteiras_torso",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     },
+     {
+      "i": 0,
+      "j": 22,
+      "kind": "track",
+      "depth": 0.04479
+     },
+     {
+      "i": 0,
+      "j": 23,
+      "kind": "track",
+      "depth": 0.095
+     },
+     {
+      "i": 0,
+      "j": 24,
+      "kind": "track",
+      "depth": 0.08199
+     },
+     {
+      "i": 0,
+      "j": 25,
+      "kind": "track",
+      "depth": 0.1
+     },
+     {
+      "i": 0,
+      "j": 26,
+      "kind": "track",
+      "depth": 0.08199
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     },
+     {
+      "i": 6,
+      "j": 30,
+      "kind": "track",
+      "depth": 0.04479
+     },
+     {
+      "i": 6,
+      "j": 31,
+      "kind": "track",
+      "depth": 0.095
+     },
+     {
+      "i": 6,
+      "j": 32,
+      "kind": "track",
+      "depth": 0.08199
+     },
+     {
+      "i": 6,
+      "j": 33,
+      "kind": "track",
+      "depth": 0.1
+     },
+     {
+      "i": 6,
+      "j": 34,
+      "kind": "track",
+      "depth": 0.08199
+     },
+     {
+      "i": 19,
+      "j": 35,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 27,
+      "j": 36,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.1,
+    "track": 12,
+    "articulation": 2
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 22,
+      "kind": "track",
+      "depth": 0.0279
+     },
+     {
+      "i": 0,
+      "j": 23,
+      "kind": "track",
+      "depth": 0.07098
+     },
+     {
+      "i": 0,
+      "j": 24,
+      "kind": "track",
+      "depth": 0.08199
+     },
+     {
+      "i": 0,
+      "j": 25,
+      "kind": "track",
+      "depth": 0.052
+     },
+     {
+      "i": 0,
+      "j": 26,
+      "kind": "track",
+      "depth": 0.02199
+     },
+     {
+      "i": 6,
+      "j": 30,
+      "kind": "track",
+      "depth": 0.0279
+     },
+     {
+      "i": 6,
+      "j": 31,
+      "kind": "track",
+      "depth": 0.07098
+     },
+     {
+      "i": 6,
+      "j": 32,
+      "kind": "track",
+      "depth": 0.02199
+     },
+     {
+      "i": 6,
+      "j": 33,
+      "kind": "track",
+      "depth": 0.052
+     },
+     {
+      "i": 6,
+      "j": 34,
+      "kind": "track",
+      "depth": 0.08199
+     },
+     {
+      "i": 19,
+      "j": 35,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 27,
+      "j": 36,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.08199,
+    "track": 10,
+    "articulation": 2
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "m_esteiras_multi",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     }
+    ],
+    "maxDepth": 0.02866,
+    "track": 2,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "m_esteiras_canhao",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     }
+    ],
+    "maxDepth": 0.02866,
+    "track": 2,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "m_esteiras_guindaste",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     }
+    ],
+    "maxDepth": 0.02866,
+    "track": 2,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "m_esteiras_asas",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     }
+    ],
+    "maxDepth": 0.02866,
+    "track": 2,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "m_esteiras_sensor",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     },
+     {
+      "i": 6,
+      "j": 12,
+      "kind": "track",
+      "depth": 0.02866
+     }
+    ],
+    "maxDepth": 0.02866,
+    "track": 2,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 2,
+   "connected": true
+  },
+  {
+   "id": "m_pernas2_cabeca",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas2_garra",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas2_bracos",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas2_garras2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas2_torso",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas2_multi",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas2_canhao",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas2_guindaste",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas2_asas",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas2_sensor",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas4_cabeca",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas4_garra",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas4_bracos",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas4_garras2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas4_torso",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas4_multi",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas4_canhao",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas4_guindaste",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas4_asas",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas4_sensor",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas6_cabeca",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas6_garra",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas6_bracos",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas6_garras2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas6_torso",
+   "before": {
+    "hits": [
+     {
+      "i": 7,
+      "j": 28,
+      "kind": "articulation",
+      "depth": 0.00686
+     },
+     {
+      "i": 7,
+      "j": 29,
+      "kind": "articulation",
+      "depth": 0.00745
+     },
+     {
+      "i": 10,
+      "j": 36,
+      "kind": "articulation",
+      "depth": 0.00686
+     },
+     {
+      "i": 10,
+      "j": 37,
+      "kind": "articulation",
+      "depth": 0.00745
+     },
+     {
+      "i": 25,
+      "j": 47,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 33,
+      "j": 48,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.01572,
+    "track": 0,
+    "articulation": 6
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 7,
+      "j": 28,
+      "kind": "articulation",
+      "depth": 0.00686
+     },
+     {
+      "i": 7,
+      "j": 29,
+      "kind": "articulation",
+      "depth": 0.00745
+     },
+     {
+      "i": 10,
+      "j": 36,
+      "kind": "articulation",
+      "depth": 0.00686
+     },
+     {
+      "i": 10,
+      "j": 37,
+      "kind": "articulation",
+      "depth": 0.00745
+     },
+     {
+      "i": 25,
+      "j": 47,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 33,
+      "j": 48,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.01572,
+    "track": 0,
+    "articulation": 6
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas6_multi",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas6_canhao",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas6_guindaste",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas6_asas",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas6_sensor",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas8_cabeca",
+   "before": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas8_garra",
+   "before": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas8_bracos",
+   "before": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas8_garras2",
+   "before": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas8_torso",
+   "before": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 7,
+      "j": 34,
+      "kind": "articulation",
+      "depth": 0.02009
+     },
+     {
+      "i": 7,
+      "j": 35,
+      "kind": "articulation",
+      "depth": 0.02444
+     },
+     {
+      "i": 10,
+      "j": 42,
+      "kind": "articulation",
+      "depth": 0.02009
+     },
+     {
+      "i": 10,
+      "j": 43,
+      "kind": "articulation",
+      "depth": 0.02444
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 31,
+      "j": 51,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 39,
+      "j": 52,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.02444,
+    "track": 0,
+    "articulation": 38
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 7,
+      "j": 34,
+      "kind": "articulation",
+      "depth": 0.02009
+     },
+     {
+      "i": 7,
+      "j": 35,
+      "kind": "articulation",
+      "depth": 0.02444
+     },
+     {
+      "i": 10,
+      "j": 42,
+      "kind": "articulation",
+      "depth": 0.02009
+     },
+     {
+      "i": 10,
+      "j": 43,
+      "kind": "articulation",
+      "depth": 0.02444
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 31,
+      "j": 51,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 39,
+      "j": 52,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.02444,
+    "track": 0,
+    "articulation": 38
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas8_multi",
+   "before": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas8_canhao",
+   "before": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas8_guindaste",
+   "before": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas8_asas",
+   "before": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_pernas8_sensor",
+   "before": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 1,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 1,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 1,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 2,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 2,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 2,
+      "j": 9,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 3,
+      "j": 8,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 4,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 4,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 4,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 5,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 5,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 5,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 6,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 6,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 13,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 13,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 13,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 14,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 14,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 14,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 15,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 15,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 16,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.00479
+     },
+     {
+      "i": 16,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 16,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 17,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.02028
+     },
+     {
+      "i": 17,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01394
+     },
+     {
+      "i": 17,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01872
+     },
+     {
+      "i": 18,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.01459
+     },
+     {
+      "i": 18,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.01872
+     }
+    ],
+    "maxDepth": 0.02028,
+    "track": 0,
+    "articulation": 32
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_bola_cabeca",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_bola_garra",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_bola_bracos",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_bola_garras2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_bola_torso",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_bola_asas",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_bola_sensor",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_disco_cabeca",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_disco_garra",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.00499
+     }
+    ],
+    "maxDepth": 0.00499,
+    "track": 0,
+    "articulation": 1
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.00499
+     }
+    ],
+    "maxDepth": 0.00499,
+    "track": 0,
+    "articulation": 1
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_disco_bracos",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00594
+     },
+     {
+      "i": 0,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.00595
+     },
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.00594
+     },
+     {
+      "i": 0,
+      "j": 16,
+      "kind": "articulation",
+      "depth": 0.00594
+     },
+     {
+      "i": 0,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.00595
+     },
+     {
+      "i": 0,
+      "j": 18,
+      "kind": "articulation",
+      "depth": 0.00594
+     }
+    ],
+    "maxDepth": 0.00595,
+    "track": 0,
+    "articulation": 6
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 10,
+      "kind": "articulation",
+      "depth": 0.00594
+     },
+     {
+      "i": 0,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.00595
+     },
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.00594
+     },
+     {
+      "i": 0,
+      "j": 16,
+      "kind": "articulation",
+      "depth": 0.00594
+     },
+     {
+      "i": 0,
+      "j": 17,
+      "kind": "articulation",
+      "depth": 0.00595
+     },
+     {
+      "i": 0,
+      "j": 18,
+      "kind": "articulation",
+      "depth": 0.00594
+     }
+    ],
+    "maxDepth": 0.00595,
+    "track": 0,
+    "articulation": 6
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_disco_garras2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_disco_torso",
+   "before": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.06967
+     },
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.06
+     },
+     {
+      "i": 0,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.04994
+     },
+     {
+      "i": 0,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.04994
+     },
+     {
+      "i": 0,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.04994
+     },
+     {
+      "i": 0,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.06967
+     },
+     {
+      "i": 0,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.06
+     },
+     {
+      "i": 0,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.04994
+     },
+     {
+      "i": 0,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.04994
+     },
+     {
+      "i": 0,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.04994
+     },
+     {
+      "i": 8,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 16,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.06967,
+    "track": 0,
+    "articulation": 12
+   },
+   "after": {
+    "hits": [
+     {
+      "i": 0,
+      "j": 11,
+      "kind": "articulation",
+      "depth": 0.06967
+     },
+     {
+      "i": 0,
+      "j": 12,
+      "kind": "articulation",
+      "depth": 0.06
+     },
+     {
+      "i": 0,
+      "j": 13,
+      "kind": "articulation",
+      "depth": 0.04994
+     },
+     {
+      "i": 0,
+      "j": 14,
+      "kind": "articulation",
+      "depth": 0.04994
+     },
+     {
+      "i": 0,
+      "j": 15,
+      "kind": "articulation",
+      "depth": 0.04994
+     },
+     {
+      "i": 0,
+      "j": 19,
+      "kind": "articulation",
+      "depth": 0.06967
+     },
+     {
+      "i": 0,
+      "j": 20,
+      "kind": "articulation",
+      "depth": 0.06
+     },
+     {
+      "i": 0,
+      "j": 21,
+      "kind": "articulation",
+      "depth": 0.04994
+     },
+     {
+      "i": 0,
+      "j": 22,
+      "kind": "articulation",
+      "depth": 0.04994
+     },
+     {
+      "i": 0,
+      "j": 23,
+      "kind": "articulation",
+      "depth": 0.04994
+     },
+     {
+      "i": 8,
+      "j": 24,
+      "kind": "articulation",
+      "depth": 0.01572
+     },
+     {
+      "i": 16,
+      "j": 25,
+      "kind": "articulation",
+      "depth": 0.01572
+     }
+    ],
+    "maxDepth": 0.06967,
+    "track": 0,
+    "articulation": 12
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_disco_multi",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_disco_canhao",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_disco_asas",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_disco_sensor",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_mola_cabeca",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_mola_garra",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_mola_bracos",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_mola_garras2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_mola_canhao",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_mola_asas",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_mola_sensor",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_helices_cabeca",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_helices_garra",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_helices_bracos",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_helices_garras2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_helices_multi",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_helices_canhao",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_helices_asas",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_helices_sensor",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_trilho_cabeca",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_trilho_garra",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_trilho_bracos",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_trilho_garras2",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_trilho_multi",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_trilho_canhao",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_trilho_guindaste",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  },
+  {
+   "id": "m_trilho_sensor",
+   "before": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "after": {
+    "hits": [],
+    "maxDepth": 0,
+    "track": 0,
+    "articulation": 0
+   },
+   "shifted": 0,
+   "connected": true
+  }
+ ]
+}

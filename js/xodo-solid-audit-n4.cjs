@@ -1,0 +1,41 @@
+'use strict';
+const EPS=.002,CLEAR=.02;
+const clone=x=>JSON.parse(JSON.stringify(x));
+const inside=(p,v,A)=>A.sdf(p,v);
+const bounds=v=>{let lo=[Infinity,Infinity,Infinity],hi=[-Infinity,-Infinity,-Infinity];for(const q of v)for(let i=0;i<3;i++){lo[i]=Math.min(lo[i],q[i]);hi[i]=Math.max(hi[i],q[i]);}return {lo,hi}};
+const overlap=(a,b)=>a.lo.every((v,i)=>v<b.hi[i]-EPS&&b.lo[i]<a.hi[i]-EPS);
+const vertices=(p,M)=>M.piece(p,1).v;
+function trackSets(b){return b.pecas.map((p,i)=>({p,i})).filter(o=>o.p.n==='esteira').map(({p,i})=>{
+ const sign=Math.sign(p.p[0]);const rollers=b.pecas.map((q,j)=>({q,j})).filter(({q})=>q.k==='cyl'&&Math.abs(Math.abs(q.rot?.[2]||0)-90)<1&&q.s[1]<=.012&&Math.sign(q.p[0])===sign&&Math.abs(q.p[0]-p.p[0])<p.s[0]+.025&&Math.abs(q.p[1]-p.p[1])<.025&&Math.abs(q.p[2]-p.p[2])<=p.s[2]+.02).map(o=>o.j);return {i,sign,ids:[i,...rollers]};});}
+function scan(b,A,M){let sets=trackSets(b),track=new Map();sets.forEach((s,i)=>s.ids.forEach(j=>track.set(j,i)));
+ let v=b.pecas.map(p=>vertices(p,M)),boxes=v.map(bounds),hits=[],maxDepth=0;
+ for(let i=0;i<v.length;i++)for(let j=i+1;j<v.length;j++){
+  const a=b.pecas[i],z=b.pecas[j],ta=track.get(i),tb=track.get(j);
+  const kind=ta!==undefined||tb!==undefined?'track':'articulation';
+  if(kind==='track'){if(ta===tb||a.n==='eixo de montagem N4'||z.n==='eixo de montagem N4')continue;}
+  else if((a.j||null)===(z.j||null))continue;
+  if(!overlap(boxes[i],boxes[j]))continue;
+  let depth=0;for(const q of v[i])depth=Math.max(depth,-inside(z,q,A));for(const q of v[j])depth=Math.max(depth,-inside(a,q,A));
+  if(depth<=EPS)continue;
+  let pivot=null;if(kind==='articulation'){for(const [id,g] of Object.entries(b.grupos||{})){if((a.j===id&&(z.j||null)===(g.parent||null))||(z.j===id&&(a.j||null)===(g.parent||null))){pivot=g.pv;break;}}
+   // A small overlap around the designed pivot is a mounting contact, not a body collision.
+   if(pivot){const far=(q)=>Math.hypot(...q.map((x,k)=>x-pivot[k]))>.075;
+    depth=0;for(const q of v[i])if(far(q))depth=Math.max(depth,-inside(z,q,A));for(const q of v[j])if(far(q))depth=Math.max(depth,-inside(a,q,A));if(depth<=EPS)continue;}}
+  maxDepth=Math.max(maxDepth,depth);hits.push({i,j,kind,depth:+depth.toFixed(5)});
+ }
+ return {hits,maxDepth:+maxDepth.toFixed(5),track:hits.filter(x=>x.kind==='track').length,articulation:hits.filter(x=>x.kind==='articulation').length};
+}
+function repairTracks(raw,A,M){let b=clone(raw),sets=trackSets(b),allTrack=new Set(sets.flatMap(s=>s.ids)),shifted=0;
+ for(const s of sets){const t=b.pecas[s.i],old=t.p.slice(),box=bounds(vertices(t,M));let edge=s.sign>0?box.lo[0]:-box.hi[0],required=edge,base=null;
+  for(let j=0;j<b.pecas.length;j++){const p=b.pecas[j];if(allTrack.has(j)||p.j||p.n==='eixo de montagem N4')continue;let q=bounds(vertices(p,M));if(q.hi[1]<=box.lo[1]+EPS||q.lo[1]>=box.hi[1]-EPS||q.hi[2]<=box.lo[2]+EPS||q.lo[2]>=box.hi[2]-EPS)continue;
+   let outer=s.sign>0?q.hi[0]:-q.lo[0];if(outer+CLEAR>required){required=outer+CLEAR;base=p;}}
+  const dx=Math.max(0,required-edge);if(dx<=EPS)continue;shifted++;
+  for(let j of s.ids){const p=b.pecas[j];p.p[0]+=s.sign*dx;}
+  // Dedicated axle: overlap is intentional at the hub and chassis mounting surface only.
+  if(base){let y=old[1],z=old[2],candidate=[base.p[0],y,z];if(A.sdf(base,candidate)>0)candidate=base.p.slice();
+   let target=[t.p[0]-s.sign*t.s[0]*.7,y,z],a=candidate,p=target.map((x,i)=>(x+a[i])/2);
+   b.pecas.push({k:'cap',a,b:target,p,s:[.025],c:'#aab1c0',n:'eixo de montagem N4'});}
+ }
+ return {body:b,shifted};}
+function run(raw,A,M){const before=scan(raw,A,M),fix=repairTracks(raw,A,M),after=scan(fix.body,A,M);return {...fix,before,after,connected:A.graph(fix.body.pecas,M.piece).components()===1};}
+module.exports={run,scan,repairTracks,trackSets};
