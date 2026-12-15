@@ -1,0 +1,162 @@
+[
+  {
+    "id": "c_bracos_garras_0",
+    "name": "Braços de garra",
+    "pixels": 18350,
+    "bytes": 70898,
+    "parts": 38,
+    "remaining": 2
+  },
+  {
+    "id": "c_bracos_articulados_0",
+    "name": "Braços articulados",
+    "pixels": 15164,
+    "bytes": 67242,
+    "parts": 25,
+    "remaining": 0
+  },
+  {
+    "id": "c_pernas_simples_0",
+    "name": "Pernas simples",
+    "pixels": 22995,
+    "bytes": 69822,
+    "parts": 14,
+    "remaining": 0
+  },
+  {
+    "id": "c_pernas_simples_1",
+    "name": "Pernas simples (var. 2)",
+    "pixels": 18597,
+    "bytes": 66807,
+    "parts": 17,
+    "remaining": 0
+  },
+  {
+    "id": "c_pernas_simples_2",
+    "name": "Pernas simples (var. 3)",
+    "pixels": 17424,
+    "bytes": 62663,
+    "parts": 16,
+    "remaining": 0
+  },
+  {
+    "id": "c_quatro_pernas_0",
+    "name": "Quatro pernas",
+    "pixels": 26590,
+    "bytes": 80364,
+    "parts": 27,
+    "remaining": 0
+  },
+  {
+    "id": "c_quatro_pernas_1",
+    "name": "Quatro pernas (var. 2)",
+    "pixels": 22917,
+    "bytes": 71045,
+    "parts": 27,
+    "remaining": 0
+  },
+  {
+    "id": "c_quatro_pernas_2",
+    "name": "Quatro pernas (var. 3)",
+    "pixels": 28111,
+    "bytes": 85309,
+    "parts": 28,
+    "remaining": 0
+  },
+  {
+    "id": "c_seis_pernas_0",
+    "name": "Seis pernas",
+    "pixels": 9478,
+    "bytes": 55304,
+    "parts": 30,
+    "remaining": 0
+  },
+  {
+    "id": "c_oito_pernas_0",
+    "name": "Oito pernas (aranha)",
+    "pixels": 15096,
+    "bytes": 68021,
+    "parts": 33,
+    "remaining": 32
+  },
+  {
+    "id": "c_tripe_0",
+    "name": "Tripé",
+    "pixels": 14494,
+    "bytes": 62944,
+    "parts": 17,
+    "remaining": 0
+  },
+  {
+    "id": "c_humanoide_inicial_0",
+    "name": "Humanoide inicial",
+    "pixels": 22664,
+    "bytes": 69456,
+    "parts": 20,
+    "remaining": 0
+  },
+  {
+    "id": "c_humanoide_inicial_1",
+    "name": "Humanoide inicial (var. 2)",
+    "pixels": 17049,
+    "bytes": 62513,
+    "parts": 22,
+    "remaining": 0
+  },
+  {
+    "id": "c_humanoide_completo_0",
+    "name": "Humanoide completo",
+    "pixels": 23155,
+    "bytes": 82790,
+    "parts": 38,
+    "remaining": 2
+  },
+  {
+    "id": "c_humanoide_completo_1",
+    "name": "Humanoide completo (var. 2)",
+    "pixels": 18404,
+    "bytes": 73811,
+    "parts": 40,
+    "remaining": 2
+  },
+  {
+    "id": "c_humanoide_completo_2",
+    "name": "Humanoide completo (var. 3)",
+    "pixels": 19710,
+    "bytes": 78231,
+    "parts": 39,
+    "remaining": 2
+  },
+  {
+    "id": "c_humanoide_completo_3",
+    "name": "Humanoide completo (var. 4)",
+    "pixels": 20591,
+    "bytes": 76423,
+    "parts": 38,
+    "remaining": 2
+  },
+  {
+    "id": "c_multi_manipulador_0",
+    "name": "Manipulador múltiplo",
+    "pixels": 18134,
+    "bytes": 75559,
+    "parts": 43,
+    "remaining": 2
+  },
+  {
+    "id": "c_multi_manipulador_1",
+    "name": "Manipulador múltiplo (var. 2)",
+    "pixels": 12868,
+    "bytes": 60828,
+    "parts": 30,
+    "remaining": 1
+  },
+  {
+    "id": "c_multi_manipulador_2",
+    "name": "Manipulador múltiplo (var. 3)",
+    "pixels": 16529,
+    "bytes": 76192,
+    "parts": 56,
+    "remaining": 1
+  }
+]
