@@ -58,10 +58,10 @@
   {
     "id": "m_disco_bracos",
     "name": "Disco flutuante + Braços",
-    "pixels": 39598,
-    "bytes": 90444,
+    "pixels": 39790,
+    "bytes": 90772,
     "parts": 22,
-    "remaining": 6
+    "remaining": 0
   },
   {
     "id": "m_disco_garras2",
@@ -74,10 +74,10 @@
   {
     "id": "m_disco_torso",
     "name": "Disco flutuante + Torso",
-    "pixels": 37922,
-    "bytes": 91014,
+    "pixels": 32035,
+    "bytes": 85562,
     "parts": 26,
-    "remaining": 12
+    "remaining": 0
   },
   {
     "id": "m_disco_multi",

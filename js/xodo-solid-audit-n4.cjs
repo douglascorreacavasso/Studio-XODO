@@ -37,5 +37,18 @@ function repairTracks(raw,A,M){let b=clone(raw),sets=trackSets(b),allTrack=new S
    b.pecas.push({k:'cap',a,b:target,p,s:[.025],c:'#aab1c0',n:'eixo de montagem N4'});}
  }
  return {body:b,shifted};}
-function run(raw,A,M){const before=scan(raw,A,M),fix=repairTracks(raw,A,M),after=scan(fix.body,A,M);return {...fix,before,after,connected:A.graph(fix.body.pecas,M.piece).components()===1};}
-module.exports={run,scan,repairTracks,trackSets};
+function repairLimbs(raw,A,M){
+ let b=clone(raw),actions=[],current=scan(b,A,M);
+ function accept(candidate,action){let r=scan(candidate,A,M);if(r.hits.length<current.hits.length&&r.track<=current.track&&A.graph(candidate.pecas,M.piece).components()===1){b=candidate;current=r;actions.push(action);return true;}return false;}
+ if(/^c_oito_pernas_|^m_pernas8_/.test(b.id)){
+  let c=clone(b);for(let p of c.pecas){let g=c.grupos[p.j];if(g?.anim!=='perna')continue;for(let k of ['a','b','p'])if(p[k])p[k][2]=g.pv[2]+(p[k][2]-g.pv[2])*.22;}
+  accept(c,{type:'separate-leg-lanes',factor:.22});
+ }
+ const angles={'m_rodas2_torso':10,'m_rodas4_torso':10,'m_rodas6_torso':15,'m_pernas8_torso':30,'m_disco_bracos':5,'m_disco_torso':25},angle=angles[b.id];
+ if(angle){let c=clone(b);for(const [id,g] of Object.entries(c.grupos)){if(g.anim!=='braco'||!id.startsWith('braco_u')||Math.abs(g.pv[0])<.1)continue;let a=angle*Math.sign(g.pv[0])*Math.PI/180,cs=Math.cos(a),sn=Math.sin(a);let children=new Set([id]);for(let k=0;k<Object.keys(c.grupos).length;k++)for(const [child,h] of Object.entries(c.grupos))if(children.has(h.parent))children.add(child);const rot=v=>{let x=v[0]-g.pv[0],y=v[1]-g.pv[1];return [g.pv[0]+x*cs-y*sn,g.pv[1]+x*sn+y*cs,v[2]]};for(const p of c.pecas)if(children.has(p.j)){for(const k of ['p','a','b'])if(p[k])p[k]=rot(p[k]);if(p.k!=='cap'){let r=p.rot||[0,0,0];p.rot=[r[0],r[1],r[2]+a*180/Math.PI]}}for(let child of children)if(child!==id)c.grupos[child].pv=rot(c.grupos[child].pv);}
+ accept(c,{type:'rigid-arm-rest-rotation',degrees:angle});
+ }
+ return {body:b,after:current,actions};
+}
+function run(raw,A,M){const before=scan(raw,A,M),fix=repairTracks(raw,A,M),limbs=repairLimbs(fix.body,A,M);return {...fix,...limbs,before,connected:A.graph(limbs.body.pecas,M.piece).components()===1};}
+module.exports={run,scan,repairTracks,repairLimbs,trackSets};

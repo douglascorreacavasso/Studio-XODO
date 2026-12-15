@@ -18,10 +18,10 @@
   {
     "id": "m_rodas6_torso",
     "name": "Seis rodas + Torso",
-    "pixels": 30821,
-    "bytes": 100014,
+    "pixels": 31277,
+    "bytes": 101486,
     "parts": 49,
-    "remaining": 8
+    "remaining": 0
   },
   {
     "id": "m_rodas6_multi",

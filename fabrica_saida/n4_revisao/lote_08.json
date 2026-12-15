@@ -66,82 +66,82 @@
   {
     "id": "m_pernas8_cabeca",
     "name": "Oito pernas + Cabeça",
-    "pixels": 20160,
-    "bytes": 74538,
+    "pixels": 22092,
+    "bytes": 83598,
     "parts": 34,
-    "remaining": 32
+    "remaining": 0
   },
   {
     "id": "m_pernas8_garra",
     "name": "Oito pernas + Garra",
-    "pixels": 18642,
-    "bytes": 77252,
+    "pixels": 20952,
+    "bytes": 85748,
     "parts": 43,
-    "remaining": 32
+    "remaining": 0
   },
   {
     "id": "m_pernas8_bracos",
     "name": "Oito pernas + Braços",
-    "pixels": 24457,
-    "bytes": 86938,
+    "pixels": 26832,
+    "bytes": 95458,
     "parts": 49,
-    "remaining": 32
+    "remaining": 2
   },
   {
     "id": "m_pernas8_garras2",
     "name": "Oito pernas + Duas garras",
-    "pixels": 20694,
-    "bytes": 81508,
+    "pixels": 22839,
+    "bytes": 89652,
     "parts": 55,
-    "remaining": 32
+    "remaining": 0
   },
   {
     "id": "m_pernas8_torso",
     "name": "Oito pernas + Torso",
-    "pixels": 23769,
-    "bytes": 85996,
+    "pixels": 26393,
+    "bytes": 95620,
     "parts": 53,
-    "remaining": 38
+    "remaining": 0
   },
   {
     "id": "m_pernas8_multi",
     "name": "Oito pernas + Multibraços",
-    "pixels": 20568,
-    "bytes": 88342,
+    "pixels": 22401,
+    "bytes": 95522,
     "parts": 55,
-    "remaining": 32
+    "remaining": 0
   },
   {
     "id": "m_pernas8_canhao",
     "name": "Oito pernas + Canhões",
-    "pixels": 19939,
-    "bytes": 77083,
+    "pixels": 22126,
+    "bytes": 85119,
     "parts": 42,
-    "remaining": 32
+    "remaining": 0
   },
   {
     "id": "m_pernas8_guindaste",
     "name": "Oito pernas + Guindaste",
-    "pixels": 17499,
-    "bytes": 78972,
+    "pixels": 19230,
+    "bytes": 85548,
     "parts": 42,
-    "remaining": 32
+    "remaining": 0
   },
   {
     "id": "m_pernas8_asas",
     "name": "Oito pernas + Asas",
-    "pixels": 19997,
-    "bytes": 75114,
+    "pixels": 22409,
+    "bytes": 84098,
     "parts": 41,
-    "remaining": 32
+    "remaining": 0
   },
   {
     "id": "m_pernas8_sensor",
     "name": "Oito pernas + Olho sensor",
-    "pixels": 16230,
-    "bytes": 74899,
+    "pixels": 18443,
+    "bytes": 83427,
     "parts": 34,
-    "remaining": 32
+    "remaining": 0
   },
   {
     "id": "m_bola_cabeca",

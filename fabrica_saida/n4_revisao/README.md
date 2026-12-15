@@ -2,7 +2,7 @@
 
 **Textura:** PLAYER gera mapas nativos albedo, height e normal em 1024×1024; Studio Games fornece a receita nível 4 e a projeção UV, com seu shader diffuse+normal portado para CPU. As imagens SVG contêm pixels PNG de uma renderização real 320×320, não imagens conceituais. A malha é produzida pelo pipeline anterior (detalhe 2). O uso de concreto é apenas o perfil procedural de microvariação da casca, com intensidade reduzida; metal e grip usam perfis distintos. Não se declara PBR N5.
 
-**Física:** 197/197 candidatos conectados no grafo de amostragem. 30 conjuntos de esteiras realinhados; 40→0 interferências amostradas envolvendo esteiras em repouso. Ainda há 515 interferências amostradas entre partições articuladas em 48 corpos; não foram removidas à força. O teste usa malhas de amostragem, descarta interseções próximas aos pivôs de montagem e eixos intencionais; não certifica malhas sólidas, colisões em movimento, nem o funcionamento mecânico de esteiras (a representação ainda é sólida). Não se deve promover estes candidatos ao jogo antes de homologação. Catálogo original intacto.
+**Física:** 197/197 candidatos conectados no grafo de amostragem. 30 conjuntos de esteiras realinhados; 40→0 interferências amostradas envolvendo esteiras em repouso. Após separar as trajetórias de pernas e corrigir poses rígidas de braços em 16 corpos, ainda há 111 interferências amostradas entre partições articuladas em 34 corpos; não foram removidas à força. O teste usa malhas de amostragem, descarta interseções próximas aos pivôs de montagem e eixos intencionais; não certifica malhas sólidas, colisões em movimento, nem o funcionamento mecânico de esteiras (a representação ainda é sólida). Não se deve promover estes candidatos ao jogo antes de homologação. Catálogo original intacto.
 
 Abra [galeria](index.html) localmente no navegador depois de baixar o repositório. [Auditoria](auditoria.json) · [Materiais](materiais.json). Cada ID tem um JSON em corpos/ e uma imagem em imagens/.
 
@@ -37,7 +37,7 @@ Abra [galeria](index.html) localmente no navegador depois de baixar o repositór
 | 27 | Quatro pernas (var. 2) | [Ver imagem](imagens/c_quatro_pernas_1.svg) | [JSON](corpos/c_quatro_pernas_1.json) | 0 |
 | 28 | Quatro pernas (var. 3) | [Ver imagem](imagens/c_quatro_pernas_2.svg) | [JSON](corpos/c_quatro_pernas_2.json) | 0 |
 | 29 | Seis pernas | [Ver imagem](imagens/c_seis_pernas_0.svg) | [JSON](corpos/c_seis_pernas_0.json) | 0 |
-| 30 | Oito pernas (aranha) | [Ver imagem](imagens/c_oito_pernas_0.svg) | [JSON](corpos/c_oito_pernas_0.json) | 32 |
+| 30 | Oito pernas (aranha) | [Ver imagem](imagens/c_oito_pernas_0.svg) | [JSON](corpos/c_oito_pernas_0.json) | 0 |
 | 31 | Tripé | [Ver imagem](imagens/c_tripe_0.svg) | [JSON](corpos/c_tripe_0.json) | 0 |
 | 32 | Humanoide inicial | [Ver imagem](imagens/c_humanoide_inicial_0.svg) | [JSON](corpos/c_humanoide_inicial_0.json) | 0 |
 | 33 | Humanoide inicial (var. 2) | [Ver imagem](imagens/c_humanoide_inicial_1.svg) | [JSON](corpos/c_humanoide_inicial_1.json) | 0 |
@@ -92,7 +92,7 @@ Abra [galeria](index.html) localmente no navegador depois de baixar o repositór
 | 82 | Duas rodas + Garra | [Ver imagem](imagens/m_rodas2_garra.svg) | [JSON](corpos/m_rodas2_garra.json) | 2 |
 | 83 | Duas rodas + Braços | [Ver imagem](imagens/m_rodas2_bracos.svg) | [JSON](corpos/m_rodas2_bracos.json) | 2 |
 | 84 | Duas rodas + Duas garras | [Ver imagem](imagens/m_rodas2_garras2.svg) | [JSON](corpos/m_rodas2_garras2.json) | 2 |
-| 85 | Duas rodas + Torso | [Ver imagem](imagens/m_rodas2_torso.svg) | [JSON](corpos/m_rodas2_torso.json) | 14 |
+| 85 | Duas rodas + Torso | [Ver imagem](imagens/m_rodas2_torso.svg) | [JSON](corpos/m_rodas2_torso.json) | 2 |
 | 86 | Duas rodas + Canhões | [Ver imagem](imagens/m_rodas2_canhao.svg) | [JSON](corpos/m_rodas2_canhao.json) | 2 |
 | 87 | Duas rodas + Asas | [Ver imagem](imagens/m_rodas2_asas.svg) | [JSON](corpos/m_rodas2_asas.json) | 2 |
 | 88 | Duas rodas + Olho sensor | [Ver imagem](imagens/m_rodas2_sensor.svg) | [JSON](corpos/m_rodas2_sensor.json) | 2 |
@@ -100,7 +100,7 @@ Abra [galeria](index.html) localmente no navegador depois de baixar o repositór
 | 90 | Quatro rodas + Garra | [Ver imagem](imagens/m_rodas4_garra.svg) | [JSON](corpos/m_rodas4_garra.json) | 0 |
 | 91 | Quatro rodas + Braços | [Ver imagem](imagens/m_rodas4_bracos.svg) | [JSON](corpos/m_rodas4_bracos.json) | 0 |
 | 92 | Quatro rodas + Duas garras | [Ver imagem](imagens/m_rodas4_garras2.svg) | [JSON](corpos/m_rodas4_garras2.json) | 0 |
-| 93 | Quatro rodas + Torso | [Ver imagem](imagens/m_rodas4_torso.svg) | [JSON](corpos/m_rodas4_torso.json) | 10 |
+| 93 | Quatro rodas + Torso | [Ver imagem](imagens/m_rodas4_torso.svg) | [JSON](corpos/m_rodas4_torso.json) | 0 |
 | 94 | Quatro rodas + Multibraços | [Ver imagem](imagens/m_rodas4_multi.svg) | [JSON](corpos/m_rodas4_multi.json) | 0 |
 | 95 | Quatro rodas + Canhões | [Ver imagem](imagens/m_rodas4_canhao.svg) | [JSON](corpos/m_rodas4_canhao.json) | 0 |
 | 96 | Quatro rodas + Guindaste | [Ver imagem](imagens/m_rodas4_guindaste.svg) | [JSON](corpos/m_rodas4_guindaste.json) | 0 |
@@ -110,7 +110,7 @@ Abra [galeria](index.html) localmente no navegador depois de baixar o repositór
 | 100 | Seis rodas + Garra | [Ver imagem](imagens/m_rodas6_garra.svg) | [JSON](corpos/m_rodas6_garra.json) | 1 |
 | 101 | Seis rodas + Braços | [Ver imagem](imagens/m_rodas6_bracos.svg) | [JSON](corpos/m_rodas6_bracos.json) | 0 |
 | 102 | Seis rodas + Duas garras | [Ver imagem](imagens/m_rodas6_garras2.svg) | [JSON](corpos/m_rodas6_garras2.json) | 0 |
-| 103 | Seis rodas + Torso | [Ver imagem](imagens/m_rodas6_torso.svg) | [JSON](corpos/m_rodas6_torso.json) | 8 |
+| 103 | Seis rodas + Torso | [Ver imagem](imagens/m_rodas6_torso.svg) | [JSON](corpos/m_rodas6_torso.json) | 0 |
 | 104 | Seis rodas + Multibraços | [Ver imagem](imagens/m_rodas6_multi.svg) | [JSON](corpos/m_rodas6_multi.json) | 0 |
 | 105 | Seis rodas + Canhões | [Ver imagem](imagens/m_rodas6_canhao.svg) | [JSON](corpos/m_rodas6_canhao.json) | 0 |
 | 106 | Seis rodas + Guindaste | [Ver imagem](imagens/m_rodas6_guindaste.svg) | [JSON](corpos/m_rodas6_guindaste.json) | 0 |
@@ -156,16 +156,16 @@ Abra [galeria](index.html) localmente no navegador depois de baixar o repositór
 | 146 | Seis pernas + Guindaste | [Ver imagem](imagens/m_pernas6_guindaste.svg) | [JSON](corpos/m_pernas6_guindaste.json) | 0 |
 | 147 | Seis pernas + Asas | [Ver imagem](imagens/m_pernas6_asas.svg) | [JSON](corpos/m_pernas6_asas.json) | 0 |
 | 148 | Seis pernas + Olho sensor | [Ver imagem](imagens/m_pernas6_sensor.svg) | [JSON](corpos/m_pernas6_sensor.json) | 0 |
-| 149 | Oito pernas + Cabeça | [Ver imagem](imagens/m_pernas8_cabeca.svg) | [JSON](corpos/m_pernas8_cabeca.json) | 32 |
-| 150 | Oito pernas + Garra | [Ver imagem](imagens/m_pernas8_garra.svg) | [JSON](corpos/m_pernas8_garra.json) | 32 |
-| 151 | Oito pernas + Braços | [Ver imagem](imagens/m_pernas8_bracos.svg) | [JSON](corpos/m_pernas8_bracos.json) | 32 |
-| 152 | Oito pernas + Duas garras | [Ver imagem](imagens/m_pernas8_garras2.svg) | [JSON](corpos/m_pernas8_garras2.json) | 32 |
-| 153 | Oito pernas + Torso | [Ver imagem](imagens/m_pernas8_torso.svg) | [JSON](corpos/m_pernas8_torso.json) | 38 |
-| 154 | Oito pernas + Multibraços | [Ver imagem](imagens/m_pernas8_multi.svg) | [JSON](corpos/m_pernas8_multi.json) | 32 |
-| 155 | Oito pernas + Canhões | [Ver imagem](imagens/m_pernas8_canhao.svg) | [JSON](corpos/m_pernas8_canhao.json) | 32 |
-| 156 | Oito pernas + Guindaste | [Ver imagem](imagens/m_pernas8_guindaste.svg) | [JSON](corpos/m_pernas8_guindaste.json) | 32 |
-| 157 | Oito pernas + Asas | [Ver imagem](imagens/m_pernas8_asas.svg) | [JSON](corpos/m_pernas8_asas.json) | 32 |
-| 158 | Oito pernas + Olho sensor | [Ver imagem](imagens/m_pernas8_sensor.svg) | [JSON](corpos/m_pernas8_sensor.json) | 32 |
+| 149 | Oito pernas + Cabeça | [Ver imagem](imagens/m_pernas8_cabeca.svg) | [JSON](corpos/m_pernas8_cabeca.json) | 0 |
+| 150 | Oito pernas + Garra | [Ver imagem](imagens/m_pernas8_garra.svg) | [JSON](corpos/m_pernas8_garra.json) | 0 |
+| 151 | Oito pernas + Braços | [Ver imagem](imagens/m_pernas8_bracos.svg) | [JSON](corpos/m_pernas8_bracos.json) | 2 |
+| 152 | Oito pernas + Duas garras | [Ver imagem](imagens/m_pernas8_garras2.svg) | [JSON](corpos/m_pernas8_garras2.json) | 0 |
+| 153 | Oito pernas + Torso | [Ver imagem](imagens/m_pernas8_torso.svg) | [JSON](corpos/m_pernas8_torso.json) | 0 |
+| 154 | Oito pernas + Multibraços | [Ver imagem](imagens/m_pernas8_multi.svg) | [JSON](corpos/m_pernas8_multi.json) | 0 |
+| 155 | Oito pernas + Canhões | [Ver imagem](imagens/m_pernas8_canhao.svg) | [JSON](corpos/m_pernas8_canhao.json) | 0 |
+| 156 | Oito pernas + Guindaste | [Ver imagem](imagens/m_pernas8_guindaste.svg) | [JSON](corpos/m_pernas8_guindaste.json) | 0 |
+| 157 | Oito pernas + Asas | [Ver imagem](imagens/m_pernas8_asas.svg) | [JSON](corpos/m_pernas8_asas.json) | 0 |
+| 158 | Oito pernas + Olho sensor | [Ver imagem](imagens/m_pernas8_sensor.svg) | [JSON](corpos/m_pernas8_sensor.json) | 0 |
 | 159 | Bola rolante + Cabeça | [Ver imagem](imagens/m_bola_cabeca.svg) | [JSON](corpos/m_bola_cabeca.json) | 0 |
 | 160 | Bola rolante + Garra | [Ver imagem](imagens/m_bola_garra.svg) | [JSON](corpos/m_bola_garra.json) | 0 |
 | 161 | Bola rolante + Braços | [Ver imagem](imagens/m_bola_bracos.svg) | [JSON](corpos/m_bola_bracos.json) | 0 |
@@ -175,9 +175,9 @@ Abra [galeria](index.html) localmente no navegador depois de baixar o repositór
 | 165 | Bola rolante + Olho sensor | [Ver imagem](imagens/m_bola_sensor.svg) | [JSON](corpos/m_bola_sensor.json) | 0 |
 | 166 | Disco flutuante + Cabeça | [Ver imagem](imagens/m_disco_cabeca.svg) | [JSON](corpos/m_disco_cabeca.json) | 0 |
 | 167 | Disco flutuante + Garra | [Ver imagem](imagens/m_disco_garra.svg) | [JSON](corpos/m_disco_garra.json) | 1 |
-| 168 | Disco flutuante + Braços | [Ver imagem](imagens/m_disco_bracos.svg) | [JSON](corpos/m_disco_bracos.json) | 6 |
+| 168 | Disco flutuante + Braços | [Ver imagem](imagens/m_disco_bracos.svg) | [JSON](corpos/m_disco_bracos.json) | 0 |
 | 169 | Disco flutuante + Duas garras | [Ver imagem](imagens/m_disco_garras2.svg) | [JSON](corpos/m_disco_garras2.json) | 0 |
-| 170 | Disco flutuante + Torso | [Ver imagem](imagens/m_disco_torso.svg) | [JSON](corpos/m_disco_torso.json) | 12 |
+| 170 | Disco flutuante + Torso | [Ver imagem](imagens/m_disco_torso.svg) | [JSON](corpos/m_disco_torso.json) | 0 |
 | 171 | Disco flutuante + Multibraços | [Ver imagem](imagens/m_disco_multi.svg) | [JSON](corpos/m_disco_multi.json) | 0 |
 | 172 | Disco flutuante + Canhões | [Ver imagem](imagens/m_disco_canhao.svg) | [JSON](corpos/m_disco_canhao.json) | 0 |
 | 173 | Disco flutuante + Asas | [Ver imagem](imagens/m_disco_asas.svg) | [JSON](corpos/m_disco_asas.json) | 0 |

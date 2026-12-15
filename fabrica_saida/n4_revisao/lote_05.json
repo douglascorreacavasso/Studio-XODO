@@ -34,10 +34,10 @@
   {
     "id": "m_rodas2_torso",
     "name": "Duas rodas + Torso",
-    "pixels": 31105,
-    "bytes": 94490,
+    "pixels": 31592,
+    "bytes": 96414,
     "parts": 33,
-    "remaining": 14
+    "remaining": 2
   },
   {
     "id": "m_rodas2_canhao",
@@ -98,10 +98,10 @@
   {
     "id": "m_rodas4_torso",
     "name": "Quatro rodas + Torso",
-    "pixels": 31239,
-    "bytes": 96676,
+    "pixels": 31512,
+    "bytes": 97252,
     "parts": 41,
-    "remaining": 10
+    "remaining": 0
   },
   {
     "id": "m_rodas4_multi",

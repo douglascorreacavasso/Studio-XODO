@@ -5,9 +5,10 @@
   "trackBefore": 40,
   "trackAfter": 0,
   "jointBefore": 515,
-  "jointAfter": 515,
+  "jointAfter": 111,
   "connected": 197,
-  "withRemainingArticulation": 48
+  "withRemainingArticulation": 34,
+  "limbModelsCorrected": 16
  },
  "report": [
   {
@@ -1153,206 +1154,19 @@
     "articulation": 32
    },
    "after": {
-    "hits": [
-     {
-      "i": 5,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 5,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.02042
-     },
-     {
-      "i": 5,
-      "j": 13,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 6,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.02042
-     },
-     {
-      "i": 6,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 6,
-      "j": 13,
-      "kind": "articulation",
-      "depth": 0.01841
-     },
-     {
-      "i": 7,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 7,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01841
-     },
-     {
-      "i": 8,
-      "j": 14,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 8,
-      "j": 15,
-      "kind": "articulation",
-      "depth": 0.02042
-     },
-     {
-      "i": 8,
-      "j": 16,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 9,
-      "j": 14,
-      "kind": "articulation",
-      "depth": 0.02042
-     },
-     {
-      "i": 9,
-      "j": 15,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 9,
-      "j": 16,
-      "kind": "articulation",
-      "depth": 0.01841
-     },
-     {
-      "i": 10,
-      "j": 14,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 10,
-      "j": 15,
-      "kind": "articulation",
-      "depth": 0.01841
-     },
-     {
-      "i": 17,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 17,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.02042
-     },
-     {
-      "i": 17,
-      "j": 25,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 18,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.02042
-     },
-     {
-      "i": 18,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 18,
-      "j": 25,
-      "kind": "articulation",
-      "depth": 0.01841
-     },
-     {
-      "i": 19,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 19,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01841
-     },
-     {
-      "i": 20,
-      "j": 26,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 20,
-      "j": 27,
-      "kind": "articulation",
-      "depth": 0.02042
-     },
-     {
-      "i": 20,
-      "j": 28,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 21,
-      "j": 26,
-      "kind": "articulation",
-      "depth": 0.02042
-     },
-     {
-      "i": 21,
-      "j": 27,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 21,
-      "j": 28,
-      "kind": "articulation",
-      "depth": 0.01841
-     },
-     {
-      "i": 22,
-      "j": 26,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 22,
-      "j": 27,
-      "kind": "articulation",
-      "depth": 0.01841
-     }
-    ],
-    "maxDepth": 0.02042,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 32
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "separate-leg-lanes",
+     "factor": 0.22
+    }
+   ]
   },
   {
    "id": "c_tripe_0",
@@ -3127,95 +2941,29 @@
     "hits": [
      {
       "i": 0,
-      "j": 16,
-      "kind": "articulation",
-      "depth": 0.03069
-     },
-     {
-      "i": 0,
-      "j": 17,
-      "kind": "articulation",
-      "depth": 0.0438
-     },
-     {
-      "i": 0,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.012
-     },
-     {
-      "i": 0,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.04199
-     },
-     {
-      "i": 0,
       "j": 29,
       "kind": "articulation",
       "depth": 0.0033
-     },
-     {
-      "i": 1,
-      "j": 17,
-      "kind": "articulation",
-      "depth": 0.00729
-     },
-     {
-      "i": 3,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.03069
-     },
-     {
-      "i": 3,
-      "j": 25,
-      "kind": "articulation",
-      "depth": 0.0438
-     },
-     {
-      "i": 3,
-      "j": 26,
-      "kind": "articulation",
-      "depth": 0.04199
-     },
-     {
-      "i": 3,
-      "j": 27,
-      "kind": "articulation",
-      "depth": 0.012
      },
      {
       "i": 3,
       "j": 30,
       "kind": "articulation",
       "depth": 0.0033
-     },
-     {
-      "i": 4,
-      "j": 25,
-      "kind": "articulation",
-      "depth": 0.00729
-     },
-     {
-      "i": 13,
-      "j": 31,
-      "kind": "articulation",
-      "depth": 0.01572
-     },
-     {
-      "i": 21,
-      "j": 32,
-      "kind": "articulation",
-      "depth": 0.01572
      }
     ],
-    "maxDepth": 0.0438,
+    "maxDepth": 0.0033,
     "track": 0,
-    "articulation": 14
+    "articulation": 2
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "rigid-arm-rest-rotation",
+     "degrees": 10
+    }
+   ]
   },
   {
    "id": "m_rodas2_canhao",
@@ -3484,74 +3232,19 @@
     "articulation": 10
    },
    "after": {
-    "hits": [
-     {
-      "i": 4,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01855
-     },
-     {
-      "i": 4,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01334
-     },
-     {
-      "i": 4,
-      "j": 25,
-      "kind": "articulation",
-      "depth": 0.01862
-     },
-     {
-      "i": 4,
-      "j": 26,
-      "kind": "articulation",
-      "depth": 0.01334
-     },
-     {
-      "i": 10,
-      "j": 31,
-      "kind": "articulation",
-      "depth": 0.01855
-     },
-     {
-      "i": 10,
-      "j": 32,
-      "kind": "articulation",
-      "depth": 0.01334
-     },
-     {
-      "i": 10,
-      "j": 33,
-      "kind": "articulation",
-      "depth": 0.01862
-     },
-     {
-      "i": 10,
-      "j": 34,
-      "kind": "articulation",
-      "depth": 0.01334
-     },
-     {
-      "i": 19,
-      "j": 39,
-      "kind": "articulation",
-      "depth": 0.01572
-     },
-     {
-      "i": 27,
-      "j": 40,
-      "kind": "articulation",
-      "depth": 0.01572
-     }
-    ],
-    "maxDepth": 0.01862,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 10
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "rigid-arm-rest-rotation",
+     "degrees": 10
+    }
+   ]
   },
   {
    "id": "m_rodas4_multi",
@@ -3778,62 +3471,19 @@
     "articulation": 8
    },
    "after": {
-    "hits": [
-     {
-      "i": 4,
-      "j": 29,
-      "kind": "articulation",
-      "depth": 0.02042
-     },
-     {
-      "i": 4,
-      "j": 30,
-      "kind": "articulation",
-      "depth": 0.01699
-     },
-     {
-      "i": 4,
-      "j": 31,
-      "kind": "articulation",
-      "depth": 0.00757
-     },
-     {
-      "i": 13,
-      "j": 37,
-      "kind": "articulation",
-      "depth": 0.02042
-     },
-     {
-      "i": 13,
-      "j": 39,
-      "kind": "articulation",
-      "depth": 0.00757
-     },
-     {
-      "i": 13,
-      "j": 40,
-      "kind": "articulation",
-      "depth": 0.01699
-     },
-     {
-      "i": 25,
-      "j": 47,
-      "kind": "articulation",
-      "depth": 0.01572
-     },
-     {
-      "i": 33,
-      "j": 48,
-      "kind": "articulation",
-      "depth": 0.01572
-     }
-    ],
-    "maxDepth": 0.02042,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 8
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "rigid-arm-rest-rotation",
+     "degrees": 15
+    }
+   ]
   },
   {
    "id": "m_rodas6_multi",
@@ -5091,206 +4741,19 @@
     "articulation": 32
    },
    "after": {
-    "hits": [
-     {
-      "i": 1,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 1,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 1,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 2,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 2,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 2,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 3,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 3,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 4,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 4,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 4,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 5,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 5,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 5,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 6,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 6,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 13,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 13,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 13,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 14,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 14,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 14,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 15,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 15,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 16,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 16,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 16,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 17,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 17,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 17,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 18,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 18,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01872
-     }
-    ],
-    "maxDepth": 0.02028,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 32
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "separate-leg-lanes",
+     "factor": 0.22
+    }
+   ]
   },
   {
    "id": "m_pernas8_garra",
@@ -5494,206 +4957,19 @@
     "articulation": 32
    },
    "after": {
-    "hits": [
-     {
-      "i": 1,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 1,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 1,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 2,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 2,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 2,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 3,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 3,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 4,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 4,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 4,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 5,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 5,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 5,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 6,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 6,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 13,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 13,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 13,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 14,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 14,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 14,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 15,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 15,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 16,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 16,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 16,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 17,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 17,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 17,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 18,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 18,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01872
-     }
-    ],
-    "maxDepth": 0.02028,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 32
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "separate-leg-lanes",
+     "factor": 0.22
+    }
+   ]
   },
   {
    "id": "m_pernas8_bracos",
@@ -5899,204 +5175,30 @@
    "after": {
     "hits": [
      {
-      "i": 1,
-      "j": 7,
+      "i": 7,
+      "j": 33,
       "kind": "articulation",
-      "depth": 0.00479
+      "depth": 0.01319
      },
      {
-      "i": 1,
-      "j": 8,
+      "i": 10,
+      "j": 41,
       "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 1,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 2,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 2,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 2,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 3,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 3,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 4,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 4,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 4,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 5,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 5,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 5,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 6,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 6,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 13,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 13,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 13,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 14,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 14,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 14,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 15,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 15,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 16,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 16,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 16,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 17,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 17,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 17,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 18,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 18,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01872
+      "depth": 0.01319
      }
     ],
-    "maxDepth": 0.02028,
+    "maxDepth": 0.01319,
     "track": 0,
-    "articulation": 32
+    "articulation": 2
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "separate-leg-lanes",
+     "factor": 0.22
+    }
+   ]
   },
   {
    "id": "m_pernas8_garras2",
@@ -6300,206 +5402,19 @@
     "articulation": 32
    },
    "after": {
-    "hits": [
-     {
-      "i": 1,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 1,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 1,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 2,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 2,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 2,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 3,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 3,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 4,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 4,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 4,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 5,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 5,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 5,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 6,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 6,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 13,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 13,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 13,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 14,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 14,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 14,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 15,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 15,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 16,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 16,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 16,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 17,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 17,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 17,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 18,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 18,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01872
-     }
-    ],
-    "maxDepth": 0.02028,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 32
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "separate-leg-lanes",
+     "factor": 0.22
+    }
+   ]
   },
   {
    "id": "m_pernas8_torso",
@@ -6739,242 +5654,23 @@
     "articulation": 38
    },
    "after": {
-    "hits": [
-     {
-      "i": 1,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 1,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 1,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 2,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 2,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 2,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 3,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 3,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 4,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 4,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 4,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 5,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 5,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 5,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 6,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 6,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 7,
-      "j": 34,
-      "kind": "articulation",
-      "depth": 0.02009
-     },
-     {
-      "i": 7,
-      "j": 35,
-      "kind": "articulation",
-      "depth": 0.02444
-     },
-     {
-      "i": 10,
-      "j": 42,
-      "kind": "articulation",
-      "depth": 0.02009
-     },
-     {
-      "i": 10,
-      "j": 43,
-      "kind": "articulation",
-      "depth": 0.02444
-     },
-     {
-      "i": 13,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 13,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 13,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 14,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 14,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 14,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 15,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 15,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 16,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 16,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 16,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 17,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 17,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 17,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 18,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 18,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 31,
-      "j": 51,
-      "kind": "articulation",
-      "depth": 0.01572
-     },
-     {
-      "i": 39,
-      "j": 52,
-      "kind": "articulation",
-      "depth": 0.01572
-     }
-    ],
-    "maxDepth": 0.02444,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 38
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "separate-leg-lanes",
+     "factor": 0.22
+    },
+    {
+     "type": "rigid-arm-rest-rotation",
+     "degrees": 30
+    }
+   ]
   },
   {
    "id": "m_pernas8_multi",
@@ -7178,206 +5874,19 @@
     "articulation": 32
    },
    "after": {
-    "hits": [
-     {
-      "i": 1,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 1,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 1,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 2,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 2,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 2,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 3,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 3,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 4,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 4,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 4,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 5,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 5,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 5,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 6,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 6,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 13,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 13,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 13,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 14,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 14,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 14,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 15,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 15,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 16,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 16,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 16,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 17,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 17,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 17,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 18,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 18,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01872
-     }
-    ],
-    "maxDepth": 0.02028,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 32
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "separate-leg-lanes",
+     "factor": 0.22
+    }
+   ]
   },
   {
    "id": "m_pernas8_canhao",
@@ -7581,206 +6090,19 @@
     "articulation": 32
    },
    "after": {
-    "hits": [
-     {
-      "i": 1,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 1,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 1,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 2,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 2,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 2,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 3,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 3,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 4,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 4,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 4,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 5,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 5,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 5,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 6,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 6,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 13,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 13,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 13,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 14,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 14,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 14,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 15,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 15,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 16,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 16,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 16,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 17,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 17,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 17,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 18,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 18,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01872
-     }
-    ],
-    "maxDepth": 0.02028,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 32
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "separate-leg-lanes",
+     "factor": 0.22
+    }
+   ]
   },
   {
    "id": "m_pernas8_guindaste",
@@ -7984,206 +6306,19 @@
     "articulation": 32
    },
    "after": {
-    "hits": [
-     {
-      "i": 1,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 1,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 1,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 2,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 2,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 2,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 3,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 3,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 4,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 4,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 4,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 5,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 5,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 5,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 6,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 6,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 13,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 13,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 13,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 14,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 14,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 14,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 15,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 15,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 16,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 16,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 16,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 17,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 17,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 17,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 18,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 18,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01872
-     }
-    ],
-    "maxDepth": 0.02028,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 32
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "separate-leg-lanes",
+     "factor": 0.22
+    }
+   ]
   },
   {
    "id": "m_pernas8_asas",
@@ -8387,206 +6522,19 @@
     "articulation": 32
    },
    "after": {
-    "hits": [
-     {
-      "i": 1,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 1,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 1,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 2,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 2,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 2,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 3,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 3,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 4,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 4,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 4,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 5,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 5,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 5,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 6,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 6,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 13,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 13,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 13,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 14,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 14,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 14,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 15,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 15,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 16,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 16,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 16,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 17,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 17,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 17,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 18,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 18,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01872
-     }
-    ],
-    "maxDepth": 0.02028,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 32
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "separate-leg-lanes",
+     "factor": 0.22
+    }
+   ]
   },
   {
    "id": "m_pernas8_sensor",
@@ -8790,206 +6738,19 @@
     "articulation": 32
    },
    "after": {
-    "hits": [
-     {
-      "i": 1,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 1,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 1,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 2,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 2,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 2,
-      "j": 9,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 3,
-      "j": 7,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 3,
-      "j": 8,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 4,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 4,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 4,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 5,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 5,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 5,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 6,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 6,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 13,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 13,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 13,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 14,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 14,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 14,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 15,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 15,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 16,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.00479
-     },
-     {
-      "i": 16,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 16,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 17,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.02028
-     },
-     {
-      "i": 17,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01394
-     },
-     {
-      "i": 17,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01872
-     },
-     {
-      "i": 18,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.01459
-     },
-     {
-      "i": 18,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.01872
-     }
-    ],
-    "maxDepth": 0.02028,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 32
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "separate-leg-lanes",
+     "factor": 0.22
+    }
+   ]
   },
   {
    "id": "m_bola_cabeca",
@@ -9204,50 +6965,19 @@
     "articulation": 6
    },
    "after": {
-    "hits": [
-     {
-      "i": 0,
-      "j": 10,
-      "kind": "articulation",
-      "depth": 0.00594
-     },
-     {
-      "i": 0,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.00595
-     },
-     {
-      "i": 0,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.00594
-     },
-     {
-      "i": 0,
-      "j": 16,
-      "kind": "articulation",
-      "depth": 0.00594
-     },
-     {
-      "i": 0,
-      "j": 17,
-      "kind": "articulation",
-      "depth": 0.00595
-     },
-     {
-      "i": 0,
-      "j": 18,
-      "kind": "articulation",
-      "depth": 0.00594
-     }
-    ],
-    "maxDepth": 0.00595,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 6
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "rigid-arm-rest-rotation",
+     "degrees": 5
+    }
+   ]
   },
   {
    "id": "m_disco_garras2",
@@ -9348,86 +7078,19 @@
     "articulation": 12
    },
    "after": {
-    "hits": [
-     {
-      "i": 0,
-      "j": 11,
-      "kind": "articulation",
-      "depth": 0.06967
-     },
-     {
-      "i": 0,
-      "j": 12,
-      "kind": "articulation",
-      "depth": 0.06
-     },
-     {
-      "i": 0,
-      "j": 13,
-      "kind": "articulation",
-      "depth": 0.04994
-     },
-     {
-      "i": 0,
-      "j": 14,
-      "kind": "articulation",
-      "depth": 0.04994
-     },
-     {
-      "i": 0,
-      "j": 15,
-      "kind": "articulation",
-      "depth": 0.04994
-     },
-     {
-      "i": 0,
-      "j": 19,
-      "kind": "articulation",
-      "depth": 0.06967
-     },
-     {
-      "i": 0,
-      "j": 20,
-      "kind": "articulation",
-      "depth": 0.06
-     },
-     {
-      "i": 0,
-      "j": 21,
-      "kind": "articulation",
-      "depth": 0.04994
-     },
-     {
-      "i": 0,
-      "j": 22,
-      "kind": "articulation",
-      "depth": 0.04994
-     },
-     {
-      "i": 0,
-      "j": 23,
-      "kind": "articulation",
-      "depth": 0.04994
-     },
-     {
-      "i": 8,
-      "j": 24,
-      "kind": "articulation",
-      "depth": 0.01572
-     },
-     {
-      "i": 16,
-      "j": 25,
-      "kind": "articulation",
-      "depth": 0.01572
-     }
-    ],
-    "maxDepth": 0.06967,
+    "hits": [],
+    "maxDepth": 0,
     "track": 0,
-    "articulation": 12
+    "articulation": 0
    },
    "shifted": 0,
-   "connected": true
+   "connected": true,
+   "actions": [
+    {
+     "type": "rigid-arm-rest-rotation",
+     "degrees": 25
+    }
+   ]
   },
   {
    "id": "m_disco_multi",
