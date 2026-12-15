@@ -1,0 +1,162 @@
+[
+  {
+    "id": "m_rodas2_cabeca",
+    "name": "Duas rodas + Cabeça",
+    "pixels": 27128,
+    "bytes": 82156,
+    "parts": 14,
+    "remaining": 2
+  },
+  {
+    "id": "m_rodas2_garra",
+    "name": "Duas rodas + Garra",
+    "pixels": 23104,
+    "bytes": 82014,
+    "parts": 23,
+    "remaining": 2
+  },
+  {
+    "id": "m_rodas2_bracos",
+    "name": "Duas rodas + Braços",
+    "pixels": 32682,
+    "bytes": 97488,
+    "parts": 29,
+    "remaining": 2
+  },
+  {
+    "id": "m_rodas2_garras2",
+    "name": "Duas rodas + Duas garras",
+    "pixels": 26930,
+    "bytes": 89366,
+    "parts": 35,
+    "remaining": 2
+  },
+  {
+    "id": "m_rodas2_torso",
+    "name": "Duas rodas + Torso",
+    "pixels": 31105,
+    "bytes": 94490,
+    "parts": 33,
+    "remaining": 14
+  },
+  {
+    "id": "m_rodas2_canhao",
+    "name": "Duas rodas + Canhões",
+    "pixels": 25574,
+    "bytes": 84649,
+    "parts": 22,
+    "remaining": 2
+  },
+  {
+    "id": "m_rodas2_asas",
+    "name": "Duas rodas + Asas",
+    "pixels": 18863,
+    "bytes": 68972,
+    "parts": 21,
+    "remaining": 2
+  },
+  {
+    "id": "m_rodas2_sensor",
+    "name": "Duas rodas + Olho sensor",
+    "pixels": 36419,
+    "bytes": 110329,
+    "parts": 14,
+    "remaining": 2
+  },
+  {
+    "id": "m_rodas4_cabeca",
+    "name": "Quatro rodas + Cabeça",
+    "pixels": 28648,
+    "bytes": 82402,
+    "parts": 22,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas4_garra",
+    "name": "Quatro rodas + Garra",
+    "pixels": 23863,
+    "bytes": 83468,
+    "parts": 31,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas4_bracos",
+    "name": "Quatro rodas + Braços",
+    "pixels": 33003,
+    "bytes": 98282,
+    "parts": 37,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas4_garras2",
+    "name": "Quatro rodas + Duas garras",
+    "pixels": 25284,
+    "bytes": 86980,
+    "parts": 43,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas4_torso",
+    "name": "Quatro rodas + Torso",
+    "pixels": 31239,
+    "bytes": 96676,
+    "parts": 41,
+    "remaining": 10
+  },
+  {
+    "id": "m_rodas4_multi",
+    "name": "Quatro rodas + Multibraços",
+    "pixels": 22407,
+    "bytes": 88990,
+    "parts": 43,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas4_canhao",
+    "name": "Quatro rodas + Canhões",
+    "pixels": 26449,
+    "bytes": 85323,
+    "parts": 30,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas4_guindaste",
+    "name": "Quatro rodas + Guindaste",
+    "pixels": 25544,
+    "bytes": 92600,
+    "parts": 30,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas4_asas",
+    "name": "Quatro rodas + Asas",
+    "pixels": 20952,
+    "bytes": 72538,
+    "parts": 29,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas4_sensor",
+    "name": "Quatro rodas + Olho sensor",
+    "pixels": 22651,
+    "bytes": 83615,
+    "parts": 22,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas6_cabeca",
+    "name": "Seis rodas + Cabeça",
+    "pixels": 24674,
+    "bytes": 81740,
+    "parts": 30,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas6_garra",
+    "name": "Seis rodas + Garra",
+    "pixels": 24225,
+    "bytes": 88346,
+    "parts": 39,
+    "remaining": 1
+  }
+]
