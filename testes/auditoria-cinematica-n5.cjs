@@ -1,7 +1,7 @@
 'use strict';
-function audit(data,M,R,A){
+function audit(data,M,R,A,options={}){
  const sub=(a,b)=>a.map((v,i)=>v-b[i]),dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),norm=a=>Math.hypot(...a),add=(a,b)=>a.map((v,i)=>v+b[i]);
- const eps=.003,profile={diameter:.65,height:1.2},states=[{distance:0,gain:0,heading:0,time:0},...Array.from({length:12},(_,i)=>({distance:(i+1)*profile.diameter*.85/12,gain:1,heading:0,time:(i+1)*.073,rotorPhase:(i+1)*Math.PI/6}))];
+ const eps=.003,profile=options.profile||{diameter:.65,height:1.2},states=options.states||[{distance:0,gain:0,heading:0,time:0},...Array.from({length:12},(_,i)=>({distance:(i+1)*profile.diameter*.85/12,gain:1,heading:0,time:(i+1)*.073,rotorPhase:(i+1)*Math.PI/6}))];
  const frame=p=>[p,add(p,[1,0,0]),add(p,[0,1,0]),add(p,[0,0,1])];
  function radius(p){if(p.k==='cap')return Math.max(norm(sub(p.a,p.p)),norm(sub(p.b,p.p)))+p.s[0];if(p.k==='tor')return p.s[0]+p.s[1];if(p.k==='sph')return Math.max(...p.s);return Math.hypot(...p.s,p.k==='tela'?.012:0)}
  function transform(v,p,n){const o=v[n],axes=[1,2,3].map(i=>sub(v[n+i],o)),scale=norm(axes[0]);if(!(scale>0)||axes.some(a=>Math.abs(norm(a)-scale)>1e-8)||Math.abs(dot(axes[0],axes[1]))>1e-8||Math.abs(dot(axes[0],axes[2]))>1e-8||Math.abs(dot(axes[1],axes[2]))>1e-8)throw Error('Transformação não rígida');return {o,scale,inv:q=>add(p,axes.map(a=>dot(sub(q,o),a)/(scale*scale)))}}
@@ -33,6 +33,9 @@ function audit(data,M,R,A){
  }
  return {method:'N5 sampled bidirectional primitive SDF, interior witnesses; relative-motion pairs only; no connector exemptions; not continuous or full physical certification',states,profile,total,bodies};
 }
+if(require.main===module){
 const data=require('../fabrica_saida/corpos.json');
 const result=audit(data,require('../js/xodo-body-n4.js'),require('../js/xodo-body-rig.js'),require('../js/xodo-body-assembly.js'));
 console.log(JSON.stringify(result,null,2));
+}
+module.exports=audit;
