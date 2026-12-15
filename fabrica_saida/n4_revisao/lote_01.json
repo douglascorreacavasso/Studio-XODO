@@ -1,0 +1,162 @@
+[
+  {
+    "id": "c_ovo_0",
+    "name": "Ovo sensorial",
+    "pixels": 36771,
+    "bytes": 69926,
+    "parts": 7,
+    "remaining": 0
+  },
+  {
+    "id": "c_ovo_1",
+    "name": "Ovo sensorial (var. 2)",
+    "pixels": 26166,
+    "bytes": 69951,
+    "parts": 9,
+    "remaining": 0
+  },
+  {
+    "id": "c_ovo_2",
+    "name": "Ovo sensorial (var. 3)",
+    "pixels": 31971,
+    "bytes": 75203,
+    "parts": 9,
+    "remaining": 0
+  },
+  {
+    "id": "c_ovo_3",
+    "name": "Ovo sensorial (var. 4)",
+    "pixels": 26271,
+    "bytes": 71199,
+    "parts": 11,
+    "remaining": 0
+  },
+  {
+    "id": "c_oscilante_0",
+    "name": "Corpo oscilante",
+    "pixels": 35581,
+    "bytes": 68266,
+    "parts": 7,
+    "remaining": 0
+  },
+  {
+    "id": "c_oscilante_1",
+    "name": "Corpo oscilante (var. 2)",
+    "pixels": 35581,
+    "bytes": 70583,
+    "parts": 11,
+    "remaining": 0
+  },
+  {
+    "id": "c_duas_rodas_0",
+    "name": "Duas rodas",
+    "pixels": 27266,
+    "bytes": 83850,
+    "parts": 16,
+    "remaining": 0
+  },
+  {
+    "id": "c_duas_rodas_1",
+    "name": "Duas rodas (var. 2)",
+    "pixels": 27365,
+    "bytes": 87527,
+    "parts": 20,
+    "remaining": 8
+  },
+  {
+    "id": "c_duas_rodas_2",
+    "name": "Duas rodas (var. 3)",
+    "pixels": 27882,
+    "bytes": 89435,
+    "parts": 16,
+    "remaining": 0
+  },
+  {
+    "id": "c_duas_rodas_3",
+    "name": "Duas rodas (var. 4)",
+    "pixels": 37017,
+    "bytes": 101007,
+    "parts": 14,
+    "remaining": 0
+  },
+  {
+    "id": "c_quatro_rodas_0",
+    "name": "Quatro rodas",
+    "pixels": 27662,
+    "bytes": 84674,
+    "parts": 24,
+    "remaining": 0
+  },
+  {
+    "id": "c_quatro_rodas_1",
+    "name": "Quatro rodas (var. 2)",
+    "pixels": 22799,
+    "bytes": 79615,
+    "parts": 29,
+    "remaining": 0
+  },
+  {
+    "id": "c_quatro_rodas_2",
+    "name": "Quatro rodas (var. 3)",
+    "pixels": 27374,
+    "bytes": 83747,
+    "parts": 22,
+    "remaining": 0
+  },
+  {
+    "id": "c_seis_rodas_0",
+    "name": "Seis rodas (rover)",
+    "pixels": 24289,
+    "bytes": 84586,
+    "parts": 37,
+    "remaining": 2
+  },
+  {
+    "id": "c_seis_rodas_1",
+    "name": "Seis rodas (rover) (var. 2)",
+    "pixels": 20708,
+    "bytes": 78263,
+    "parts": 42,
+    "remaining": 2
+  },
+  {
+    "id": "c_esteiras_0",
+    "name": "Esteiras",
+    "pixels": 22359,
+    "bytes": 74706,
+    "parts": 20,
+    "remaining": 0
+  },
+  {
+    "id": "c_esteiras_1",
+    "name": "Esteiras (var. 2)",
+    "pixels": 22391,
+    "bytes": 72555,
+    "parts": 22,
+    "remaining": 0
+  },
+  {
+    "id": "c_esteira_garra_0",
+    "name": "Esteira com garra",
+    "pixels": 18775,
+    "bytes": 74640,
+    "parts": 27,
+    "remaining": 7
+  },
+  {
+    "id": "c_bracos_rodas_0",
+    "name": "Braços e rodas",
+    "pixels": 27965,
+    "bytes": 87420,
+    "parts": 34,
+    "remaining": 6
+  },
+  {
+    "id": "c_bracos_rodas_1",
+    "name": "Braços e rodas (var. 2)",
+    "pixels": 28040,
+    "bytes": 90469,
+    "parts": 34,
+    "remaining": 6
+  }
+]

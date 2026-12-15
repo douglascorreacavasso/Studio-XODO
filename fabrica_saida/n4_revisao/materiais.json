@@ -1,0 +1,174 @@
+{
+  "quality": {
+    "level": 4,
+    "name": "Diffuse + normal",
+    "quality": "medium",
+    "texture": 1024,
+    "example": "Relevo aparente, sem deslocar vértices.",
+    "tools": "Normal map, edição de vértices e subdivisão",
+    "offline": false
+  },
+  "profiles": {
+    "shell": {
+      "recipe": {
+        "strokes": [],
+        "kind": "concrete",
+        "level": 4,
+        "seed": 530,
+        "cols": 6,
+        "rows": 8,
+        "joint": 0.045,
+        "irregular": 0.25,
+        "wear": 0,
+        "moss": 0,
+        "wet": 0,
+        "rough": 0.5,
+        "metal": 0,
+        "color": "#ffffff"
+      },
+      "size": 1024,
+      "channels": [
+        "albedo",
+        "height",
+        "normal"
+      ],
+      "heightRange": [
+        103,
+        152
+      ],
+      "normalXRange": [
+        101,
+        155
+      ]
+    },
+    "metal": {
+      "recipe": {
+        "strokes": [],
+        "kind": "metal",
+        "level": 4,
+        "seed": 731,
+        "cols": 6,
+        "rows": 8,
+        "joint": 0.045,
+        "irregular": 0.25,
+        "wear": 0,
+        "moss": 0,
+        "wet": 0,
+        "rough": 0.5,
+        "metal": 0,
+        "color": "#ffffff"
+      },
+      "size": 1024,
+      "channels": [
+        "albedo",
+        "height",
+        "normal"
+      ],
+      "heightRange": [
+        134,
+        147
+      ],
+      "normalXRange": [
+        72,
+        183
+      ]
+    },
+    "grip": {
+      "recipe": {
+        "strokes": [],
+        "kind": "fabric",
+        "level": 4,
+        "seed": 931,
+        "cols": 6,
+        "rows": 8,
+        "joint": 0.045,
+        "irregular": 0.25,
+        "wear": 0,
+        "moss": 0,
+        "wet": 0,
+        "rough": 0.5,
+        "metal": 0,
+        "color": "#ffffff"
+      },
+      "size": 1024,
+      "channels": [
+        "albedo",
+        "height",
+        "normal"
+      ],
+      "heightRange": [
+        89,
+        166
+      ],
+      "normalXRange": [
+        32,
+        223
+      ]
+    },
+    "display": {
+      "recipe": {
+        "strokes": [],
+        "kind": "concrete",
+        "level": 4,
+        "seed": 133,
+        "cols": 6,
+        "rows": 8,
+        "joint": 0.045,
+        "irregular": 0.25,
+        "wear": 0,
+        "moss": 0,
+        "wet": 0,
+        "rough": 0.5,
+        "metal": 0,
+        "color": "#ffffff"
+      },
+      "size": 1024,
+      "channels": [
+        "albedo",
+        "height",
+        "normal"
+      ],
+      "heightRange": [
+        103,
+        151
+      ],
+      "normalXRange": [
+        104,
+        152
+      ]
+    },
+    "sensor": {
+      "recipe": {
+        "strokes": [],
+        "kind": "concrete",
+        "level": 4,
+        "seed": 350,
+        "cols": 6,
+        "rows": 8,
+        "joint": 0.045,
+        "irregular": 0.25,
+        "wear": 0,
+        "moss": 0,
+        "wet": 0,
+        "rough": 0.5,
+        "metal": 0,
+        "color": "#ffffff"
+      },
+      "size": 1024,
+      "channels": [
+        "albedo",
+        "height",
+        "normal"
+      ],
+      "heightRange": [
+        104,
+        151
+      ],
+      "normalXRange": [
+        102,
+        153
+      ]
+    }
+  },
+  "notes": "Native PLAYER maps generated at 1024; Studio Games N4 CPU port. Geometry N5 kept separate."
+}
