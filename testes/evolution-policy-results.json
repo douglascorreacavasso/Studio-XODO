@@ -1,0 +1,13 @@
+{
+  "catalogBlob": "81367fafc24d8f418d731b8263acdd4473bb7ea7",
+  "tests": 834,
+  "bodies": 197,
+  "stageCounts": {
+    "0": 4,
+    "1": 34,
+    "2": 41,
+    "3": 77,
+    "4": 41
+  },
+  "scope": "experimental configurable policy and pure wear/service planner; no game integration or economy transaction"
+}
