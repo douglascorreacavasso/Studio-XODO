@@ -1,0 +1,162 @@
+[
+  {
+    "id": "c_hibrido_0",
+    "name": "Híbrido centauro",
+    "pixels": 16754,
+    "bytes": 69893,
+    "parts": 39,
+    "remaining": 0
+  },
+  {
+    "id": "c_hibrido_1",
+    "name": "Híbrido centauro (var. 2)",
+    "pixels": 16796,
+    "bytes": 70482,
+    "parts": 39,
+    "remaining": 0
+  },
+  {
+    "id": "c_mecha_0",
+    "name": "Mecha pesado",
+    "pixels": 26121,
+    "bytes": 90147,
+    "parts": 29,
+    "remaining": 8
+  },
+  {
+    "id": "c_mecha_1",
+    "name": "Mecha pesado (var. 2)",
+    "pixels": 26840,
+    "bytes": 94804,
+    "parts": 35,
+    "remaining": 8
+  },
+  {
+    "id": "c_mecha_2",
+    "name": "Mecha pesado (var. 3)",
+    "pixels": 32210,
+    "bytes": 99460,
+    "parts": 27,
+    "remaining": 8
+  },
+  {
+    "id": "c_garras_caranguejo_0",
+    "name": "Caranguejo",
+    "pixels": 10852,
+    "bytes": 57493,
+    "parts": 38,
+    "remaining": 0
+  },
+  {
+    "id": "c_bola_rolante_0",
+    "name": "Bola rolante",
+    "pixels": 31677,
+    "bytes": 71970,
+    "parts": 7,
+    "remaining": 0
+  },
+  {
+    "id": "c_cubo_saltador_0",
+    "name": "Cubo saltador",
+    "pixels": 31197,
+    "bytes": 74772,
+    "parts": 37,
+    "remaining": 0
+  },
+  {
+    "id": "c_drone_0",
+    "name": "Drone",
+    "pixels": 9384,
+    "bytes": 50640,
+    "parts": 25,
+    "remaining": 0
+  },
+  {
+    "id": "c_drone_1",
+    "name": "Drone (var. 2)",
+    "pixels": 10522,
+    "bytes": 53809,
+    "parts": 35,
+    "remaining": 0
+  },
+  {
+    "id": "c_drone_2",
+    "name": "Drone (var. 3)",
+    "pixels": 9090,
+    "bytes": 50169,
+    "parts": 20,
+    "remaining": 0
+  },
+  {
+    "id": "c_disco_0",
+    "name": "Disco flutuante",
+    "pixels": 27315,
+    "bytes": 69002,
+    "parts": 14,
+    "remaining": 0
+  },
+  {
+    "id": "c_lagarta_0",
+    "name": "Lagarta",
+    "pixels": 29322,
+    "bytes": 82160,
+    "parts": 31,
+    "remaining": 0
+  },
+  {
+    "id": "c_lagarta_1",
+    "name": "Lagarta (var. 2)",
+    "pixels": 24424,
+    "bytes": 81009,
+    "parts": 41,
+    "remaining": 0
+  },
+  {
+    "id": "c_cobra_0",
+    "name": "Cobra",
+    "pixels": 21094,
+    "bytes": 58368,
+    "parts": 16,
+    "remaining": 0
+  },
+  {
+    "id": "c_cobra_1",
+    "name": "Cobra (var. 2)",
+    "pixels": 17457,
+    "bytes": 59129,
+    "parts": 22,
+    "remaining": 0
+  },
+  {
+    "id": "c_polvo_0",
+    "name": "Polvo",
+    "pixels": 29956,
+    "bytes": 88472,
+    "parts": 26,
+    "remaining": 0
+  },
+  {
+    "id": "c_polvo_1",
+    "name": "Polvo (var. 2)",
+    "pixels": 26317,
+    "bytes": 83661,
+    "parts": 20,
+    "remaining": 0
+  },
+  {
+    "id": "c_polvo_2",
+    "name": "Polvo (var. 3)",
+    "pixels": 29640,
+    "bytes": 93157,
+    "parts": 32,
+    "remaining": 0
+  },
+  {
+    "id": "c_tartaruga_0",
+    "name": "Tartaruga",
+    "pixels": 24599,
+    "bytes": 75252,
+    "parts": 17,
+    "remaining": 0
+  }
+]
