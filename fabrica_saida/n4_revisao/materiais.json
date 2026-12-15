@@ -39,7 +39,12 @@
       "normalXRange": [
         101,
         155
-      ]
+      ],
+      "files": {
+        "albedo": "texturas/shell_albedo.png",
+        "height": "texturas/shell_height.png",
+        "normal": "texturas/shell_normal.png"
+      }
     },
     "metal": {
       "recipe": {
@@ -71,7 +76,12 @@
       "normalXRange": [
         72,
         183
-      ]
+      ],
+      "files": {
+        "albedo": "texturas/metal_albedo.png",
+        "height": "texturas/metal_height.png",
+        "normal": "texturas/metal_normal.png"
+      }
     },
     "grip": {
       "recipe": {
@@ -103,7 +113,12 @@
       "normalXRange": [
         32,
         223
-      ]
+      ],
+      "files": {
+        "albedo": "texturas/grip_albedo.png",
+        "height": "texturas/grip_height.png",
+        "normal": "texturas/grip_normal.png"
+      }
     },
     "display": {
       "recipe": {
@@ -135,7 +150,12 @@
       "normalXRange": [
         104,
         152
-      ]
+      ],
+      "files": {
+        "albedo": "texturas/display_albedo.png",
+        "height": "texturas/display_height.png",
+        "normal": "texturas/display_normal.png"
+      }
     },
     "sensor": {
       "recipe": {
@@ -167,7 +187,12 @@
       "normalXRange": [
         102,
         153
-      ]
+      ],
+      "files": {
+        "albedo": "texturas/sensor_albedo.png",
+        "height": "texturas/sensor_height.png",
+        "normal": "texturas/sensor_normal.png"
+      }
     }
   },
   "notes": "Native PLAYER maps generated at 1024; Studio Games N4 CPU port. Geometry N5 kept separate."

@@ -4,6 +4,8 @@
 
 **Física:** 197/197 candidatos conectados no grafo de amostragem. 30 conjuntos de esteiras realinhados; 40→0 interferências amostradas envolvendo esteiras em repouso. Após separar as trajetórias de pernas e corrigir poses rígidas de braços em 16 corpos, ainda há 111 interferências amostradas entre partições articuladas em 34 corpos; não foram removidas à força. O teste usa malhas de amostragem, descarta interseções próximas aos pivôs de montagem e eixos intencionais; não certifica malhas sólidas, colisões em movimento, nem o funcionamento mecânico de esteiras (a representação ainda é sólida). Não se deve promover estes candidatos ao jogo antes de homologação. Catálogo original intacto.
 
+As 15 texturas PNG nativas de 1024×1024 estão em [texturas/](texturas/). As [10 pranchas PNG](pranchas/) cobrem todos os 197 IDs, numerados conforme a tabela; verde significa nenhum conflito nos pares amostrados, laranja significa pendência (não certifica física dinâmica).
+
 Abra [galeria](index.html) localmente no navegador depois de baixar o repositório. [Auditoria](auditoria.json) · [Materiais](materiais.json). Cada ID tem um JSON em corpos/ e uma imagem em imagens/.
 
 | # | Corpo | Imagem | Modelo | Interferências em repouso |
