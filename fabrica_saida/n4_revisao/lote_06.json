@@ -1,0 +1,162 @@
+[
+  {
+    "id": "m_rodas6_bracos",
+    "name": "Seis rodas + Braços",
+    "pixels": 32642,
+    "bytes": 103180,
+    "parts": 45,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas6_garras2",
+    "name": "Seis rodas + Duas garras",
+    "pixels": 26887,
+    "bytes": 94050,
+    "parts": 51,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas6_torso",
+    "name": "Seis rodas + Torso",
+    "pixels": 30821,
+    "bytes": 100014,
+    "parts": 49,
+    "remaining": 8
+  },
+  {
+    "id": "m_rodas6_multi",
+    "name": "Seis rodas + Multibraços",
+    "pixels": 24931,
+    "bytes": 96380,
+    "parts": 51,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas6_canhao",
+    "name": "Seis rodas + Canhões",
+    "pixels": 26770,
+    "bytes": 90817,
+    "parts": 38,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas6_guindaste",
+    "name": "Seis rodas + Guindaste",
+    "pixels": 24380,
+    "bytes": 93942,
+    "parts": 38,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas6_asas",
+    "name": "Seis rodas + Asas",
+    "pixels": 24477,
+    "bytes": 83068,
+    "parts": 37,
+    "remaining": 0
+  },
+  {
+    "id": "m_rodas6_sensor",
+    "name": "Seis rodas + Olho sensor",
+    "pixels": 20352,
+    "bytes": 82401,
+    "parts": 30,
+    "remaining": 0
+  },
+  {
+    "id": "m_esteiras_cabeca",
+    "name": "Esteiras + Cabeça",
+    "pixels": 22143,
+    "bytes": 72472,
+    "parts": 20,
+    "remaining": 0
+  },
+  {
+    "id": "m_esteiras_garra",
+    "name": "Esteiras + Garra",
+    "pixels": 23575,
+    "bytes": 82534,
+    "parts": 29,
+    "remaining": 0
+  },
+  {
+    "id": "m_esteiras_bracos",
+    "name": "Esteiras + Braços",
+    "pixels": 29711,
+    "bytes": 92780,
+    "parts": 35,
+    "remaining": 0
+  },
+  {
+    "id": "m_esteiras_garras2",
+    "name": "Esteiras + Duas garras",
+    "pixels": 28006,
+    "bytes": 91498,
+    "parts": 41,
+    "remaining": 0
+  },
+  {
+    "id": "m_esteiras_torso",
+    "name": "Esteiras + Torso",
+    "pixels": 25883,
+    "bytes": 88218,
+    "parts": 39,
+    "remaining": 2
+  },
+  {
+    "id": "m_esteiras_multi",
+    "name": "Esteiras + Multibraços",
+    "pixels": 22440,
+    "bytes": 86372,
+    "parts": 41,
+    "remaining": 0
+  },
+  {
+    "id": "m_esteiras_canhao",
+    "name": "Esteiras + Canhões",
+    "pixels": 26711,
+    "bytes": 85389,
+    "parts": 28,
+    "remaining": 0
+  },
+  {
+    "id": "m_esteiras_guindaste",
+    "name": "Esteiras + Guindaste",
+    "pixels": 20503,
+    "bytes": 80722,
+    "parts": 28,
+    "remaining": 0
+  },
+  {
+    "id": "m_esteiras_asas",
+    "name": "Esteiras + Asas",
+    "pixels": 23457,
+    "bytes": 76320,
+    "parts": 27,
+    "remaining": 0
+  },
+  {
+    "id": "m_esteiras_sensor",
+    "name": "Esteiras + Olho sensor",
+    "pixels": 18076,
+    "bytes": 73005,
+    "parts": 20,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas2_cabeca",
+    "name": "Duas pernas + Cabeça",
+    "pixels": 17211,
+    "bytes": 61062,
+    "parts": 14,
+    "remaining": 0
+  },
+  {
+    "id": "m_pernas2_garra",
+    "name": "Duas pernas + Garra",
+    "pixels": 15571,
+    "bytes": 65304,
+    "parts": 23,
+    "remaining": 0
+  }
+]
