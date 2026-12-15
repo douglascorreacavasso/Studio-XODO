@@ -22,12 +22,13 @@ function prepare(model){let groups={};for(const [id,g] of Object.entries(model.g
 let b=bounds(model.parts.flatMap(p=>p.mesh.v)),cx=(b.lo[0]+b.hi[0])/2,cz=(b.lo[2]+b.hi[2])/2;
 let springTop=model.locomotion==='salto'?Math.max(0,...model.parts.filter(p=>p.source?.kind==='tor'&&p.source.center[1]<b.lo[1]+(b.hi[1]-b.lo[1])*.55).map(p=>p.source.center[1])):0;
 let root=['balanço','flutuar','voo','água'].includes(model.locomotion)||/^c_blocos_/.test(model.id)?{pivot:[cx,b.lo[1],cz],axis:'z',max:model.locomotion==='voo'?.10:.07}:null;
-let motors=model.parts.map(p=>classify(model,p,groups,springTop)),lo=Infinity,hi=-Infinity,radius=0;
+let motors=model.parts.map(p=>classify(model,p,groups,springTop)),groupMotor=Object.fromEntries(Object.keys(groups).map(id=>[id,motors[model.parts.findIndex(p=>p.group===id)]])),lo=Infinity,hi=-Infinity,radius=0;
 for(let i=0;i<model.parts.length;i++){let d=motors[i];for(let v of model.parts[i].mesh.v){let y0=v[1],y1=v[1],rad=Math.hypot(v[0]-cx,v[2]-cz),delta=0;if(d.pivot){let r=radial(v,d.pivot,d.axis);if(d.max===Math.PI){if(d.axis==='x'){y0=d.pivot[1]-r;y1=d.pivot[1]+r;rad=Math.hypot(v[0]-cx,Math.abs(d.pivot[2]-cz)+r)}else if(d.axis==='y'){rad=Math.hypot(d.pivot[0]-cx,d.pivot[2]-cz)+r}else{y0=d.pivot[1]-r;y1=d.pivot[1]+r;rad=Math.hypot(Math.abs(d.pivot[0]-cx)+r,v[2]-cz)}}else delta=2*r*Math.sin(d.max/2)}
 else if(d.maxShift)delta=d.maxShift;
+let ancestor=groups[model.parts[i].group]?.parent;while(ancestor){let pd=groupMotor[ancestor];if(pd?.pivot)delta+=2*(radial(v,pd.pivot,pd.axis)+delta)*Math.sin(pd.max/2);ancestor=groups[ancestor]?.parent;}
 if(root){let rootR=Math.hypot(rad+delta,Math.max(Math.abs(y0-root.pivot[1]),Math.abs(y1-root.pivot[1]))+delta);delta+=2*rootR*Math.sin(root.max/2)}
 lo=Math.min(lo,y0-delta);hi=Math.max(hi,y1+delta);radius=Math.max(radius,rad+delta)}}
-return {model,groups,cx,cz,radius,restHeight:hi-lo,motors,root}}
+return {model,groups,cx,cz,radius,restHeight:hi-lo,motors,groupMotor,root}}
 function pose(rig,m,profile,actor={x:0,y:0,z:0}){let a=m.heading||0,c=Math.cos(a),s=Math.sin(a),gain=clamp(m.gain||0,0,1),phase=(m.distance||0)/Math.max(.12,profile.diameter*.85)*TAU,time=m.time||0,scale=Math.min(profile.height/Math.max(.001,rig.restHeight),profile.diameter*.5/Math.max(.001,rig.radius)),verts=[],minY=Infinity;
 for(let i=0;i<rig.model.parts.length;i++){let part=rig.model.parts[i],d=rig.motors[i],angle=0,shift=0;
 if(['wheel','track-roller','base-wheel','ball'].includes(d.type))angle=(m.distance||0)/Math.max(.001,d.radius*scale);
@@ -38,7 +39,7 @@ else if(d.pivot)angle=d.max*gain*Math.sin(phase)*d.side;
 else if(d.type==='segment')shift=d.maxShift*gain*Math.sin(phase+d.phase);
 else if(d.type==='spring')shift=-d.maxShift*gain*(.5-.5*Math.cos(phase));
 let tilt=rig.root?rig.root.max*gain*Math.sin(phase):0;
-let v=part.mesh.v.map(p=>{let q=angle?rotate(p,d.pivot,d.axis,angle):p;if(shift)q=d.type==='spring'?[q[0],q[1]+shift,q[2]]:[q[0]+shift,q[1],q[2]];if(tilt)q=rotate(q,rig.root.pivot,rig.root.axis,tilt);minY=Math.min(minY,q[1]);return q});verts.push(v)}
+let v=part.mesh.v.map(p=>{let q=angle?rotate(p,d.pivot,d.axis,angle):p;if(shift)q=d.type==='spring'?[q[0],q[1]+shift,q[2]]:[q[0]+shift,q[1],q[2]];let ancestor=rig.groups[part.group]?.parent;while(ancestor){let pd=rig.groupMotor[ancestor];if(pd?.pivot){let pa=pd.type==='wing'?pd.max*gain*Math.sin(time*TAU*4)*pd.side:pd.max*gain*Math.sin(phase)*(pd.side||1);if(pa)q=rotate(q,pd.pivot,pd.axis,pa);}ancestor=rig.groups[ancestor]?.parent;}if(tilt)q=rotate(q,rig.root.pivot,rig.root.axis,tilt);minY=Math.min(minY,q[1]);return q});verts.push(v)}
 return verts.map((v,i)=>({part:rig.model.parts[i],vertices:v.map(p=>{let x=(p[0]-rig.cx)*scale,z=(p[2]-rig.cz)*scale;return [actor.x+x*c+z*s,actor.y+(p[1]-minY)*scale,actor.z-x*s+z*c]})}))}
 const api={defaults,state,advance,prepare,pose,rotate};if(typeof module==='object'&&module.exports)module.exports=api;else G.XodoBodyRig=api;
 })(typeof globalThis==='undefined'?this:globalThis);
