@@ -10,7 +10,7 @@ function textureFrame(t,v){
  const tangent=unit(sub(u,mul(n,dot(u,n)))),bitangent=unit(sub(b,mul(n,dot(b,n))));
  return [...uv,...t.normal,...world(tangent),...world(bitangent),...t.props];
 }
-const profiles={shell:{kind:'metal',seed:530,strength:.23,tiling:.7},metal:{kind:'metal',seed:731,strength:.55,tiling:1.6},grip:{kind:'fabric',seed:931,strength:.8,tiling:2.2},display:{kind:'metal',seed:133,strength:.025,tiling:.5},sensor:{kind:'metal',seed:350,strength:.09,tiling:.7}};
+const profiles={shell:{kind:'concrete',seed:530,strength:.12,tiling:1.8,tint:.18},metal:{kind:'metal',seed:731,strength:.30,tiling:1.6,tint:.65},grip:{kind:'fabric',seed:931,strength:.7,tiling:2.2,tint:.85},display:{kind:'concrete',seed:133,strength:.015,tiling:.5,tint:.05},sensor:{kind:'concrete',seed:350,strength:.06,tiling:.7,tint:.15}};
 function maps(T,Q){const quality=Q.recipe(4),size=quality.texture;if(size!==1024)throw Error('Unexpected Studio N4 resolution');const cache={},meta={};for(const [key,p] of Object.entries(profiles)){const recipe=T.normalize({kind:p.kind,level:4,color:'#ffffff',seed:p.seed,rough:.5,metal:0,wear:0,moss:0,wet:0});const albedo=T.render(recipe,size,'albedo'),height=T.render(recipe,size,'height'),normal=T.render(recipe,size,'normal');cache[key]={...p,albedo,height,normal,size};let range=[255,0],nRange=[255,0];for(let i=0;i<height.length;i+=4){range[0]=Math.min(range[0],height[i]);range[1]=Math.max(range[1],height[i]);nRange[0]=Math.min(nRange[0],normal[i]);nRange[1]=Math.max(nRange[1],normal[i]);}if(range[0]===range[1]||nRange[0]===nRange[1])throw Error('Flat texture '+key);meta[key]={recipe,size,channels:['albedo','height','normal'],heightRange:range,normalXRange:nRange};}return {cache,meta,quality};}
 function render(body,M,P,pack,size=320,detail=1,yaw=.48,pitch=.18){
  const parts=body.pecas.map((p,i)=>{const mesh=M.piece(p,detail),normals=P.normals(mesh),color=p.c==='$1'?body.pal[0]:p.c==='$2'?body.pal[1]:p.c;return {mesh,normals,color:/^#[0-9a-f]{6}$/i.test(color||'')?[1,3,5].map(i=>parseInt(color.slice(i,i+2),16)/255):[.6,.6,.7],surface:M.surface(p,color,body)}});
@@ -33,7 +33,7 @@ function render(body,M,P,pack,size=320,detail=1,yaw=.48,pitch=.18){
     const mx=mat.normal[ix]/127.5-1,my=mat.normal[ix+1]/127.5-1,mz=mat.normal[ix+2]/127.5-1,nn=unit(n.map((v,i)=>T[i]*mx*mat.strength+B[i]*my*mat.strength+v*mz));
     // Studio Games level 4 shader: linear albedo, diffuse + normal map and 24-power highlight.
     const diffuse=.3+.7*Math.max(0,dot(nn,L)),spec=Math.pow(Math.max(0,dot(nn,H)),24)*.14;
-    for(let k=0;k<3;k++)rgb[idx*3+k]=Math.round(clamp(linear[k]*(mat.albedo[ix+k]/255)**2.2*diffuse+spec+surface.emission*linear[k]*.35)**(1/2.2)*255);
+    for(let k=0;k<3;k++)rgb[idx*3+k]=Math.round(clamp(linear[k]*(1-mat.tint+mat.tint*mat.albedo[ix+k]/255)**2.2*diffuse+spec+surface.emission*linear[k]*.35)**(1/2.2)*255);
    }
   }
  }
