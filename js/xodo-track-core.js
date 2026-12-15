@@ -24,10 +24,12 @@ function trackCore(){
  function sectionDistance(q,y,z){return Math.hypot(y-q.center[1],Math.max(0,Math.abs(z-q.center[2])-q.straight))}
  function rollers(q){
   const a=[];for(let i=0;i<5;i++){let z=-q.straight+q.straight*i/2;
-   // Small idlers between end wheels: their size must not overlap adjacent wheels.
-   let radius=Math.min(q.innerRadius-q.clearance,q.straight/4-q.clearance);
+   const end=i===0||i===4,driveRadius=q.innerRadius-q.clearance,spacing=q.straight/2;
+   // End wheels approach the curved belt; smaller idlers support the lower run.
+   const radius=end?driveRadius:Math.min(driveRadius,spacing/2-q.clearance,spacing-driveRadius-2*q.clearance);
    assert(radius>0,'Sem espaço para roletes');
-   a.push({k:'cyl',p:[q.center[0],q.center[1],q.center[2]+z],s:[radius,q.halfWidth*.82],rot:[0,0,90],r:radius*.04,c:'#aab1c0',n:'rolete interno '+(i+1)});
+   const y=end?q.center[1]:q.center[1]-q.innerRadius+radius+q.clearance;
+   a.push({k:'cyl',p:[q.center[0],y,q.center[2]+z],s:[radius,q.halfWidth*.82],rot:[0,0,90],r:radius*.04,c:'#aab1c0',n:end?'roda de extremidade '+(i+1):'rolete de apoio '+(i+1)});
   }return a;
  }
  // Distance on belt neutral axis; phase wraps seamlessly, derivative is tangent to travel.
