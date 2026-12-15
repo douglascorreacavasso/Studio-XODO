@@ -1,0 +1,1625 @@
+{
+  "bodies": 197,
+  "originalPieces": 4582,
+  "correctedPieces": 5120,
+  "boxes": 494,
+  "shiftedBodies": 167,
+  "links": 538,
+  "after": 0,
+  "longLinks": [
+    [
+      "c_garras_caranguejo_0",
+      0.1061473908137987
+    ],
+    [
+      "c_cobra_1",
+      0.10412760059259865
+    ],
+    [
+      "c_cabeca_flutuante_0",
+      0.1916571617024861
+    ],
+    [
+      "m_helices_cabeca",
+      0.14
+    ],
+    [
+      "m_helices_garras2",
+      0.11431195528283593
+    ],
+    [
+      "m_helices_multi",
+      0.22187712449913485
+    ],
+    [
+      "m_helices_canhao",
+      0.12737781106806084
+    ],
+    [
+      "m_helices_asas",
+      0.14532650349071136
+    ],
+    [
+      "m_helices_sensor",
+      0.14
+    ]
+  ],
+  "bodiesReport": [
+    {
+      "id": "c_ovo_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "c_ovo_1",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "c_ovo_2",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "c_ovo_3",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "c_oscilante_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "c_oscilante_1",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "c_duas_rodas_0",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.03865865164793874,
+      "shifted": 2
+    },
+    {
+      "id": "c_duas_rodas_1",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.019999999999999907,
+      "shifted": 2
+    },
+    {
+      "id": "c_duas_rodas_2",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.041842247838065165,
+      "shifted": 2
+    },
+    {
+      "id": "c_duas_rodas_3",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.03865865164793874,
+      "shifted": 2
+    },
+    {
+      "id": "c_quatro_rodas_0",
+      "before": 5,
+      "after": 1,
+      "links": 4,
+      "maxLink": 0.023321474022633102,
+      "shifted": 3
+    },
+    {
+      "id": "c_quatro_rodas_1",
+      "before": 5,
+      "after": 1,
+      "links": 4,
+      "maxLink": 0.023321474022633102,
+      "shifted": 4
+    },
+    {
+      "id": "c_quatro_rodas_2",
+      "before": 5,
+      "after": 1,
+      "links": 4,
+      "maxLink": 0.023321474022633102,
+      "shifted": 3
+    },
+    {
+      "id": "c_seis_rodas_0",
+      "before": 5,
+      "after": 1,
+      "links": 4,
+      "maxLink": 0.04355135824397814,
+      "shifted": 2
+    },
+    {
+      "id": "c_seis_rodas_1",
+      "before": 5,
+      "after": 1,
+      "links": 4,
+      "maxLink": 0.04355135824397814,
+      "shifted": 3
+    },
+    {
+      "id": "c_esteiras_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 2
+    },
+    {
+      "id": "c_esteiras_1",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 2
+    },
+    {
+      "id": "c_esteira_garra_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 2
+    },
+    {
+      "id": "c_bracos_rodas_0",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.019999999999999907,
+      "shifted": 2
+    },
+    {
+      "id": "c_bracos_rodas_1",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.019999999999999907,
+      "shifted": 4
+    },
+    {
+      "id": "c_bracos_garras_0",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.023488736316923487,
+      "shifted": 3
+    },
+    {
+      "id": "c_bracos_articulados_0",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.019999999999999907,
+      "shifted": 3
+    },
+    {
+      "id": "c_pernas_simples_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "c_pernas_simples_1",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "c_pernas_simples_2",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "c_quatro_pernas_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 2
+    },
+    {
+      "id": "c_quatro_pernas_1",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 2
+    },
+    {
+      "id": "c_quatro_pernas_2",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 3
+    },
+    {
+      "id": "c_seis_pernas_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 2
+    },
+    {
+      "id": "c_oito_pernas_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "c_tripe_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "c_humanoide_inicial_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 4
+    },
+    {
+      "id": "c_humanoide_inicial_1",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 4
+    },
+    {
+      "id": "c_humanoide_completo_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 5
+    },
+    {
+      "id": "c_humanoide_completo_1",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 5
+    },
+    {
+      "id": "c_humanoide_completo_2",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 5
+    },
+    {
+      "id": "c_humanoide_completo_3",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 4
+    },
+    {
+      "id": "c_multi_manipulador_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 3
+    },
+    {
+      "id": "c_multi_manipulador_1",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 2
+    },
+    {
+      "id": "c_multi_manipulador_2",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 4
+    },
+    {
+      "id": "c_hibrido_0",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.040411841185019295,
+      "shifted": 2
+    },
+    {
+      "id": "c_hibrido_1",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.040411841185019295,
+      "shifted": 4
+    },
+    {
+      "id": "c_mecha_0",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.06633663498683635,
+      "shifted": 4
+    },
+    {
+      "id": "c_mecha_1",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 6
+    },
+    {
+      "id": "c_mecha_2",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.06633663498683635,
+      "shifted": 4
+    },
+    {
+      "id": "c_garras_caranguejo_0",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.1061473908137987,
+      "shifted": 0
+    },
+    {
+      "id": "c_bola_rolante_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "c_cubo_saltador_0",
+      "before": 17,
+      "after": 1,
+      "links": 16,
+      "maxLink": 0.09848352429277944,
+      "shifted": 2
+    },
+    {
+      "id": "c_drone_0",
+      "before": 5,
+      "after": 1,
+      "links": 4,
+      "maxLink": 0.0050000000000000044,
+      "shifted": 4
+    },
+    {
+      "id": "c_drone_1",
+      "before": 7,
+      "after": 1,
+      "links": 6,
+      "maxLink": 0.0050000000000000044,
+      "shifted": 6
+    },
+    {
+      "id": "c_drone_2",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.0050000000000000044,
+      "shifted": 3
+    },
+    {
+      "id": "c_disco_0",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.08522853695121743,
+      "shifted": 0
+    },
+    {
+      "id": "c_lagarta_0",
+      "before": 7,
+      "after": 1,
+      "links": 6,
+      "maxLink": 0.035798087666305455,
+      "shifted": 0
+    },
+    {
+      "id": "c_lagarta_1",
+      "before": 11,
+      "after": 1,
+      "links": 10,
+      "maxLink": 0.06403621991079883,
+      "shifted": 0
+    },
+    {
+      "id": "c_cobra_0",
+      "before": 5,
+      "after": 1,
+      "links": 4,
+      "maxLink": 0.052052068579346904,
+      "shifted": 1
+    },
+    {
+      "id": "c_cobra_1",
+      "before": 8,
+      "after": 1,
+      "links": 7,
+      "maxLink": 0.10412760059259865,
+      "shifted": 1
+    },
+    {
+      "id": "c_polvo_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "c_polvo_1",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "c_polvo_2",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "c_tartaruga_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "c_passaro_0",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.05542947726253127,
+      "shifted": 2
+    },
+    {
+      "id": "c_guindaste_0",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.012204116644422405,
+      "shifted": 3
+    },
+    {
+      "id": "c_escavadeira_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 4
+    },
+    {
+      "id": "c_empilhadeira_0",
+      "before": 5,
+      "after": 1,
+      "links": 4,
+      "maxLink": 0.09294704233215126,
+      "shifted": 4
+    },
+    {
+      "id": "c_pogo_0",
+      "before": 7,
+      "after": 1,
+      "links": 6,
+      "maxLink": 0.04838388161361176,
+      "shifted": 0
+    },
+    {
+      "id": "c_lancha_0",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.060876313772950906,
+      "shifted": 3
+    },
+    {
+      "id": "c_peixe_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 4
+    },
+    {
+      "id": "c_libelula_0",
+      "before": 5,
+      "after": 1,
+      "links": 4,
+      "maxLink": 0.06538873510509631,
+      "shifted": 4
+    },
+    {
+      "id": "c_cabeca_flutuante_0",
+      "before": 8,
+      "after": 1,
+      "links": 7,
+      "maxLink": 0.1916571617024861,
+      "shifted": 0
+    },
+    {
+      "id": "c_totem_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 7
+    },
+    {
+      "id": "c_totem_1",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 9
+    },
+    {
+      "id": "c_totem_2",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 5
+    },
+    {
+      "id": "c_aranha_esfera_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "c_escorpiao_0",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.09244279889450178,
+      "shifted": 0
+    },
+    {
+      "id": "c_blocos_0",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.06173957321369457,
+      "shifted": 7
+    },
+    {
+      "id": "c_guincho_0",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.05800000000000001,
+      "shifted": 1
+    },
+    {
+      "id": "c_gato_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "c_tatu_0",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.05322676584855926,
+      "shifted": 0
+    },
+    {
+      "id": "c_escudo_0",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.020000000000000018,
+      "shifted": 2
+    },
+    {
+      "id": "c_bancada_0",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 3
+    },
+    {
+      "id": "m_rodas2_cabeca",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.04929444507154121,
+      "shifted": 1
+    },
+    {
+      "id": "m_rodas2_garra",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.04929444507154121,
+      "shifted": 3
+    },
+    {
+      "id": "m_rodas2_bracos",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.042148780065466906,
+      "shifted": 3
+    },
+    {
+      "id": "m_rodas2_garras2",
+      "before": 8,
+      "after": 1,
+      "links": 7,
+      "maxLink": 0.04929444507154121,
+      "shifted": 4
+    },
+    {
+      "id": "m_rodas2_torso",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 3
+    },
+    {
+      "id": "m_rodas2_canhao",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.08156674698361986,
+      "shifted": 2
+    },
+    {
+      "id": "m_rodas2_asas",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.06118688659127936,
+      "shifted": 4
+    },
+    {
+      "id": "m_rodas2_sensor",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.04929444507154121,
+      "shifted": 1
+    },
+    {
+      "id": "m_rodas4_cabeca",
+      "before": 5,
+      "after": 1,
+      "links": 4,
+      "maxLink": 0.051392724700408725,
+      "shifted": 1
+    },
+    {
+      "id": "m_rodas4_garra",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.051392724700408725,
+      "shifted": 3
+    },
+    {
+      "id": "m_rodas4_bracos",
+      "before": 8,
+      "after": 1,
+      "links": 7,
+      "maxLink": 0.051392724700408725,
+      "shifted": 3
+    },
+    {
+      "id": "m_rodas4_garras2",
+      "before": 10,
+      "after": 1,
+      "links": 9,
+      "maxLink": 0.051392724700408725,
+      "shifted": 4
+    },
+    {
+      "id": "m_rodas4_torso",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.051392724700408704,
+      "shifted": 3
+    },
+    {
+      "id": "m_rodas4_multi",
+      "before": 5,
+      "after": 1,
+      "links": 4,
+      "maxLink": 0.051392724700408725,
+      "shifted": 5
+    },
+    {
+      "id": "m_rodas4_canhao",
+      "before": 8,
+      "after": 1,
+      "links": 7,
+      "maxLink": 0.08156674698361985,
+      "shifted": 2
+    },
+    {
+      "id": "m_rodas4_guindaste",
+      "before": 7,
+      "after": 1,
+      "links": 6,
+      "maxLink": 0.051392724700408725,
+      "shifted": 3
+    },
+    {
+      "id": "m_rodas4_asas",
+      "before": 8,
+      "after": 1,
+      "links": 7,
+      "maxLink": 0.06118688659127936,
+      "shifted": 4
+    },
+    {
+      "id": "m_rodas4_sensor",
+      "before": 5,
+      "after": 1,
+      "links": 4,
+      "maxLink": 0.051392724700408725,
+      "shifted": 1
+    },
+    {
+      "id": "m_rodas6_cabeca",
+      "before": 7,
+      "after": 1,
+      "links": 6,
+      "maxLink": 0.09228355565526473,
+      "shifted": 1
+    },
+    {
+      "id": "m_rodas6_garra",
+      "before": 8,
+      "after": 1,
+      "links": 7,
+      "maxLink": 0.09228355565526473,
+      "shifted": 3
+    },
+    {
+      "id": "m_rodas6_bracos",
+      "before": 10,
+      "after": 1,
+      "links": 9,
+      "maxLink": 0.09228355565526473,
+      "shifted": 3
+    },
+    {
+      "id": "m_rodas6_garras2",
+      "before": 12,
+      "after": 1,
+      "links": 11,
+      "maxLink": 0.09228355565526473,
+      "shifted": 4
+    },
+    {
+      "id": "m_rodas6_torso",
+      "before": 5,
+      "after": 1,
+      "links": 4,
+      "maxLink": 0.09228355565526473,
+      "shifted": 3
+    },
+    {
+      "id": "m_rodas6_multi",
+      "before": 7,
+      "after": 1,
+      "links": 6,
+      "maxLink": 0.09228355565526473,
+      "shifted": 5
+    },
+    {
+      "id": "m_rodas6_canhao",
+      "before": 10,
+      "after": 1,
+      "links": 9,
+      "maxLink": 0.09228355565526473,
+      "shifted": 2
+    },
+    {
+      "id": "m_rodas6_guindaste",
+      "before": 9,
+      "after": 1,
+      "links": 8,
+      "maxLink": 0.09228355565526473,
+      "shifted": 3
+    },
+    {
+      "id": "m_rodas6_asas",
+      "before": 10,
+      "after": 1,
+      "links": 9,
+      "maxLink": 0.09228355565526473,
+      "shifted": 4
+    },
+    {
+      "id": "m_rodas6_sensor",
+      "before": 7,
+      "after": 1,
+      "links": 6,
+      "maxLink": 0.09228355565526473,
+      "shifted": 1
+    },
+    {
+      "id": "m_esteiras_cabeca",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "m_esteiras_garra",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.028284271247461915,
+      "shifted": 3
+    },
+    {
+      "id": "m_esteiras_bracos",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.0390706435852419,
+      "shifted": 3
+    },
+    {
+      "id": "m_esteiras_garras2",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.020462709276217617,
+      "shifted": 4
+    },
+    {
+      "id": "m_esteiras_torso",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 3
+    },
+    {
+      "id": "m_esteiras_multi",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 5
+    },
+    {
+      "id": "m_esteiras_canhao",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.08156674698361985,
+      "shifted": 2
+    },
+    {
+      "id": "m_esteiras_guindaste",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.009855412682082811,
+      "shifted": 3
+    },
+    {
+      "id": "m_esteiras_asas",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.06118688659127936,
+      "shifted": 4
+    },
+    {
+      "id": "m_esteiras_sensor",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "m_pernas2_cabeca",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "m_pernas2_garra",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.028284271247461915,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas2_bracos",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.0390706435852419,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas2_garras2",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.020462709276217624,
+      "shifted": 4
+    },
+    {
+      "id": "m_pernas2_torso",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas2_multi",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 5
+    },
+    {
+      "id": "m_pernas2_canhao",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.08156674698361985,
+      "shifted": 2
+    },
+    {
+      "id": "m_pernas2_guindaste",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.009855412682082775,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas2_asas",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.06118688659127942,
+      "shifted": 4
+    },
+    {
+      "id": "m_pernas2_sensor",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "m_pernas4_cabeca",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "m_pernas4_garra",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.028284271247461915,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas4_bracos",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.0390706435852419,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas4_garras2",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.020462709276217624,
+      "shifted": 4
+    },
+    {
+      "id": "m_pernas4_torso",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas4_multi",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 5
+    },
+    {
+      "id": "m_pernas4_canhao",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.08156674698361985,
+      "shifted": 2
+    },
+    {
+      "id": "m_pernas4_guindaste",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.009855412682082811,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas4_asas",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.06118688659127932,
+      "shifted": 4
+    },
+    {
+      "id": "m_pernas4_sensor",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "m_pernas6_cabeca",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "m_pernas6_garra",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.028284271247461835,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas6_bracos",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.0390706435852419,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas6_garras2",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.020462709276217624,
+      "shifted": 4
+    },
+    {
+      "id": "m_pernas6_torso",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas6_multi",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 5
+    },
+    {
+      "id": "m_pernas6_canhao",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.08156674698361986,
+      "shifted": 2
+    },
+    {
+      "id": "m_pernas6_guindaste",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.009855412682082775,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas6_asas",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.06118688659127936,
+      "shifted": 4
+    },
+    {
+      "id": "m_pernas6_sensor",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 1
+    },
+    {
+      "id": "m_pernas8_cabeca",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "m_pernas8_garra",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.028284271247461835,
+      "shifted": 2
+    },
+    {
+      "id": "m_pernas8_bracos",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.0390706435852419,
+      "shifted": 2
+    },
+    {
+      "id": "m_pernas8_garras2",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.020462709276217614,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas8_torso",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 2
+    },
+    {
+      "id": "m_pernas8_multi",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 4
+    },
+    {
+      "id": "m_pernas8_canhao",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.08156674698361986,
+      "shifted": 1
+    },
+    {
+      "id": "m_pernas8_guindaste",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.009855412682082811,
+      "shifted": 2
+    },
+    {
+      "id": "m_pernas8_asas",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.06118688659127932,
+      "shifted": 3
+    },
+    {
+      "id": "m_pernas8_sensor",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "m_bola_cabeca",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "m_bola_garra",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.028284271247461915,
+      "shifted": 2
+    },
+    {
+      "id": "m_bola_bracos",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.0390706435852419,
+      "shifted": 2
+    },
+    {
+      "id": "m_bola_garras2",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.020462709276217624,
+      "shifted": 3
+    },
+    {
+      "id": "m_bola_torso",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 2
+    },
+    {
+      "id": "m_bola_asas",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.06118688659127942,
+      "shifted": 3
+    },
+    {
+      "id": "m_bola_sensor",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "m_disco_cabeca",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "m_disco_garra",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.028284271247461835,
+      "shifted": 2
+    },
+    {
+      "id": "m_disco_bracos",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.02000000000000013,
+      "shifted": 2
+    },
+    {
+      "id": "m_disco_garras2",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.020462709276217614,
+      "shifted": 3
+    },
+    {
+      "id": "m_disco_torso",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 2
+    },
+    {
+      "id": "m_disco_multi",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 4
+    },
+    {
+      "id": "m_disco_canhao",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.08156674698361985,
+      "shifted": 1
+    },
+    {
+      "id": "m_disco_asas",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.061186886591279396,
+      "shifted": 3
+    },
+    {
+      "id": "m_disco_sensor",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 0
+    },
+    {
+      "id": "m_mola_cabeca",
+      "before": 7,
+      "after": 1,
+      "links": 6,
+      "maxLink": 0.08715005058220547,
+      "shifted": 0
+    },
+    {
+      "id": "m_mola_garra",
+      "before": 8,
+      "after": 1,
+      "links": 7,
+      "maxLink": 0.08715005058220547,
+      "shifted": 2
+    },
+    {
+      "id": "m_mola_bracos",
+      "before": 10,
+      "after": 1,
+      "links": 9,
+      "maxLink": 0.08715005058220547,
+      "shifted": 2
+    },
+    {
+      "id": "m_mola_garras2",
+      "before": 12,
+      "after": 1,
+      "links": 11,
+      "maxLink": 0.08715005058220547,
+      "shifted": 3
+    },
+    {
+      "id": "m_mola_canhao",
+      "before": 10,
+      "after": 1,
+      "links": 9,
+      "maxLink": 0.08715005058220547,
+      "shifted": 1
+    },
+    {
+      "id": "m_mola_asas",
+      "before": 10,
+      "after": 1,
+      "links": 9,
+      "maxLink": 0.08715005058220547,
+      "shifted": 3
+    },
+    {
+      "id": "m_mola_sensor",
+      "before": 7,
+      "after": 1,
+      "links": 6,
+      "maxLink": 0.08715005058220547,
+      "shifted": 0
+    },
+    {
+      "id": "m_helices_cabeca",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.14,
+      "shifted": 0
+    },
+    {
+      "id": "m_helices_garra",
+      "before": 7,
+      "after": 1,
+      "links": 6,
+      "maxLink": 0.09053509405519951,
+      "shifted": 2
+    },
+    {
+      "id": "m_helices_bracos",
+      "before": 9,
+      "after": 1,
+      "links": 8,
+      "maxLink": 0.09053509405519951,
+      "shifted": 2
+    },
+    {
+      "id": "m_helices_garras2",
+      "before": 11,
+      "after": 1,
+      "links": 10,
+      "maxLink": 0.11431195528283593,
+      "shifted": 3
+    },
+    {
+      "id": "m_helices_multi",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.22187712449913485,
+      "shifted": 4
+    },
+    {
+      "id": "m_helices_canhao",
+      "before": 9,
+      "after": 1,
+      "links": 8,
+      "maxLink": 0.12737781106806084,
+      "shifted": 1
+    },
+    {
+      "id": "m_helices_asas",
+      "before": 9,
+      "after": 1,
+      "links": 8,
+      "maxLink": 0.14532650349071136,
+      "shifted": 3
+    },
+    {
+      "id": "m_helices_sensor",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.14,
+      "shifted": 0
+    },
+    {
+      "id": "m_trilho_cabeca",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 3
+    },
+    {
+      "id": "m_trilho_garra",
+      "before": 2,
+      "after": 1,
+      "links": 1,
+      "maxLink": 0.028284271247461835,
+      "shifted": 5
+    },
+    {
+      "id": "m_trilho_bracos",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.0390706435852419,
+      "shifted": 5
+    },
+    {
+      "id": "m_trilho_garras2",
+      "before": 6,
+      "after": 1,
+      "links": 5,
+      "maxLink": 0.020462709276217624,
+      "shifted": 6
+    },
+    {
+      "id": "m_trilho_multi",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 7
+    },
+    {
+      "id": "m_trilho_canhao",
+      "before": 4,
+      "after": 1,
+      "links": 3,
+      "maxLink": 0.08156674698361985,
+      "shifted": 4
+    },
+    {
+      "id": "m_trilho_guindaste",
+      "before": 3,
+      "after": 1,
+      "links": 2,
+      "maxLink": 0.009855412682082775,
+      "shifted": 5
+    },
+    {
+      "id": "m_trilho_sensor",
+      "before": 1,
+      "after": 1,
+      "links": 0,
+      "maxLink": 0,
+      "shifted": 3
+    }
+  ]
+}
