@@ -1,0 +1,188 @@
+{
+  "source": "a183770fa9eaa242886ed5da1d8c1837edbf078b",
+  "profiles": [
+    "base",
+    "pernas",
+    "avancado"
+  ],
+  "level": 16,
+  "train": [
+    {
+      "id": "t00",
+      "theme": "Terrenos de aprendizado"
+    },
+    {
+      "id": "m0_0",
+      "theme": "Enigmas físicos"
+    },
+    {
+      "id": "m0_1",
+      "theme": "Vila misteriosa"
+    },
+    {
+      "id": "m0_2",
+      "theme": "Jardins e coleta"
+    },
+    {
+      "id": "m0_4",
+      "theme": "Templo de lava"
+    },
+    {
+      "id": "m1_0",
+      "theme": "Fortaleza de chaves"
+    }
+  ],
+  "holdout": [
+    {
+      "world": "v31island",
+      "theme": "Mundos prioritários",
+      "profile": "base",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "v31island",
+      "theme": "Mundos prioritários",
+      "profile": "pernas",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "v31island",
+      "theme": "Mundos prioritários",
+      "profile": "avancado",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "v23world3",
+      "theme": "Pilares e rampas",
+      "profile": "base",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "v23world3",
+      "theme": "Pilares e rampas",
+      "profile": "pernas",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "v23world3",
+      "theme": "Pilares e rampas",
+      "profile": "avancado",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "m0_3",
+      "theme": "Saltos e plataformas",
+      "profile": "base",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "m0_3",
+      "theme": "Saltos e plataformas",
+      "profile": "pernas",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "m0_3",
+      "theme": "Saltos e plataformas",
+      "profile": "avancado",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "m1_1",
+      "theme": "Túneis e cavernas",
+      "profile": "base",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "m1_1",
+      "theme": "Túneis e cavernas",
+      "profile": "pernas",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "m1_1",
+      "theme": "Túneis e cavernas",
+      "profile": "avancado",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "m1_2",
+      "theme": "Biblioteca perdida",
+      "profile": "base",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "m1_2",
+      "theme": "Biblioteca perdida",
+      "profile": "pernas",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "m1_2",
+      "theme": "Biblioteca perdida",
+      "profile": "avancado",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "m1_3",
+      "theme": "Canais e válvulas",
+      "profile": "base",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "m1_3",
+      "theme": "Canais e válvulas",
+      "profile": "pernas",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    },
+    {
+      "world": "m1_3",
+      "theme": "Canais e válvulas",
+      "profile": "avancado",
+      "baseline": 1,
+      "learned": 1,
+      "result": "trecho_confirmado"
+    }
+  ],
+  "totals": {
+    "cases": 18,
+    "baseline": 18,
+    "learned": 18,
+    "verified": 18,
+    "abstained": 0
+  }
+}

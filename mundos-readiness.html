@@ -1,0 +1,11 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Studio XODÓ · Triagem de entradas</title>
+<style>body{line-height:1.5;font:16px system-ui;background:#17131f;color:#f0ebfa;margin:22px auto;padding:0 16px;max-width:900px}a{color:#71f4ed}select,input,button{font:inherit;padding:8px;margin:4px}li{margin:8px 0}small{color:#dacfea}</style>
+<script defer src="js/v32-geometry.js"></script><script defer src="js/v33-motion.js"></script><script defer src="js/20-runtime.js"></script><script defer src="js/xodo-world-readiness.js"></script><script defer src="js/xodo-world-readiness-ui.js"></script></head>
+<body><p><a href="catalogo.html">← Catálogo</a></p><h1>Quais entradas vale testar?</h1>
+<p>A sonda do editor tenta andar até 2,2 u e voltar ao mesmo ponto. É uma triagem local, não valida a missão, o caminho de saída, a dificuldade inteira ou o jogo XOD-.</p>
+<label>Perfil de simulação <select id="profile"><option value="ovo">Ovo</option><option value="base" selected>Forma base</option><option value="pernas">Com pernas</option><option value="avancado">Forma avançada</option></select></label>
+<label>Nível da simulação <input type="number" id="level" min="0" max="999" value="16"></label>
+<label>Mundos para comparar (até 6) <select id="worlds" multiple size="7"></select></label>
+<label><input id="use-memory" type="checkbox"> Comparar com memória experimental (nível 16)</label><button id="run" type="button">Simular entradas</button>
+<p id="status" role="status"></p><ol id="results"></ol>
+<small>O modelo tabular só desempata a ordem das sondas. O runtime existente decide se houve ida e volta sem dano; entrar no mundo e publicar dados não faz parte deste teste.</small></body></html>

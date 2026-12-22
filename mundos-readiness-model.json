@@ -1,0 +1,62 @@
+{
+  "source": "a183770fa9eaa242886ed5da1d8c1837edbf078b",
+  "schema": "xodo.editor.readiness/1",
+  "trainingWorlds": [
+    "t00",
+    "m0_0",
+    "m0_1",
+    "m0_2",
+    "m0_4",
+    "m1_0"
+  ],
+  "edges": {
+    "base:4:plano": [
+      17,
+      17
+    ],
+    "base:2:plano": [
+      2,
+      0
+    ],
+    "pernas:3:plano": [
+      3,
+      2
+    ],
+    "pernas:2:plano": [
+      2,
+      0
+    ],
+    "pernas:4:plano": [
+      15,
+      15
+    ],
+    "avancado:3:plano": [
+      3,
+      3
+    ],
+    "avancado:2:plano": [
+      12,
+      0
+    ],
+    "avancado:4:plano": [
+      5,
+      5
+    ],
+    "base:1:plano": [
+      4,
+      0
+    ],
+    "pernas:1:plano": [
+      4,
+      0
+    ],
+    "avancado:1:plano": [
+      4,
+      0
+    ],
+    "base:3:plano": [
+      1,
+      0
+    ]
+  }
+}
